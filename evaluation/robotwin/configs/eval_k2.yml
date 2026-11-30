@@ -1,0 +1,38 @@
+conda_env: ''
+policy_name: loopwam_policy_fast
+task_name: adjust_bottle
+task_config: demo_clean
+seed: 42
+instruction_type: unseen
+episode_num: 100
+multi_episode_num: 100
+gpu_ids:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+common:
+  num_video_frames: 8
+  video_height: 384
+  video_width: 320
+loops: 4
+nfe: 10
+text_device: cpu
+paired_protocol:
+  mode: verify
+  replay_without_expert: true
+workers_per_gpu: 2
+model_server_host: 127.0.0.1
+model_server_port_base: 28800
+model_server_timeout: 1800
+worker_stagger_seconds: 5.0
+server_ready_timeout: 1800
+keep_render_cache: true
+exact_optimizations: false
+defer_action_render: false
+shared_model: true
+single_server_gpu: -1

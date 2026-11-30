@@ -1,0 +1,805 @@
+{
+  "task": "grab_roller",
+  "episodes": [
+    {
+      "scene_seed": 4300002,
+      "instruction": "Hold the roller with tapered ends with both arms.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "a5b13961195e9b697815931ed0369bae362b7f102366118f79300abd39b5d213",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Use both arms to grab the roller with tapered ends.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "8d8b9dacceb2a042b97e204bbf4331b6ab3b79cdca393e9f0cd2171139483d21",
+      "python_rng_sha256": "9def8c3d5d7d5fd338a196b9d3497b8c12db30415640252183506a279ce920e5"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the roller with tapered tips on the table.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "939a8776c6461f96d513376f8f0216498bf755ed3a83e0ba5a39779edaf48a4f",
+      "python_rng_sha256": "9c2b6ed5fe96f20a249e343800245274fa6a95fc87326ae12355dceb8ebae1b4"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Use arms to grab the light brown wooden roller.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "568f9e9023130227a832a0f7042c283a9c07d4338514a705b4052699619589c5",
+      "python_rng_sha256": "042fa365fc3c2854b96231c9e0bf602c34d2b6a84fe35b44b58d50d06bf286bc"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Grab the light brown cylindrical roller with both arms.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "05cb95a9d75eb9a8dbadf8efe62e817f8eb79180c564eae27d77978236d65107",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Hold the light brown wooden roller with both arms.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "ae4429c8ef6ac648ebb3418c8797671de9990b6b35d022ff4e5677c2d4525b3f",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Grab the smooth wooden roller on the table with arms.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "f2d9591b3ac852fe91d65730795a4b975a409de3b42c3ff62c4d42f187602590",
+      "python_rng_sha256": "95cac360a045feb25ea50a2cf46a1ac039e927968b063fcba1b023b434928794"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Hold the roller with tapered ends with both arms.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "9b75cf639c7c8c99b03f8329177fa76c39598e593af1b4f0bb43239af404ecf2",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Grab the wooden roller on the table.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "85088d5639201e0fda3096cc0ace953f3d5f375afee48e06ea760d8a7d082e41",
+      "python_rng_sha256": "82d550040559ee118e057cc55420521ae2ba06e85c5af143c7d362c2886c6759"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the wooden roller on the table using arms",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "6a28b5ef7cb766aef118dc3015a61da3bce12a6e97555737e418d48ba979046c",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Grab the smooth wooden roller on the table using arms",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "9d3b53481c46939ec0477ef3f4434ddcb0d8860b985b81d22f6b7999f6767713",
+      "python_rng_sha256": "1fb863b84837cf6f3ca2d885f352d223027103fa6b63d12e1e36e95c4efd7d6b"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Use both arms to grab the wooden roller.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "4c93d47581c753ccc40352578acba4c289949b84011b68886f9d36dfe3c355a5",
+      "python_rng_sha256": "c476f253d4007f17796bede687cead3d343762ccaebad28f89a96a2d73778172"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the roller with tapered tips on the table with arms.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "d9604ba6fe9f3047edbdcf039a6f656dcaa0abc40274407fddf70f34f52c5311",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the wooden roller with both arms.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "a3466c400b04ab29631fb2f2ffbbd40d80e9578fc4c984a64cd779b0c33ab0c9",
+      "python_rng_sha256": "3e5417f51d342e538611553bdd8afbd6f96c3f9f1aedb45bee337088c2b224cb"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Grab the roller with tapered ends with both arms.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "6eb252a52ffcdab2ef5a9dfa08bdda050544a68ee761160e2a5531fef64c3429",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the light brown wooden roller with both arms.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "1b3b45aa2fc506aa3c17f12abfae766d2e140306d55f3e4564ed567fccfb82b6",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Use both arms to grab the roller with tapered ends.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "41c5bb363377102da2fcc70b14e6984c8cbc5f15705e62cc1c15ce1795f36cf9",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Reach and grab the smooth wooden roller with both arms",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "191621b5d5e690a33481dcaa41d49f746e97f1c349d9231d4d4a185513482b4c",
+      "python_rng_sha256": "7cb420c9c254707cba6c818f2ce92684fa35480b6098a41c2cb7fa3653f21c45"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Grab the roller with tapered tips on the table.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "a3ffa8c71a1c507a65b93c60c531c40dae6ac6e532f52bcdd32d04181947ef12",
+      "python_rng_sha256": "e9ad73a479e44f8fa16ce2a1c7485fe826dcd4b6bc0ed415c1256322b2f50462"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Use both arms to grab the light brown wooden roller.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "5cb51022d67f79dfb864aef51c707c8c07c6166e5ae561e1e2c197b5df391f76",
+      "python_rng_sha256": "c489cabba90fe8595847221c79c63a4350a410342d3c98fea5028b6bf9e030f3"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Use both arms to grab the wooden roller.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "3969ff51ebb0de666f2ea32e7916232d9c2ff472d33959888459134786a709bd",
+      "python_rng_sha256": "2aadd2ce4adff45894c6432ad5adb636e26cd019d5f8950ee706c392a24c7756"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the roller with tapered tips on the table.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "68774fa3a228efc7803b5d03f01f8dcb09f97082980cb67203e3238b63127b3d",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "4369475ba19b1d6094e8042b71ad7f4ab98532dc94996da76ecbb5c0e28a61e7",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the wooden roller on the table using arms",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "453ce27104d0cc5d795257707720035a47674987395dabbe17068f575944f87b",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Grab the roller with tapered tips with both arms.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "b9f89038ea4b8496f66dbd63c3131da6df7d4588e36d31f6599e77d4b3fb2d0c",
+      "python_rng_sha256": "b6e3f9ef812f74fcd3f01ebca252ff8f294c21aafc8006e4c402dfaae4734e57"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Hold the smooth wooden roller with both arms.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "76ac5aabc0941ff7916caa3e85346327b85c2c8f1e4d0190b1ca73f547018c7f",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Grab the wooden roller on the table using arms",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "ee8cfce2c33aadeeed2f85506cd31d1e584a8d4d70dc6cca504a25bf24c46e00",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Use both arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "06c055fe88f3dbfef946614870218d7cb11044450b95ba9ed8d6416b0d61bafa",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Reach and grab the light brown wooden roller with both arms",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "c56c36b15a4e64b84eafdc8d688ea24c09d3a70d39ab2e76b530c5772a68ce09",
+      "python_rng_sha256": "96d3101eca09e3ebc383fcb83c813887a58b2ad01e51aa56ced20f8753bdff32"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Reach and grab the wooden roller with both arms",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "0ec8e72c58879d0b3d75d502b705ae9c01240348d32492072a5435bd2bb08404",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Hold the light brown cylindrical roller with both arms.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "e7d24ffb3deec35d040eae42c2c123dbc93f7022cfd9cea8c6d733ebb68c57ec",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Grab the wooden roller on the table.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "13b3529656f75d84200c9c804652289e6bf48c18ed84d3d1294f6c76004185c7",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Grab the roller with tapered ends on the table with arms.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "b02dda5a80ca5b0c291a9cedee9fc9be30a9b81d9c7b5febaeb918ba699e8ccb",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Grab the roller with tapered tips on the table using arms",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "4b92a8c811dd38669509851483c10667d3ca4f5c1f1a3c7f03ff28fddcd1c920",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Use both arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "5f07c4be49d8b08fae8a76dee66f569722758eb3cc0d9bcaea494c823a873506",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "b2df560675e923ae46308c7688bedbf7fa373d974a314e8e845f6206b635ecdf",
+      "python_rng_sha256": "9f8d5f39344506d0cb015323da3e6975cb4a22bf6c8b19f3b8ea1ac280efa2fd"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Grab the wooden roller with both arms.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "0b6f4c88e7b459fc6fbec646458341af2940b195a3a65a9619dff7a51bc0198f",
+      "python_rng_sha256": "ff011cb01ae778162b9b77f6b19c9a6dfbf2abe65510d9ad81ffbfc8525219f5"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Use both arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "08a20a4dbc54fb3f44031fdb857d4ea3d5878e5f74372a9b1e7537fa0ff03d41",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Grab the roller with tapered ends on the table.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "3057b0566200ccc006fe6f7094c5c3d92d1e7223c9b67bf819e6953687fc0952",
+      "python_rng_sha256": "38e5b1f43640f0abfa6dbb02ae0452827ead7116c13b6dc2249237b30a869213"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the light brown wooden roller with both arms.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "dc31a8bae9d0e3f5f3c67e4a4357ea38234e9763043a9c865385ae769a22b665",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Grab the roller with tapered tips on the table using arms",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "e0a1d91f0c61955a70951422d4a204b5c1908b71998d226c8b338a1fdaa39e35",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Use both arms to grab the roller with tapered tips.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "95640e3083ecd53331513b57ba7a1944f9352dce44771199242f4af91f43d7cd",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Hold the smooth wooden roller with both arms.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "953d2e1ff0e13333927608a2b17a9bbfb32bce0633db4d5d986b6e1949c11167",
+      "python_rng_sha256": "90e81d73b2a220a2a7ca7463b5647e785ab4d2a7882315b7591fb9ff854ac84e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Grab the roller with tapered tips on the table with arms.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "68e39a26d8257808e9bd6496f36a95e2355feebf754fc221c1e21c5d77dccaf9",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Use arms to grab the roller with tapered tips.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "d1f5050666b15aad8dc220c93ffdc4d94a7f02da8ecc4f822d0a033fb58bfa86",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Grab the roller with tapered tips on the table using arms",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "ffe6cd46b09552c7a580c84a33217ada160db89ee122ea329fe9ad8b3d6a0894",
+      "python_rng_sha256": "93453c31bdced51d85ddc8f38f8cb4cb68d7740fae11a6f68a4ccdd94f3dfad1"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Grab the wooden roller on the table with arms.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "9bdc69a5a4afb6bbbf6968bfd5310b53ba519e4843729ca9926db8925214d14d",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the roller with tapered ends on the table with arms.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "5b7e9330de19aa9a21f9e091872cf902f7b2fdab58b2307be74258512d385ac4",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Use arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "139e455ce40fd155338e67b612213fefe556f11fef351d12fe947a8b69b88a34",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Grab the roller with tapered tips on the table with arms.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "df26e742e83ec20e11547ab25e900298c791934bcf0ca9fa94ae69758bfa3537",
+      "python_rng_sha256": "a1ee9ac1be90e146c14a95d77e0e782e8c4edb367b68797c87ef42c17d34d246"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Use arms to grab the wooden roller.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "10397b8e88feaaa14a08785ceef71b5b9cf505f7e7d2a89a56aa1eb5ed9d1381",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Grab the wooden roller on the table with arms.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "3993e3518b05d8f896e490e81ba415b788e0e3d1b090225561a3de3aac96308a",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Reach and grab the light brown wooden roller with both arms",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "e53b1fc1b41f588b1e1966431ca886c67d8249f5bbfaa4be538d2c51735d1116",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Use both arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "863667f39fa1ffbfef049b4db8f8c33cc735ad53a844de48a89b15f9bc053907",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "7d97b7a07cb495fcc33bae59721b3a4dc864d27dfd6cf9a0515cac4c5a24f548",
+      "python_rng_sha256": "04846142893e40699881dce60f6e7df37387a94733ff99a4cb2a067e69902c26"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the roller with tapered tips on the table with arms.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "3fd7ac89462ad4bef8a81e65a9942410d77b11bbbed0de6f5cce08668c3cc6ed",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "d9cf4e9708580e5a0668957eb4003a6d1e3da1ea5d9c45b2e85a9f4b9731200c",
+      "python_rng_sha256": "641f101336ed62fcb90e2d5f33a7727fef71fbe8f1d3bee803603279c25c7d68"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Grab the wooden roller with both arms.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "fc47be99a9667c2f2775ab5897df6d5a3e4a44bf359ddcd2f87b7d3637361ac0",
+      "python_rng_sha256": "724e23b9bb3abbcb04c84fffc2fd61d9085acdbe5f14dfa28e3020e0aff82a7f"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the light brown wooden roller on the table with arms.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "e286a6b8f73ac035d69bd7ce6fb8f8d389055e2547c5494545e5ae1cf2bc2795",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the roller with tapered tips on the table using arms",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "24570afc03dc9eaa04ad920a5dc7e846d30d8efcf091c05edb5f31d96a13736a",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Use both arms to grab the wooden roller.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "d9c697f437b243cddc006bd4cc9aa2941ed1b7b5f9549a3f8c76df18ce5570e8",
+      "python_rng_sha256": "0c0621e78ccd9e98c32555300d03d499411db4a702af99c9180d397261a72245"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Reach and grab the light brown wooden roller with both arms",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "44d317d90fe9dfb8f89526f8c20af3575d980f461dfd19241b9dacd500d819b0",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Grab the roller with tapered ends on the table using arms",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "95925ee29582c48e291d46a24fd28c82ec45318149a8a179c9f1245680782702",
+      "python_rng_sha256": "6ac21f02050cc27442b257ce281f0ae2d59be60511ded9cac3a69963080adea3"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Hold the roller with tapered ends with both arms.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "bf28e520fc8c49177d3a5fe75d4042f123143b07089cef5b72fef90ef7a3caa9",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Use arms to grab the roller with tapered tips.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "005675f37ff0e3ed383d397aee9335e3d24a20abb4f931c77eb4a4242ca9d722",
+      "python_rng_sha256": "349d323490c26cb6ae486a4aa02ad72b1fe89035b833b30edde6943ebb6a0152"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Grab the smooth wooden roller on the table with arms.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "823656155dd00c2ae94acc5a2e3f0d621483f92b921feaaf95ea6f3e844eccea",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Grab the wooden roller on the table with arms.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "19f93fc355e1d743ed82b437a691aee5cbdb591ca83f859d8a5b65d1f1acca1f",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the wooden roller on the table with arms.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "2961dc35b41e5b5d0186fbee8ad4ebe0462d29d96c2c9896d85f2e6b479c3492",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Hold the light brown cylindrical roller with both arms.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "901d6e780be1683137d2bd6b5d6ddfc6439be8b8a0e1b2846ad2884c20d1bd0f",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Reach and grab the roller with tapered ends with both arms",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "115430ea156ec4b7fbe10168891bfbb719b3bc1af53328e00a9b68d0342df96d",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Use both arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "5d769dfb98ebc3cdc65b526fff5dfec20e5f13bb7681765bc30f6933756f362c",
+      "python_rng_sha256": "7662161755f6e355fd784a288bdce1a024890fc3c434e3d95672e5895eacbaad"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Use both arms to grab the roller with tapered tips.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "af16729db022831c66b112afd8339d65fb27be3adb3d336e6ee56419e09f7ccc",
+      "python_rng_sha256": "2928df65d57aa92f3244b8dec0863be4919c853e35dd68dd1373e5dc3c236c51"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Hold the smooth wooden roller with both arms.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "437ef6fafeffd5f46e4519b37efba7e528fffef2cecbbb1467c02e2ab37e6a9e",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Reach and grab the smooth wooden roller with both arms",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "c14e6cf12e7f435cf3d6f85bfd6c0ee7713dc6205407e32ec15d50491868d785",
+      "python_rng_sha256": "fc635adb1232fe7c812549423af66b7243c5cc948a6c08f9c52791e86adecdc0"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Grab the wooden roller on the table.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "5b71c49205a52bb25294d7aad11fcf7637c7d69b5765bcce86ad2d8faded803e",
+      "python_rng_sha256": "afd6af3986698b4884b31a5b85afacd2af4c61622198b119330ad72093d38a70"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Grab the roller with tapered ends on the table using arms",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "97a345ac111ae8aa88722a5f11d4d60621e9971cca2cc639f997752279502094",
+      "python_rng_sha256": "955481ce98b894cc9e1ed06377a0b80702d48d30b0665f414fc2fcf933daeb62"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Use both arms to grab the wooden roller.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "237b4d4c25ee652d61a4015b6ce489ca8e1e8df7f4740f78c7810be6ce5b5db1",
+      "python_rng_sha256": "e50c6ef0fc3ccb05b4d751b554500efe7d6f14751cd76f175493eea22b30879a"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Hold the light brown wooden roller with both arms.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "bb265cfbd7a32caed6ff485f06702cf69a69630d948039ae6697c4e0fbb29d70",
+      "python_rng_sha256": "dcfcbdf19bfec5133ca493f0342911e7e88776dc47204e1425415b12edc9c203"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "1000c3ec33bfdc1c6772033bb5e2db75d27eb56e95bb058a86e4cd22601dbcfb",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Grab the roller with tapered ends with both arms.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "db244fff0849a2b00e90c8a78f547d03545f7e7e1c6b741e7e408ea3076005c7",
+      "python_rng_sha256": "06643c829fbf67d57a07b751ae2b069eec0a93542199602b2a6cc231a201195a"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Grab the light brown cylindrical roller with both arms.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "69d070681138b77c64d3007117482056a33ad6783206bfbb090cb7a0d767b59e",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Grab the roller with tapered tips on the table.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "9472cb7463630b8e3176a412170bd8913c2f00d20ed7930240d17d1f34e87776",
+      "python_rng_sha256": "8c19465fe00985d649d070e27b15da480d178e6fe0b771c0fcf706e313971396"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Grab the roller with tapered tips on the table using arms",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "a0c21873c8a04555fa87a608aea8d2a3e8d8b4503789b7aa12c54a533c35e5c0",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Use both arms to grab the roller with tapered tips.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "f0bccbea58df0a791455e5565eddbfb4519fc56ad7449d215d59a21a36d9e06d",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Use both arms to grab the wooden roller.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "f8ffea35bbe8a81dc95e125a357bba1ba704a763b91c17c3a2467fee17f0c528",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Use both arms to grab the roller with tapered ends.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "5a751abe856ea354ebf432b9a3052bf97a154b8cd6c45dd02e7b082337e16de4",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Grab the roller with tapered tips on the table.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "03cb597f7509f5f1195e87d776a54799739945a477eb4f46be1c14dfb16af6cf",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Grab the roller with tapered tips on the table with arms.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "5e88b581426a98ce9b1bf659647a0b360770c325534ce8bd21d6770300a1bd91",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Reach and grab the roller with tapered ends with both arms",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "ed22f2c31561efd1173572c7b9559bb50d1af6c64a8211970efbeb0549813a67",
+      "python_rng_sha256": "3ce3cf4ca18ddfbb8e2c83009d23f99e1a47c8bd801dff728476de8f9d826108"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Grab the wooden roller on the table using arms",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "5e15c4bed4f7d229b4271876d4d85ca7437627121f9abec4a031ead243794d5a",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Hold the light brown cylindrical roller with both arms.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "fda9661adec71581ee2fe311b8fc1d70e5046a2f76893369def75e143fc02a6d",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Grab the wooden roller on the table using arms",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "f9f7fa28b2b99c7e11d957437a25869199fd68aab3c6eed70cfbb0182af68c12",
+      "python_rng_sha256": "3213adfba615c638e08f30022765397a1fa0f161cf5f2b91c0d75f8e0679e2b3"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Use arms to grab the light brown cylindrical roller.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "54740c0577a1d09c5de937b092cfecb53899fa682d11b96c38a9a315b0426157",
+      "python_rng_sha256": "6572acf82782257dc6a0d975acabf1301edb168107a3f36b619a84f5946103bf"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Grab the wooden roller on the table with arms.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "bb51c1c3afef5d79d51a4980d178c0f3c0b5e5a878589b23e49a6e43e4383cd7",
+      "python_rng_sha256": "3ed2aed823132ddaef29204e5afdcb8052ca487d89e96e78637dcb4af9fef797"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Reach and grab the roller with tapered ends with both arms",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "10c004e7f4e59e659f48f2d0c838a30904a68570db58fa210d6b229fa8ef133b",
+      "python_rng_sha256": "20e50b2baef9731c256e857d47e74b054a5718b08f1bb00bf80be6745bdb9fd1"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Use both arms to grab the wooden roller.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "482e786a7b6549309cdeaf9ea1612615212ab40b6d46c271fedf2ec1e0927296",
+      "python_rng_sha256": "cadb020f85292a86d948a156d6fc172da0b49f2890a9bf4f459f4a0d23fc8600"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Use both arms to grab the smooth wooden roller.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "41c2dc243edde26bca054c605667606a126245814aeb6ab113f98c5bc0d82e21",
+      "python_rng_sha256": "057f8bbe35d49c2357fce7b635cf713fcc5899af4a80875f63bc99a50e04fa5f"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Grab the wooden roller with both arms.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "256c12a245554cbde54c70f5f7037eafabb59b2d6c0ec23e10ebc135c00e2aa4",
+      "python_rng_sha256": "4ba466d3a560b01f43e896209cf2676fed57ea49c64e47af9ef753734c18b564"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Grab the roller with tapered tips with both arms.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "28214bf18c5034f1a261640a975f6240b99938605d9864e37d67011476c5bf3a",
+      "python_rng_sha256": "8e6c04b8bac5acc1f6f5656bff721649854e64480b8d8a0acb8f82d2293addb1"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Grab the wooden roller on the table.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "832d4bfc4194ca9d1b2397c3be0b1c4156f95885c4c460766c0a5c3fa17263ad",
+      "python_rng_sha256": "58e7a0980858547604d84d223831d29363cf449a58f651ab17b9f99507587542"
+    }
+  ]
+}

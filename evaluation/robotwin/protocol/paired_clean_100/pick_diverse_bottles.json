@@ -1,0 +1,805 @@
+{
+  "task": "pick_diverse_bottles",
+  "episodes": [
+    {
+      "scene_seed": 4300001,
+      "instruction": "Pick up the bottle with ridged neck and the bottle with yellow Chinese characters together.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "62e85b566927a699884d6c2b76f2a30b4654675470cc76b03a2cfb67d76a4732",
+      "python_rng_sha256": "f07f697c93e1cafb22948b834144afceace810a37c984890d24dde7c991f684b"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Pick up the bottle with ridged orange grip with one arm, grab the liquid container dark brown plastic with the other.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "f3bee34aafc6d7f43e49ca2ea8f29ed5a170ddb99a14e72b97e4de690102360b",
+      "python_rng_sha256": "b20638dbab7b4233adfda24b333115cfb3dcde7659e4854beadc39a40bec8ab0"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Use each arm to grab the bottle with yellow sticker label and the shiny red bottle.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "a066275cb0e5d9cc4597a1ddb60e79b56e93a65f4c33cca19a15cb5131211378",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Use each arm to lift a bottle: the plastic bottle with blue label, then the light gray bottle.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "907b32d020654e3200894986e5972953d39bfc9df8dfea65dc3433f9d0e72f6b",
+      "python_rng_sha256": "93067ee2a28aabdf632ce5588cfe9b6d240a59ac5a617859acffbcf06681ee3b"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Pick up the yellow rectangular bottle and take the curvy orange bottle with white section together.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "aa962074d003880f0be25354169464732b6b9787745203fb063c7734b8d28142",
+      "python_rng_sha256": "8f7fc22c1aa3a4ecf02d496020c38de91e805ede4acb4c9e5a45c5891ccb685e"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Pick up the glossy brown bottle and the bottle with green label and white lid together.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "24e6cd36bd74d3c47c3743f7320705d5daa35a34d131a6a6b6bbd410a8dc4420",
+      "python_rng_sha256": "28505badcc3bee5d4c5257c03b55e18243e2e41a7a77b7b3f9e38219a1ada009"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Pick up the bottle with white cap and take the brown bottle together.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "47ca2251ba2c38d271445fccaa79657093d9843bbbcc209c2a157f75b61fdffe",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Pick up the plastic soda bottle and the medium-sized plastic bottle with capped top together.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "5fbf09f40799b72ecc87168b1538afd68cb8608696640153ac041e073ffcb565",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Use each arm to lift a bottle: the white capped orange plastic bottle, then the bottle with ridged neck.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "0fe60c4be40f092681d68889286fa11ef8409810ceee0cab29099ae30937c1cd",
+      "python_rng_sha256": "d51687158494672a6d5dfa050c67a2a617db4b2585998b2c61dabc421011e40d"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Grab the green plastic bottle with ridged bottom and the bottle with yellow Chinese characters at the same time.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "c22e24eb81ca6afb6d5cab94e68d7eb698361101bfede5710596cb5a10f74fda",
+      "python_rng_sha256": "a16e2180fedbd7bef6d4ac1ac35907f50110e39340a4ea3f5aac8a2d3354e1db"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Use each arm to grab the medium-sized plastic bottle with capped top and the bottle with red screw cap.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "6522be80e98d9db3e16fe2f8617843475411e9c9b2d64b259a5ccf296e5e6f8c",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Pick up the brown bottle with one arm, grab the shiny red bottle with the other.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "c9c899368ae503c0bb5820cc23bd4d67a66058a08d04e3a567ae547ec5dfb1e2",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Use each arm to lift a bottle: the bottle with curved body, then the bottle with white cap.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "0b53d06ddf18b7f6c623bc45bb3d82b4e9903cc820737c4b574ac6c3367dcb6d",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Lift the bottle with green base and black prints using one arm and lift the plastic bottle with blue label using the other.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "3336eb6d130772e0329e3e96e6bee01fcb611663301c6502e4725eb3dd8399c7",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Pick up the curvy orange bottle with white section with one arm, grab the bottle with curved body with the other.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "cc8a0d57e7fd48fd8841e7a55ab76cd6b75e3975f53d2f8a3d3d6184c0f75187",
+      "python_rng_sha256": "93fecbdb4f0a5f1a752811bf92edd55f1fb314a21d72b4f8eacb2d0bcbe9d047"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Pick up the hand-sized bottle with ridged bottom with one arm, grab the medium-sized plastic bottle with capped top with the other.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "ea0c9026aad1b71919cd01bc8447e86e6b88c475a96a44e75aa240b6d8cf18dd",
+      "python_rng_sha256": "742059cad0cc84bba4ae39a4ebcf5bbe59c169e41accb6e4e3e9dfd90600fdd8"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Pick up the bottle with red screw cap with one arm, grab the yellow rectangular bottle with the other.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "6964ba0be1df12c30ffddef87ce363afa839d231820b2f3f134c863d5b19ed3e",
+      "python_rng_sha256": "fe88eab023152c424e5a13211fb0f33e27269ccceac2daf70188ff8df465ae4b"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Pick up both the brown bottle with glossy swirls and the yellow rectangular bottle together.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "9ebf2a2ffa508cc31159800e8ba80757738623fa2ffb1af8618ce9017316edea",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Pick up the bottle with white cap and the bottle with green label and white lid together.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "1ec3f38c9bc17cf20057185222c2d02ec392f9cbed8e5baee0d5ee729112e2b4",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Pick up the hand-sized yellow plastic bottle and the green plastic bottle with ridged bottom together.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "4ea919907674b7210345b4ef8f043d04db74bf9ac0d6950e363e55dc739bb3fe",
+      "python_rng_sha256": "37b7f5ac9df95d2163477a908c12042151c4e438348aaf2f5b26b477336e21eb"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Lift the bottle with yellow Chinese characters using one arm and lift the green plastic bottle with ridged bottom using the other.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "729b8665a3035dae4fd67991a595fd21469cce3b655b93a53446b21f2d583687",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Grab the bottle with white cap and the green bottle with white label at the same time.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "8ce0df814d7c2a95c224c67fe62e11f538371ddf0c3c93d7ab5f6cbd4ae4507d",
+      "python_rng_sha256": "456df895db4269cc150506ee544a6c5c5bb2b333c2c57c8d56336b859bffd995"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Grab the yellow rectangular bottle and grab the bottle with coffee-colored body at once.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "347d9a4696016a355d95daae9037b42a7a5e6e91d1a87a181d4e02f92caefaef",
+      "python_rng_sha256": "0cb3e4270326a59f23eed984ebaad0e0da2d9009acf93c9b6d9c1f509809dff8"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Grab the plastic bottle with blue label with one arm, grab the plastic soda bottle with the other.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "6ea85f9da63291ec077ab9380109f512f1db56a875e39b901a6ab3366a46c594",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Pick up both the bottle with ridges near base and the yellow bottle for liquid storage together.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "84eb15eab5ed3b702c7d26fa6bb416940b5fd30b8c5fd771917fe59c88b0dc7c",
+      "python_rng_sha256": "bbcbc10e0188cefc07696966f10a0741ef99c62300a93d3d8ab0c9bf6a94e2ea"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Use each arm to grab the brown cylindrical bottle with label and the bottle with red screw cap.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "b18b0c21e6129d6983158369d4e07ba581d6d09453a4ad62a8545bde2e7c3bf9",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use each arm to grab the hand-sized bottle with ridged bottom and the handheld orange bottle.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "0f71191123fd3465c08e3841beda98e66312834e86e67b1779b82b40738d49b5",
+      "python_rng_sha256": "a53b7e14294dac52968145cec3beb9fce4b9d3df13840392876a4c9ed74b556f"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Grab the brown bottle with one arm, grab the white capped orange plastic bottle with the other.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "e5362cba061b16145054810064c1d52de51caddd82432386e54575cbedeacf85",
+      "python_rng_sha256": "9bdfc36e7cb344ffe2a5f529e65beacc582e8c4c5c603bf96401061a4462b3b7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Grab the bottle with yellow sticker label and grab the liquid container dark brown plastic at once.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "4c5bf4e701bff11b39d6884f4d9553eb6c1d99997047b392fb0300ed020e05e4",
+      "python_rng_sha256": "f15c8fc72fc48cf013e1f47f684245b27949554c282d96afc1c807ebfae51e72"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Pick up the lightweight plastic brown bottle and the medium-sized plastic bottle with capped top together.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "061f97e5159e44198e141afc9535d4cdfc2bbd1e403b842c2c52477266b8efd4",
+      "python_rng_sha256": "84dc67b5325d0dfc68c8f153e0c3aa98a4b36898c082a0b3c38e96ae000b5743"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Grab the bottle with glossy surface and the plastic soda bottle at the same time.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "6070f0fa2f64a4b37f41a295154c60f21fa3a0071614054d6c35e07145d77a61",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Lift the bottle with white cap using one arm and lift the medium bottle using the other.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "f85397723fb04f2ec54616541e7417fc4593f883cce5abfb6725d3b1ffd654db",
+      "python_rng_sha256": "e779e3c08cc777f8e0673280c5547279b141e1fab313c0abe826c189f6b88031"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Grab the blue-capped plastic bottle with one arm, grab the brown bottle with the other.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "b1c44879a69e23d8b8184bb330da9fc974b98de680b7cdeb2c05d99b3f30e7ba",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Grab the plastic orange bottle with rounded base with one arm, grab the lightweight plastic brown bottle with the other.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "2d70d245e663f52722846ab40150f384503bf836e2d54f65a9e42dd507a16360",
+      "python_rng_sha256": "94f1303b240627526787f28aa799e3ea351397408c98504b26054c615e63dce3"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the plastic bottle with blue label and grab the bottle with ridged orange grip at once.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "d0324a433b31531c35bb6f536f11dce0669b219ede74df3ddc6fd3cf41372488",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Grab the shiny red bottle with one arm, grab the blue-capped plastic bottle with the other.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "a6616cb06e16801263166f021e3fddf44e6fd519ba47608c31f6747fdd0298bb",
+      "python_rng_sha256": "60c6c10cf988de91cab9167f992741e6d8e80b5abf6f5fce44f1a6d2fafe30ad"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Grab the cylindrical bottle with curved sides and the bottle with yellow Chinese characters at the same time.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "3782d11460ba3477a34e870b4069d5ca4c5c598c85cee7a44c054d7207e5d60f",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Pick up the bottle with yellow Chinese characters with one arm, grab the medium-sized plastic bottle with capped top with the other.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "d5391c83a1923ec150f7b578a99053fca7164cbd012167e37330d5579debcdd1",
+      "python_rng_sha256": "f62ab4d3c0148056117b42b745c0b480e0e1958c2c084647b9e4bf9c20d17b87"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Pick up both the bottle with green label and white lid and the liquid container dark brown plastic together.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "6fd71aa9691a38a833260284bcced96d43a4d4d1ff0e96f42f78309b0f6b8c77",
+      "python_rng_sha256": "b301bb008a6e48ebd84cfcd458a1f1a8c0443577e253ab1c4f8cf516f46a8d13"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Use each arm to lift a bottle: the bottle with green base and black prints, then the bottle with yellow sticker label.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "50c5770779ff0e5b82ac1bbb81069e7e6f584f416d7cd1929b0285e71a2764f9",
+      "python_rng_sha256": "50d518032448ee263c04e06482a676e7975d3e2fd7acc3708c6d636bae5ab347"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the bottle with rounded cap top with one arm, grab the plastic soda bottle with the other.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "3af29b414e1466e3182996166ea69fcf7a5c08ccd0221aa57d571fcdc7ac76a3",
+      "python_rng_sha256": "0868d7b0f6da479aaacedeacb0d5f2e35cc09171b77aa7dc200f6a59bc3e7165"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Use each arm to grab the bottle with Starbucks logo on label and the bottle with printed label.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "8028ff854fa8579e401d1a312c0c081c81c5b393ee1dc9a73ad35883fdf232af",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Pick up the bottle with ridged neck and the plastic soda bottle together.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "2f16432b95a7bbd42359d70d65575db7e5681b4b0167f076265ecedb95b1a64f",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Grab the bottle with green base and black prints with one arm, grab the handheld orange bottle with the other.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "0d7be0b83e29f8b09c317525bd4f958ae9b829a46b96049a4f99d72888a191b5",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Pick up the brown cylindrical bottle with label and the bottle with curved neck design together.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "07acdcdb2cae69261f404c75d1f705cc5b159ce47b8aa1aae24be1321e6ec975",
+      "python_rng_sha256": "ecdea0a065d5dac964ce3914caeff8a3de3012e9712cdbf2021bb816806fe79b"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Lift the curvy yellow plastic bottle using one arm and lift the medium bottle for liquids using the other.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "cd2888929da8fab8fcbd46dd9602f4a17aea15917b886a130648c5da207f52b0",
+      "python_rng_sha256": "d01b1ae10950ac5cb306ad30863875fa3902f547311ae7c0b2dbf1181fb00d96"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Lift the plastic soda bottle using one arm and lift the green bottle using the other.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "3077863cd5c297175d52993dbf912e38b65381babe9bcb120ad86a79a3075cbd",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Pick up the bottle with curved neck design and the green bottle with white label together.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "464f74d05f6b8039fb1636aced42dc73f5683dbc61dc677da7602ddb791e9c62",
+      "python_rng_sha256": "4729938a77ab6a710ca609cfd7c60828eb977e3f12092049fcbf8933be94c2d9"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Use each arm to grab the bottle with rounded edges and the bottle with coffee-colored body.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "108bdd01f9fd5c1d3f7e508b8e176ed472fb7811d6023c0e0ed41423b1a2dde0",
+      "python_rng_sha256": "8a64cb191f98a1a2aabe64e72be181af6f67b3dbca0b7a10e4acfde031028086"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Lift the plastic soda bottle using one arm and lift the plastic orange bottle with rounded base using the other.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "ed511d133fa1d83893bbe2541e7f468c1e637b56f3bdca27a045b86dddf2e7cc",
+      "python_rng_sha256": "1af30298d4a22173efc30cd8c42a988aa7ba170414e032af5d72daac5126979a"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Use each arm to lift a bottle: the bottle with coffee-colored body, then the hand-sized bottle with ridged bottom.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "2779192b86b52f22e2297ed429298b8f2372d928300431b0f81cfbc7e35c07bc",
+      "python_rng_sha256": "05db9f408285d022b12a3f1597e20bd86c35956b34aa46a83e87e700a8b01a91"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Pick up both the curvy orange bottle with white section and the bottle with curved neck design together.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "18389b4939845b93b705d0498730ecae0d32a7740f7a141cfe1cc4f182262fd6",
+      "python_rng_sha256": "048933a4ce2b72a1688def05b2c2984497dd5199b157feb536044bc0ca56d6e6"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick up the brown cylindrical bottle with label with one arm, grab the white capped orange plastic bottle with the other.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "3dbcb963cf83384b92a579b3896f25a62636f9b981b308c41b076d4ef24c3a0b",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Grab the bottle with ridged orange grip and grab the brown bottle at once.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "92b76a9abfdc0e164b57fa7ee7800f781fb6f04070443146502239beda72e67c",
+      "python_rng_sha256": "8650a361f0ca3bbcd779b624c7c506f1f4cf11277fe49ae3e4e3d2e6b1f25afc"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Grab the brown cylindrical bottle with label and grab the bottle with yellow sticker label at once.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "778f8da39c7dbfc8414b368c3e0ab65578f97b43eaf2972097f375e8f0260da7",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Pick up the label-covered orange bottle and the green bottle together.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "cdbdbe2e780528c66b9ebea61718733b3c95765ef31fdf7b346fa1261af0db24",
+      "python_rng_sha256": "7cbf8723982e4cf71a99de17052a73f056c0a4802af2eff9e3e366977e25d6c0"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Pick up the light gray bottle and take the orange bottle with smooth texture together.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "821f9ca7d398f26fff55d0e9859c3500473e6d9e8c71a55b87a7525546f91285",
+      "python_rng_sha256": "d7d8d6cbec1036b4e98bfaeba9d8f19cbe94622d98c17adf07c60749423ab3fd"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Pick up the shiny red bottle and take the plastic Starbucks bottle together.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "56abf0f43f0ab6d67f559cd617b2d6cc5d85a08789ede85527c16600f37cd1e6",
+      "python_rng_sha256": "689dc53074e46038a81c27d7e0638303586641f0518c716bf34734f6a09f0902"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Use each arm to grab the cylindrical bottle with curved sides and the blue-capped plastic bottle.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "9bb2030946a91370cb62fa43cced89cfcdd63c4d366244139b329da57fdeb99d",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Pick up the medium bottle for liquids and the medium bottle together.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "05e240ecbd52424f6b716aa4141de8f06b6cda59764e2e4b357041a4498f8d76",
+      "python_rng_sha256": "dce8651a6a5be4154b077cd09fbf514accf11da7f4616defae926845d1f52d19"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Pick up the hand-sized yellow plastic bottle and take the liquid container dark brown plastic together.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "0ac925ada3c8b645427a4edf34bef097bf4c43ae4c45581c753e3910aae8385c",
+      "python_rng_sha256": "53da19bcbec1047ee101d86f93409fae709c383491e643ee3bc670d1af86063c"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pick up the medium plastic bottle with one arm, grab the green bottle with the other.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "c0387daf7f0f68fbfeafb5309562ce3d0202371b419ac755284ee4544f9b598b",
+      "python_rng_sha256": "79d27151029f9d2dacfb60ca81970fa373a454f3278e5d79ec3ec9babd2c26e2"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Pick up the bottle with red screw cap with one arm, grab the lightweight plastic brown bottle with the other.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "f8be6b63453e96b2cd98b82f87c1178aa3e803b06c6c8a7e7d746fb899208166",
+      "python_rng_sha256": "ee676ebf22134a85e62e3eee454776d7da20819095d4cd156a777d54df5c592e"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Pick up the bottle with yellow sticker label and the white capped orange plastic bottle together.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "0deed55ff0d8931ec0f0ff656e433aeb24372ebb3ff09924ffd80afd0e815924",
+      "python_rng_sha256": "683d667cab60e2508912487426dd2163bfceb4a29a0d45d56dccaf4dccb90e64"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Pick up the curvy orange bottle with white section with one arm, grab the hand-sized bottle with ridged bottom with the other.",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "a8dc697ef6c56379268c7cf0c4b50b90ea803299f22e451f720421394aef4108",
+      "python_rng_sha256": "d9250ddaf937997191210799ac3992f149dc46294848d6ec54fc34b958a8d1b4"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Pick up the light gray bottle with one arm, grab the hand-sized bottle with ridged bottom with the other.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "2c672fb89ec5ba303ad4092acd1d6794eea30129974253b5f6ea8b5c4f7abb92",
+      "python_rng_sha256": "d145e5010466556b2a70b823f99054bcd3e177439a8d5f463443be1679893f87"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Use each arm to lift a bottle: the brown bottle, then the blue-capped plastic bottle.",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "776e302bf842d5447fa5c24f0bf7fdc72933d8e25a55701cb29503f5e7fe5a2f",
+      "python_rng_sha256": "0343297ee1df3e17e7050756c29733c57ab4834a0f2ecba07cf3d18999ffe79a"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Grab the shiny red bottle and the bottle with curved body at the same time.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "9996123c3cfadecbdc5034f8604dc44b5b3d0d846e72d51527eb4d487b53f00b",
+      "python_rng_sha256": "03d1b77deb6ed1a10a3e7d2c07d620a8e420a5af3e2a255515ac745aa40aa0a2"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Use each arm to grab the bottle with yellow sticker label and the yellow rectangular bottle.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "8b1876fd373ddf04c02de7c068367c9067f83b0aa48e9449778425719d69dd4c",
+      "python_rng_sha256": "b6d371b1830567cde0a4ceabbcbfbe5eb34dc182da904e976b55d7939d2867ae"
+    },
+    {
+      "scene_seed": 4300142,
+      "instruction": "Pick up both the liquid container dark brown plastic and the bottle with green label and white lid together.",
+      "torch_rng_sha256": "a3871e9431e5dc3cf8a5b53aa3d66e4040a9c3e0a801d9b0e3d5fb888e4b13dc",
+      "cuda_rng_sha256": "70d8315a7d4eaa2da4328d4fcc5663cf16498ec0c12d529547655e87332d23a3",
+      "numpy_rng_sha256": "70d6e5bc85bb2a646cf56ca69e5bde7e5b8b3d8ccefef3cc5b7e197d8130c20a",
+      "python_rng_sha256": "0a60aa2dccd9de1308114b038ea45a05490cc70cdec347a1981dc64c0b7ce017"
+    },
+    {
+      "scene_seed": 4300146,
+      "instruction": "Pick up the glossy brown bottle with one arm, grab the green plastic bottle with ridged bottom with the other.",
+      "torch_rng_sha256": "9029b573f59fdb7bb0eff3637836e57d82ab7671961ada6c575e51fa25e5343b",
+      "cuda_rng_sha256": "5e74c832057e7098935f77d59092c9bd50ac28e13615f0e0b81a08c4b650b6de",
+      "numpy_rng_sha256": "c57e985181e4ac7055220b8978a37ec64a2666cd708155f2932f6ad6bb180854",
+      "python_rng_sha256": "e4a53caa204e35c4a80f0d2768e1acd4cfc1711b555e22321ed79f242dbd736d"
+    },
+    {
+      "scene_seed": 4300147,
+      "instruction": "Pick up the hand-sized bottle with ridged bottom and take the shiny red bottle together.",
+      "torch_rng_sha256": "504e12686e64e81f42e947b8978ab99c9bfb01f6e13c486fcc9b0daa74612c50",
+      "cuda_rng_sha256": "0ca42f2b4b85b5ea23700b6c154156e3288cb8719d2d86b383d5887dd4dfd700",
+      "numpy_rng_sha256": "cc8e1cfade1f55ae6facc18ed7d9a7720981209551cd1f888d485d898414ee12",
+      "python_rng_sha256": "7c74bbf1de5953d0bc3d6191a621d64166ee06119399a42728f507b1f61413f7"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Grab the bottle with ridged orange grip and grab the yellow bottle for liquid storage at once.",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "cd6c2b897d93e76d861de8fc7b7de05535f6d4352db39a0e94f2c167f0eb38b3",
+      "python_rng_sha256": "7ff5b002d52e88475e072f175f44ee517f4677c1074397a0efebfbfec14b4c9b"
+    },
+    {
+      "scene_seed": 4300150,
+      "instruction": "Pick up both the liquid container dark brown plastic and the bottle with white cap together.",
+      "torch_rng_sha256": "94d6754195ce8eb8f4d70abe0b25b734004ae099ca28405446724b1fda828517",
+      "cuda_rng_sha256": "246b4c619ff8b572a14120a278a646b34049b11f3dfda8e37dabd673f3a784de",
+      "numpy_rng_sha256": "2c6b1a5ca5bd19028dfdbc0a86e7120f83dfe2f8335340b8c414705b8a5c7e8e",
+      "python_rng_sha256": "0161641c37bb55f69f165e3c7683da4fa938c4d11e99438ddc4e2efa74afef1b"
+    },
+    {
+      "scene_seed": 4300153,
+      "instruction": "Grab the yellow rectangular bottle and grab the green bottle at once.",
+      "torch_rng_sha256": "c2df1984d9897f1b21bd2d7144ff9df7afaed0f2793a98294bd2c9b2ec72ad72",
+      "cuda_rng_sha256": "17d8c56a4fbad5344bffd52962adb54f80546c642a1d280ea63e716b24667d81",
+      "numpy_rng_sha256": "ed9e60de70a08838fbd17c6383e8ccb7631bced8f7e717eb3034e03ad4ab9c29",
+      "python_rng_sha256": "ecf9f1c60ee2992910d82665b5aa8f48b13bb480d7cb9cd9f5022e2da511f0e4"
+    },
+    {
+      "scene_seed": 4300155,
+      "instruction": "Pick up the bottle with green label and white lid and the plastic Starbucks bottle together.",
+      "torch_rng_sha256": "9b9465f4f93b24f368d9bf3b5d92bffa1b1513ee72450ecfa5eba0a301f1b807",
+      "cuda_rng_sha256": "fdc8cfa3fae7379e21217997b236989c61239b9b411461597bf94ef9b8a3afb0",
+      "numpy_rng_sha256": "22511d2bce2bf8341298bd591a49e6fd408a29c0f5d5be0820c75d8377d7b2a5",
+      "python_rng_sha256": "906cfa28776617bb533245beb0fff2d19ba662a7e4e9b11d6a20ebde3022d906"
+    },
+    {
+      "scene_seed": 4300156,
+      "instruction": "Pick up the cylindrical bottle with curved sides and take the green bottle with white label together.",
+      "torch_rng_sha256": "e67b8e5dc2a04ce5cf1866360e2616b0c0c2076d67d00ebffaa42085a9262ae2",
+      "cuda_rng_sha256": "0d5dcab90c77f54acba9f015b280ea2949e6af2a27ee4c9d846ebf4c131b0d47",
+      "numpy_rng_sha256": "ee0bd807f137c6c62e6e1a20c2c7033e22840d5730caf18035c46a017d214fbf",
+      "python_rng_sha256": "d7779d15441da231013012605bbdb233bc029dc890fb9567a35dc6fa8e43f918"
+    },
+    {
+      "scene_seed": 4300158,
+      "instruction": "Grab the green bottle with white label and the plastic orange bottle with rounded base at the same time.",
+      "torch_rng_sha256": "a8e19e9da7a455d60326fe0ca5e82ca893bdc6e90b7549b140f5899fe3c96cf9",
+      "cuda_rng_sha256": "2d396904fe6e25c007ef3706d321633688ad5ccc8f8ac70bd974847a2027bb46",
+      "numpy_rng_sha256": "d91cacb1d6079800bbff705655dffb3bbc26a184b735e96a603fbfa99cb4292c",
+      "python_rng_sha256": "c51a1b631a7c8ea11b8e93c7c8245603eb6231f146f0ebdd6c6c38b5971ada57"
+    },
+    {
+      "scene_seed": 4300162,
+      "instruction": "Grab the bottle with ridged orange grip and the plastic bottle with blue label at the same time.",
+      "torch_rng_sha256": "dfe53a7ef230977c2e20b093f3277d2db3e86ddc371d6f48efe6d17207d08679",
+      "cuda_rng_sha256": "82b3684cb72a06fe28c72c6f63a79993872c897cf1053053c7a36d9a05c838e2",
+      "numpy_rng_sha256": "127196a8c36292cd0198153e19d2554af68f84cbe6ecdf70bc726620d7576982",
+      "python_rng_sha256": "ba9dd53b52dc77985074938ddedccfdf8ec56b546c7ef334abeff06b5f1b3648"
+    },
+    {
+      "scene_seed": 4300164,
+      "instruction": "Grab the plastic orange bottle with rounded base with one arm, grab the bottle with rounded edges with the other.",
+      "torch_rng_sha256": "c8ced894b693e86a25e0b0bfe4787d6d590a7b88e6ca469503c4ed8b96592b1d",
+      "cuda_rng_sha256": "0ca53a1c0833fabb5332d8ce518378f8afc7f094b6e61cf7487061e75a2aebde",
+      "numpy_rng_sha256": "a6655b832603fa8832d30304731053f3246d3d822b40c5dd18939dd9f84568a4",
+      "python_rng_sha256": "14a29ded9aa0084107bfe41f5507123ce13fc5d9100830400b2f4c5c311330ed"
+    },
+    {
+      "scene_seed": 4300165,
+      "instruction": "Pick up the bottle with coffee-colored body and the lightweight plastic brown bottle together.",
+      "torch_rng_sha256": "d70a065e1875316ae78be4c60c91488115f0aa91b49bc2fabfe79bcffa75d44e",
+      "cuda_rng_sha256": "c2d607bd8f9471e78c57d3af2f137d653ae7f61082e0cbc1c36cb10f8c9484e5",
+      "numpy_rng_sha256": "73e8ffe2c21d751c05099b0b217098b1dc6091854380fe899d0abf8e58ec9b6a",
+      "python_rng_sha256": "13f3331d2c25878e4886cf6d6844617b5adc1ac6cfadb2a7ea2e1a66c72f4d0c"
+    },
+    {
+      "scene_seed": 4300167,
+      "instruction": "Use each arm to grab the bottle with curved neck design and the yellow bottle with white cap.",
+      "torch_rng_sha256": "6720ba098edc0abd09b1bae1fdca7ae99ab71b8eec0591e9ef0cd38a296b0b98",
+      "cuda_rng_sha256": "349a9db7712b4bbcbc70fa35b9e6f24df830611fa21f9064e602b73fd90ba611",
+      "numpy_rng_sha256": "13e1470a6ed016332e78f0f6566e1ace40e27366a066a650fd610669c12716f3",
+      "python_rng_sha256": "0b8f40bc1f2eae2ec21c268f939bed8ee13a5976e2c8bcf1e21b9649fb3bc029"
+    },
+    {
+      "scene_seed": 4300169,
+      "instruction": "Grab the plastic soda bottle and the green bottle with white label at the same time.",
+      "torch_rng_sha256": "6fc5a4e2c756b8e35db3279a9a0686c8581dc401ad9f3b01965370cd1bb913e5",
+      "cuda_rng_sha256": "3a4f84dd72860c265212e27a83191897e5dcab017af5ebc948874ffb1a48b78d",
+      "numpy_rng_sha256": "5366ad6aa43d606d645bb94b97a1aa79903b9af6b0e0a155a923176c282390ce",
+      "python_rng_sha256": "bfa3b7348d7de8c6c051d195d45744f0d7bdec46c4aa7f1288ce6dd5e062c644"
+    },
+    {
+      "scene_seed": 4300172,
+      "instruction": "Pick up both the bottle with yellow sticker label and the shiny red bottle together.",
+      "torch_rng_sha256": "70591fba488b5c3201776eb14c26cf9e03b42409a5a81cf68faa4651821dbc5d",
+      "cuda_rng_sha256": "9b3e68f639488864e5fddffef4c016846d0a466a787265cb10448c4faf2cba87",
+      "numpy_rng_sha256": "0b487ba62a82425333ecbc381ebfaece9656f2499d55ce48a18134aefd95ba58",
+      "python_rng_sha256": "d28b2ef38e665f6d730113fa38491dfc6fc10dff50d247b710b8113160cc41bc"
+    },
+    {
+      "scene_seed": 4300176,
+      "instruction": "Use each arm to lift a bottle: the plastic bottle with blue label, then the bottle with yellow sticker label.",
+      "torch_rng_sha256": "c8326b435650091782f0c5e90093f2293de8030cceae5461bc5c799b75977ae5",
+      "cuda_rng_sha256": "b6607ae2aed3b586da8298c02c7f02709412b93dc4788441964983bba06f5212",
+      "numpy_rng_sha256": "aca64e85417a677701f4c4e22157aca08c6961c936427375394b514b21528d0c",
+      "python_rng_sha256": "2539668c2e0e694d1ee0892c7eaaac5f16733b8b0622f48717f6b94fbf29ef01"
+    },
+    {
+      "scene_seed": 4300179,
+      "instruction": "Grab the bottle with white cap with one arm, grab the green bottle with the other.",
+      "torch_rng_sha256": "d8abfaefa61d2416622536a1cf95547f80616553efd8a05008c0b023fc9d5717",
+      "cuda_rng_sha256": "e14f4841179269f5e65bc97f3f1cd58f7fa480bd1d9e7a9b17b1b4c1dee3a238",
+      "numpy_rng_sha256": "ac9b7dc441dd9e6dc6c0b57484126e73f12a48e9354145b57acfe7895cff4a6f",
+      "python_rng_sha256": "e637876e93675d2f999305bc46bbb54383571e878b469c947b1e153e7acce47e"
+    },
+    {
+      "scene_seed": 4300180,
+      "instruction": "Grab the bottle with yellow sticker label with one arm, grab the green plastic bottle with ridged bottom with the other.",
+      "torch_rng_sha256": "c3f069b1f2051e9c8245b406e2c920f02c3fe153df21aaa8bafb679651c4286d",
+      "cuda_rng_sha256": "29793e97ca43621f268434034195c27843cea540d651c31bbcac2f20868a419e",
+      "numpy_rng_sha256": "6d57b13da9d50641d34e6cc6f69b8834fe4c5ebdb023937bb459cc8b7af2bbc0",
+      "python_rng_sha256": "ef66868fe60f287969f014b99ca8830ca2ed6c844fa1661f9dc8f69e1ea69087"
+    },
+    {
+      "scene_seed": 4300181,
+      "instruction": "Grab the plastic soda bottle with one arm, grab the green plastic bottle with ridged bottom with the other.",
+      "torch_rng_sha256": "34f0f37d4f3ed04835600d7f3b3a25b0db7095954f199efb767f49573d11db5c",
+      "cuda_rng_sha256": "32ca4830be16a387e53f587e60bc56edc7fe8f6c35b292e0d483755fa4a49072",
+      "numpy_rng_sha256": "cc16e8e2cd1691ccba78b8a042d6795eff586457a0bbba5368d61ec9a015fe2c",
+      "python_rng_sha256": "d34c3f102117a02906cba9a2d242f212ec584bf9584077fc4d1661b708996e9c"
+    },
+    {
+      "scene_seed": 4300185,
+      "instruction": "Pick up the green plastic bottle with ridged bottom with one arm, grab the cylindrical bottle with curved sides with the other.",
+      "torch_rng_sha256": "c02073d17fab5827ec662531c8e10790384a4460e57fe9bf9994748bf54c7e30",
+      "cuda_rng_sha256": "cb02c5e98047825df20468dccb4bb5e6ea650ef57bdd5941e713ad744cf32cef",
+      "numpy_rng_sha256": "b8ca754f6053c8e7fe3b58e965f2224b56f3eb374c1f4200bbe98ef18491ce4a",
+      "python_rng_sha256": "3e60bd1b9f9241eaf981cee19694ffe064353df6bc6e828e3e9868f79e626945"
+    },
+    {
+      "scene_seed": 4300188,
+      "instruction": "Pick up both the blue-capped plastic bottle and the cylindrical bottle with curved sides together.",
+      "torch_rng_sha256": "61c25818e5adf3e618d4ba2fb5a2cdc0db40b351c90490375aa538ad6eb87560",
+      "cuda_rng_sha256": "fc32a41f73b6f30298d0d2cf4617f2a956df8ba943d4004d3b7353b06eb1e9f3",
+      "numpy_rng_sha256": "92f4d6ec2df886d3c497f4ae2131f56ae2908e8fd785f251d607170d9ecf4970",
+      "python_rng_sha256": "95ca2152270bc2141c4f108fbdd1eeccd23f6f8db4b88a42f051f30ae29b2b67"
+    },
+    {
+      "scene_seed": 4300190,
+      "instruction": "Pick up both the green bottle and the plastic bottle with blue label together.",
+      "torch_rng_sha256": "376dccd6b0c135ec3d121795e6da5f215a20aecedf03ab8e44494ac567f4633f",
+      "cuda_rng_sha256": "8a22fa310e711ff145942c69f5a26682b3f5723e75a8d29441eb67551e199842",
+      "numpy_rng_sha256": "e9d3e67697d8074204318e3a0ef5a1c25caa60e9bc1cef170898b8bfd05c604f",
+      "python_rng_sha256": "30c38559e1062c5c483fccee92227adb489e8c04c52faae7f246cb7432d5a276"
+    },
+    {
+      "scene_seed": 4300197,
+      "instruction": "Grab the brown cylindrical bottle with label and the brown bottle at the same time.",
+      "torch_rng_sha256": "e110b4fc738a82036bfad67de0aacf83bbc55d2726a45eaca1f7f6a2da4ee414",
+      "cuda_rng_sha256": "9bc8f99fc5b0fdea76ad15a24ad342294eaf1578e68a68dbe86dd862e3da3f64",
+      "numpy_rng_sha256": "9b4fad65e0e9b25aa6ae6542db8f42c358ae4220e9b756ae15171729846eb814",
+      "python_rng_sha256": "439e7b469ce9094e0e0db358f430cfbe9ddffd7b0eeb283ae787dc97c561f37c"
+    },
+    {
+      "scene_seed": 4300198,
+      "instruction": "Pick up the plastic orange bottle with rounded base and take the hand-sized yellow plastic bottle together.",
+      "torch_rng_sha256": "e9935d4c156fae703fa759538480358f33f623569dad36a00e6f33ecac25f7b2",
+      "cuda_rng_sha256": "68e2960facea6e4dd78eaf4551bf0bd99b15fcc5474518cc34332228bb715a0d",
+      "numpy_rng_sha256": "922854c5d42753db9a40a37ca8b587c9656e2d3aabe1e03277eb5f66dbe68c71",
+      "python_rng_sha256": "b4df7f69c3f3c293a3ffaccb4c0d45b8ba8635ba3caace91afa3cd932f64eef0"
+    },
+    {
+      "scene_seed": 4300200,
+      "instruction": "Grab the bottle with ridged neck and the medium-sized plastic bottle with capped top at the same time.",
+      "torch_rng_sha256": "84fb8a7ec367538541b2fc141afd7ca02805cef913ca42c18bd627bb10aaa624",
+      "cuda_rng_sha256": "d0c5dd05bb8c08322c0643d1cdf1f2aada9d578cd6d5b08c2d60776d3ef565af",
+      "numpy_rng_sha256": "7b03c7ae0f7c13b3ecd046a33d8256caf448961ece940b5a1a105ad7ec40173c",
+      "python_rng_sha256": "3437459f963c7a35d92920f58d0001363a290f55a4d73ae36613f8ad475e5de0"
+    },
+    {
+      "scene_seed": 4300201,
+      "instruction": "Grab the cylindrical bottle with curved sides and grab the bottle with curved neck design at once.",
+      "torch_rng_sha256": "bcf8ed48eaa77928b59c61039abeb8b5fc0d314bfb653d9b5ea444914875a2fd",
+      "cuda_rng_sha256": "77a84b1d911fdaebeb14116d8767778e617a0af9a2acf5179d7c523ce88173e6",
+      "numpy_rng_sha256": "126b0487631373f2a58784c2364ef75dd9be7da83d5c799db2d5c9924ed0178c",
+      "python_rng_sha256": "cc36d8edb483536c04cd90c2cb52c8b63aedc8b22ffb7fbeaf8829793ecdfe93"
+    },
+    {
+      "scene_seed": 4300205,
+      "instruction": "Use each arm to grab the plastic orange bottle with rounded base and the green plastic bottle with ridged bottom.",
+      "torch_rng_sha256": "f102bf1b9998a6a43a1c7c0a2bd5087af9be83b68e05ccdf6e7e2d1b4fd092b2",
+      "cuda_rng_sha256": "2eb6d55e9cb10a3307f0f7d8253f2dd0c55dc739614728d733fa284f83d1dbcd",
+      "numpy_rng_sha256": "0f6ffe70c2c152aa5f48e42e7a8d73113105bb869acc7321de994d5bb72775d9",
+      "python_rng_sha256": "5e39f164f6c77549cc1978cb003b142e7720358bc87eecd5ad67c427ecd18c20"
+    },
+    {
+      "scene_seed": 4300209,
+      "instruction": "Grab the plastic orange bottle with rounded base and grab the brown bottle at once.",
+      "torch_rng_sha256": "32f5bebb4fd570bc2a8e7a4e99b82f944eea8d023eebc7b1bf644a2a6716ac9c",
+      "cuda_rng_sha256": "f47ac709d49be6c82666eaef91396ff6f7a7c5e16ee583014af564b666ff7e6e",
+      "numpy_rng_sha256": "b54ce890bfea0c597f5cf8dfc8d95ba8be3829e5fb5fb84148162dc7c188b5a3",
+      "python_rng_sha256": "0cafea031076e257fcbb6692b77a5892037d36e95d6badf40032c92a132ea657"
+    },
+    {
+      "scene_seed": 4300210,
+      "instruction": "Grab the curvy orange bottle with white section and grab the bottle with curved body at once.",
+      "torch_rng_sha256": "e5dd22c5e9b473a2279e7cb5502cb56e52549d9b268f32ea80527d42891c662b",
+      "cuda_rng_sha256": "4958baaea192edd0c79f1b6b485f4b961dbc1cb25a82b63eefa01bc665c81359",
+      "numpy_rng_sha256": "7f698a7ebe910af308811d9c79874c5cea27ac3c73927232b248a0dbd2029d36",
+      "python_rng_sha256": "01391e7649e6ac5de1986b1b06cd738db24ae9e8e2b02c45288d479ca8062c07"
+    },
+    {
+      "scene_seed": 4300212,
+      "instruction": "Grab the green bottle with white label and grab the glossy brown bottle at once.",
+      "torch_rng_sha256": "af9494d823a28e29e62390143f1f322f87b49b5595abbca09950ee2aefe24873",
+      "cuda_rng_sha256": "f7d94acf813b1bb01b8183e6b865286e0ee834320e7c2d5823fa178a8dccc50b",
+      "numpy_rng_sha256": "60d598b1bb6efa67cf5a34351d856bb2704c98a9412d72bd2bd258edad41e4e7",
+      "python_rng_sha256": "c9a22cfb7fc998db8cdeac1c6a53c8dfdfcde2c856abab752a38d1a025f161cc"
+    },
+    {
+      "scene_seed": 4300213,
+      "instruction": "Grab the bottle with curved neck design and the green bottle at the same time.",
+      "torch_rng_sha256": "53dfca55bc361cb0e002fb53322e33b629d8d85164c5a0fd61f95e27df01b872",
+      "cuda_rng_sha256": "ab01164de77fe5d71bcf61e206f1f6634147079e2bf90a25164d2eb8bb1ca1ff",
+      "numpy_rng_sha256": "95fb56d60a90ca95a62095d820dde2183cc5fd39c672625e678769ddbebd26d5",
+      "python_rng_sha256": "ab3268425e02aa21cf9eb7ef0fe96021a3bee45e55405809eedb2f2d9c5051e2"
+    }
+  ]
+}

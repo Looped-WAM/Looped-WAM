@@ -1,0 +1,805 @@
+{
+  "task": "put_object_cabinet",
+  "episodes": [
+    {
+      "scene_seed": 4300009,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the soft block of bread inside with the other arm.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "a85a099159dabe849c1945201dfeec3dbdd854570cf949449d60d6f62306a260",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the light yellow cleaning soap inside with the other arm.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "7efd03d01954a9d7258325e5c92444dd31048f0a672df94138bb52432c875968",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the bread with golden crust into it.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "bd0efcac475f062d8ab81c1b0521205dbf4dcec04c87281904024af3277eef76",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rectangular playingcards pack into it.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "d3338dd3669dc156b5ec44050c925c5ecc57c3eb977561c8aceea7c8b89d8924",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the medium bread loaf with soft crust inside with the other arm.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "8002a4659549040a1f0108231d6c78b05ee5be8b6131a52bdfd064c338a319f0",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rectangular phone into it.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "ee69c2530d4af8856d58c99aba9b2f8e955bc831169aa25dff6cdad7ba45ac8b",
+      "python_rng_sha256": "af01fcd9f3b149361965fe04afedba44fccba8ab0ef2266af3f9a9bc8024ebb6"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the playingcards with red packaging into it.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "594daf00d26ace50db6278eea0c522136ffd2432f9cdb3b8d592e87414b01f69",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the gray base toycar inside with the other arm.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "59437ed541cf4393e8bc7b1946c3de4b6f171b4110869aab7c531b46ba22afd4",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the toy cube with orange and blue squares inside with the other arm.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "68f08fcac2a64d0d4a033a1b4598b96a794c276bafc758c6e4579dfe0c705a8d",
+      "python_rng_sha256": "60c6c10cf988de91cab9167f992741e6d8e80b5abf6f5fce44f1a6d2fafe30ad"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the medium bread loaf with soft crust inside with the other arm.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "bd1af2d10fb5a3f50041238425dd3d747fc3b05f47deac508603f70739d55aad",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the smooth soap inside with the other arm.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "3f9b02edd72562c4eb19a677c9f3336e1c670539480295932a0b08087b98e637",
+      "python_rng_sha256": "2c129515719e50e1110a6a874bcb98a51ed3f36ab5c07b2b152163ae0f158564"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the small rounded plastic mouse inside with the other arm.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "466962b8159fb6484405bcc187b120ed82e7fdd63f14c943a63f9fd0165f3438",
+      "python_rng_sha256": "1d1ea1ae46934057ff7394a82213a9854d6155aa874cb866087e8e73f73e5d47"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the square bread with light spots into it.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "5d01b278dfeda973248bf4807f08d803f7d36e27e1a83fd7604080aed3e610b5",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the compact toycar with shiny black tires into it.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "2c54f816dbb273a054142ff13c53676e30cb309f6bf932ad33ac0aed24080c15",
+      "python_rng_sha256": "e8830e72ff502e99753f983d1a2ca1460d8a60e7c0917cc3bdc62b017ded466c"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the medium bread loaf into it.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "b7ec5f322bda76049fbbed9a552433284a2cf052c062c844c0133f443a76804a",
+      "python_rng_sha256": "e02af358a4bdcd935a71e38406a1c139b38a2e921e61988cc406b08f83c6f2cd"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the rectangular phone into it.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "c3f9ef3bb16e02c0bcb38ca7d974f4f0f5a2166be41c869abb265112736452bf",
+      "python_rng_sha256": "79d27151029f9d2dacfb60ca81970fa373a454f3278e5d79ec3ec9babd2c26e2"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the rectangular red playingcards holder inside with the other arm.",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "a624eb808e97a307b8db6ab253a34fd62708cb4d79caad8e4a55bdbcdab5abb9",
+      "python_rng_sha256": "ce426136147819a2fb6453ef3b47bb8fba8991945f6b5c6c7db9c28108108aeb"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the gray base toycar inside with the other arm.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "e41f8ad0df0f0eae1614b77762d61aa9a754434178f92319d1c3a609ff467e9f",
+      "python_rng_sha256": "5dee1e62893f438529351c8e0cec7125c8a51b5d46d6dd1e04fc5d14e0bf1dfb"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the toy cube with orange and blue squares inside with the other arm.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "07c0d3656fcddc6bb453ef71674eacb1bfbae720150c6b7d66671861253419be",
+      "python_rng_sha256": "b6d371b1830567cde0a4ceabbcbfbe5eb34dc182da904e976b55d7939d2867ae"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the playingcards with red packaging inside with the other arm.",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "c1b83d519d0d30f7d5e065a6a05803c8c38bae1ed40163e10b301fb8fc0aec94",
+      "python_rng_sha256": "7ff5b002d52e88475e072f175f44ee517f4677c1074397a0efebfbfec14b4c9b"
+    },
+    {
+      "scene_seed": 4300150,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the handheld rubikscube into it.",
+      "torch_rng_sha256": "94d6754195ce8eb8f4d70abe0b25b734004ae099ca28405446724b1fda828517",
+      "cuda_rng_sha256": "246b4c619ff8b572a14120a278a646b34049b11f3dfda8e37dabd673f3a784de",
+      "numpy_rng_sha256": "dd1e5e76baeb564adbe5067378e099f94518dc44b3db1388978efa0a8ea829b6",
+      "python_rng_sha256": "0161641c37bb55f69f165e3c7683da4fa938c4d11e99438ddc4e2efa74afef1b"
+    },
+    {
+      "scene_seed": 4300158,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the metal and plastic stapler into it.",
+      "torch_rng_sha256": "a8e19e9da7a455d60326fe0ca5e82ca893bdc6e90b7549b140f5899fe3c96cf9",
+      "cuda_rng_sha256": "2d396904fe6e25c007ef3706d321633688ad5ccc8f8ac70bd974847a2027bb46",
+      "numpy_rng_sha256": "88957315e266fd64040bdb703143be293146b8aa7a688761f4e11f8f65bf6f5c",
+      "python_rng_sha256": "c51a1b631a7c8ea11b8e93c7c8245603eb6231f146f0ebdd6c6c38b5971ada57"
+    },
+    {
+      "scene_seed": 4300159,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the toy cube with orange and blue squares into it.",
+      "torch_rng_sha256": "e0c16a6b23bbde6f600cd08107daa61d57e71006455c07990eef9366c15d9a10",
+      "cuda_rng_sha256": "15512dc467457b8741074e2f010dd5c5f6737de8e807f53ddaf4b7d4092fa19b",
+      "numpy_rng_sha256": "6a08669f7fef9a486b4a2d66905810353f17d71ae1f03d0f7d572414877982d9",
+      "python_rng_sha256": "1d0296696e6f35e79797463790ba65517e4a6edb47f0fe56ce58fa5a3657d8c1"
+    },
+    {
+      "scene_seed": 4300166,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the metal and plastic stapler into it.",
+      "torch_rng_sha256": "491ba7e7aac131a014a6cb78b742d654911e08aca3b0e77fefff2e697eb1029f",
+      "cuda_rng_sha256": "6284f23f1590edc39c83b1bdee63b0c773701408cce426b85b2e3b604614f8c4",
+      "numpy_rng_sha256": "6bccffe2b31ca347bcf82261f44ce0c94629ce5faf9aabe5725855dbf7eaa11c",
+      "python_rng_sha256": "824615865070aa3caba8627aeeb055ed98ff1c009235ca1c5322fbaa7a8d3e4f"
+    },
+    {
+      "scene_seed": 4300168,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the playingcards with red packaging into it.",
+      "torch_rng_sha256": "8fc4545d7906fbf7de0b562466f976a80dae774952f9a537e25be353dd0ec687",
+      "cuda_rng_sha256": "3a6e794842f5a2b5caae08d30db841b1a7f4eaff7f65409e2a02aee06e27345b",
+      "numpy_rng_sha256": "7017dc27dc842242cf68bc313767c98feba1e99969f07a20fee0bf718bdbb450",
+      "python_rng_sha256": "c7a3c1c19a95c39d66048514149db8d684c1f096e53aad66e29a02d12aa4cf99"
+    },
+    {
+      "scene_seed": 4300171,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the bread loaf medium-sized inside with the other arm.",
+      "torch_rng_sha256": "c7ab150e1df58ef519aa832d88d1bae9a4f413a8e81dc17e61caf4f0fd912ff7",
+      "cuda_rng_sha256": "4096465a0d9526b1b4637fa4594f0103c63d1657bc43ea4c660efff52a53c85a",
+      "numpy_rng_sha256": "252e89abf97c7f555f299a1af87cb19f0f4f953c8e12b95525289633f43d84a4",
+      "python_rng_sha256": "b788d18522bacebabde22e38c8da7afe789908115a6d20362e3ded6cbc9326c3"
+    },
+    {
+      "scene_seed": 4300177,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rectangular red playingcards holder into it.",
+      "torch_rng_sha256": "1bf69713ea38bccd8847e5d921e3cd2eadbd2a04fd90482b65017674beba9603",
+      "cuda_rng_sha256": "6dca0f3182623ad4c81ef93427814e59cc31d9b920207e2fc288cf4e4a34b1b0",
+      "numpy_rng_sha256": "4efda43d6b26352ac2d0d67ed99cb5ba0e974673d43d9ed4a1359fef34fd3328",
+      "python_rng_sha256": "68722c1be409047b9d0c0f89692bfc38750a86e81c323532138dc20af24abf8d"
+    },
+    {
+      "scene_seed": 4300180,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the small loaf-shaped bread into it.",
+      "torch_rng_sha256": "c3f069b1f2051e9c8245b406e2c920f02c3fe153df21aaa8bafb679651c4286d",
+      "cuda_rng_sha256": "29793e97ca43621f268434034195c27843cea540d651c31bbcac2f20868a419e",
+      "numpy_rng_sha256": "f99516602b8061621d4a094560130a0e75d01449542e14abf7981bc628242972",
+      "python_rng_sha256": "ef66868fe60f287969f014b99ca8830ca2ed6c844fa1661f9dc8f69e1ea69087"
+    },
+    {
+      "scene_seed": 4300195,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the hand-sized dark gray mouse into it.",
+      "torch_rng_sha256": "c3d2b7ec243cdace735b98f3ac829a6812eabc090e558ff56502a2a2720de016",
+      "cuda_rng_sha256": "b3fcb2eda967e19f6dff169ae5cb7f5cbfcf61d126f7591aeb667adb2efbd15b",
+      "numpy_rng_sha256": "2dc8336c957110f31ca4f283a786ce16568324d5aa3a92fb175475f3513ef6d5",
+      "python_rng_sha256": "3439766537b664af997edb424086e5af90d5b168dae80fd9c6c7b4e51179b227"
+    },
+    {
+      "scene_seed": 4300203,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the toycar with rounded body into it.",
+      "torch_rng_sha256": "1a8de73f9e1b170e7fd2ad4d3dda1222b99aa52f049e3bf22788ecfe5b4c3b91",
+      "cuda_rng_sha256": "faf6ee4c4800468bc167caa611457a2f84de932459d7fbab81d043f4dbffed19",
+      "numpy_rng_sha256": "d4e48a9dbd26f7977b243d3d2a306d9c255c9d3f1c338eacc69e57d18f58f6d5",
+      "python_rng_sha256": "281dc9432468d318d0f126f2abc74fd9e6d7c219b7203e21fa04e89631947ff4"
+    },
+    {
+      "scene_seed": 4300208,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the palm-sized braided golden bread inside with the other arm.",
+      "torch_rng_sha256": "56659b3d435ace85fd17a6aa556ba78316431b15410cc587ccea6551ef4ad179",
+      "cuda_rng_sha256": "380c5433874ed5c866a547497ed5063b087dfc04bb06966c09b716c8c5e7ea69",
+      "numpy_rng_sha256": "3fb562dc475aefc16cfe9c6da0fbabd9f97982985e796f36b295ef74a8a9a7c8",
+      "python_rng_sha256": "920d65a1cb5771b5f0d6c03ee05cb311fb2d8cba2215c9d3fe2ffda925a0dde4"
+    },
+    {
+      "scene_seed": 4300212,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the blue toycar with yellow buttons into it.",
+      "torch_rng_sha256": "af9494d823a28e29e62390143f1f322f87b49b5595abbca09950ee2aefe24873",
+      "cuda_rng_sha256": "f7d94acf813b1bb01b8183e6b865286e0ee834320e7c2d5823fa178a8dccc50b",
+      "numpy_rng_sha256": "19c43bbfd7c657dfd7e194ebcebb65fe9b8cceda87a9a23a1d8eccdb2a78e0ba",
+      "python_rng_sha256": "c9a22cfb7fc998db8cdeac1c6a53c8dfdfcde2c856abab752a38d1a025f161cc"
+    },
+    {
+      "scene_seed": 4300222,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the blue and white stapler inside with the other arm.",
+      "torch_rng_sha256": "a666fc0cf796ad2a962a0e9ed7816b656335a928a2fcfbe6e197404426b3920d",
+      "cuda_rng_sha256": "c986b93ab502a48ab6c078e1731c6e08413fa429cd20e2624d38bc182354f7f0",
+      "numpy_rng_sha256": "6a5c53d225b196ad57389d2ec789cf49af2ebe13ae0a577fd61c35d78234d986",
+      "python_rng_sha256": "29985a97fd816eb0708e20056f2e916afac393c1f8411bc45b2108ee6a5fb167"
+    },
+    {
+      "scene_seed": 4300237,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the smooth soap into it.",
+      "torch_rng_sha256": "991b566c24ef31cae8f654a86af73519237e1063dfb18dcd3a1f07d99785845b",
+      "cuda_rng_sha256": "138486a089bb220a9dceeeb0e8c1ff5592c7d8f1db92f9b4734535e9db2bd667",
+      "numpy_rng_sha256": "9adf76e42601a672ade7d7b5fdca2cb0d2d1af071e2d3367d26d3b5fee577fe7",
+      "python_rng_sha256": "b574279edbd4d9dd3221eb597194bb01af4f5ba3e00cadc57f4c84b0f98a505a"
+    },
+    {
+      "scene_seed": 4300239,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the rectangular playingcards pack into it.",
+      "torch_rng_sha256": "fa9dff95866e086cbc4259a3b2a5c543225fd1fe84f0704d8d50e9f08ba69ee0",
+      "cuda_rng_sha256": "4a0a6a0e249a242ba65dfaafe13222b009948df5594f2577e8c99d8c544ea7d0",
+      "numpy_rng_sha256": "4520c8b60c9e6dc626a8b8e89b567102866be83da261812565a29e85b93250dd",
+      "python_rng_sha256": "a3e8ab21bb67f11885470ebee0b9b2823f3545b2375f3bddcef07a668eaaa109"
+    },
+    {
+      "scene_seed": 4300247,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the dark gray computer mouse with logo inside with the other arm.",
+      "torch_rng_sha256": "86a91911550a245f087c871c640cfb4c71e2f22563ff9d2358115d15cb17cda8",
+      "cuda_rng_sha256": "090f7a0fdd70a95557601feef2ceb8ef589fd980e9862fd0d0a0456db0bac046",
+      "numpy_rng_sha256": "737cbb164d62ba366cc9be6259d2bed0121613a86bb959575897f106c1bf75cb",
+      "python_rng_sha256": "4823d09435c6793c3ee9179e2f678fef705bf06e3b57b99fdb9d5d50422fc585"
+    },
+    {
+      "scene_seed": 4300248,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the bread loaf with soft surface into it.",
+      "torch_rng_sha256": "447e5d4b9a631c05800c2317c56667c0ef1234199f5eebb3a3a39e6bd9d04356",
+      "cuda_rng_sha256": "8a9d5f1d1f4d3fd40314c7fcbea280487595fba332229735be5b96d169bf1811",
+      "numpy_rng_sha256": "948929bce62a7f96d95d56e4b21bc3c3980e1202debff2b15fe6e62e617156ed",
+      "python_rng_sha256": "4d858feb8e63a30178eed69809c8accf661ace640ca76aea30db324a277d3d70"
+    },
+    {
+      "scene_seed": 4300251,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the gray base toycar into it.",
+      "torch_rng_sha256": "45311d55dde9cee07d39b4929f56c6eca39efb821548a44d12e0bcc9f2a28d88",
+      "cuda_rng_sha256": "ad5898a399171772c124c44969132c51bc03bf84f1fe27c0c581313553ca0d8e",
+      "numpy_rng_sha256": "ab8a97b937e3893091e42e7ae79a2322d78f35046daab9c3cdff59d0ebebbc92",
+      "python_rng_sha256": "3f3b20e94f532abbfa812c56a983b3cbf4e19812d116e870d097ebac8cdf8631"
+    },
+    {
+      "scene_seed": 4300256,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the mouse with scroll wheel inside with the other arm.",
+      "torch_rng_sha256": "c8af2f036650e988611e21adca010e3e7738102b0029abce12d02279a0f26f0a",
+      "cuda_rng_sha256": "fa3ae3c15cdf6d3192e85812f3c6c043166a3e1725bbd7222041adc2826c6731",
+      "numpy_rng_sha256": "f0b749062256ca7ce8d67edf29e95ca8bbfda118ae1c367eb76e2627975f2bdb",
+      "python_rng_sha256": "aa299a5d4c465afda759e3338f0d6a4f971bd3b24feb05b25bc0d703ffbe941c"
+    },
+    {
+      "scene_seed": 4300259,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the soft rectangular bread loaf inside with the other arm.",
+      "torch_rng_sha256": "78e0d7e26cc1f7bf6cd55a1a8854623c5db9b1797a4dd9b5b188b7f6818ceb46",
+      "cuda_rng_sha256": "e863d3fba5720df9ea7aea1c9b7894bc75f180dac47839b8d911ffb5797d373f",
+      "numpy_rng_sha256": "de15dd24bb62c17c054ee90f45e6c63649188e722fffa96ad58a1f0e294c8e22",
+      "python_rng_sha256": "139f18673cd26ec2ad9c5b2626331999c8873204ffd900ca6d67b7080355fd58"
+    },
+    {
+      "scene_seed": 4300261,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the rectangular playingcards case with patterns inside with the other arm.",
+      "torch_rng_sha256": "14e250825ef1c7eea3f23f7871913d71874d1a5379532fa1bee10e2878734981",
+      "cuda_rng_sha256": "e96427a4e29cd2c058a3fcf29861e4e6770ef5bb6388d922300346d8d46ed2e9",
+      "numpy_rng_sha256": "73f180118ef5f9f7d78a02d6d9096753d2ea51f1504455e93ed6c388c61d870a",
+      "python_rng_sha256": "2d6e18862d2c4220d0ae156eff9c7bd3b9fba8a40bd3801d84c69583ce137e21"
+    },
+    {
+      "scene_seed": 4300266,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the blue toycar with yellow buttons into it.",
+      "torch_rng_sha256": "c0d90f0be6494da9f6744e1d268776041f1e12eb430fb30699b0d13afbd897d1",
+      "cuda_rng_sha256": "127e35df4c3375a6661247489636f938b0b8346ed71ccae8c69b7513ce857643",
+      "numpy_rng_sha256": "cfada63a9bcfd1562265f8676e0636f83895ca724a8e766eb9a997f72760f697",
+      "python_rng_sha256": "5c91f44a04a94d4bcf3d871fed0beab2770fa450049fc8271d5a6a6f7fed29a5"
+    },
+    {
+      "scene_seed": 4300282,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the hand-sized dark gray mouse inside with the other arm.",
+      "torch_rng_sha256": "41b5cc3f5440ac5291dbc1bf422425e49c914c078a33880994e2a6aef8cf7406",
+      "cuda_rng_sha256": "04f60a98b1f72f790b13585488b1d340dead0299ca73a87b70bd0e5f62c6316d",
+      "numpy_rng_sha256": "87e81f1d4cfb1e24ae5377cda912a4775357d0ee2892df9523ead5f8732f8b44",
+      "python_rng_sha256": "78f32ae545195545a0490e246da077fc672fc98e21b3946520d384522d270e24"
+    },
+    {
+      "scene_seed": 4300286,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the medium bread loaf inside with the other arm.",
+      "torch_rng_sha256": "6853e19d2585d611a84f90a4bd88646824ed11a5b6a4840a6e4f6ba032ae162a",
+      "cuda_rng_sha256": "2c65c527075397fd83ac43bc70ab728693fda89498ff82ad1ff4983e18a7cc0e",
+      "numpy_rng_sha256": "26689be2d6f72cd3bdc559501d6dcb94cfa3015c09b0d31e674e35820a8d9d66",
+      "python_rng_sha256": "ec08dbd1c0618ec60474f5e5c037d0b8454a4c805707fd545d871dac9be23a67"
+    },
+    {
+      "scene_seed": 4300287,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rectangular phone with curved edges into it.",
+      "torch_rng_sha256": "84a3f79a53bf16527e879d134fc613223a8ea0cfa1272a809e01d85e827fcab7",
+      "cuda_rng_sha256": "a2102b90df5c8a5a00da15985e29c79def18db22e95baeb9a0e120479e173a08",
+      "numpy_rng_sha256": "8d01f6cfbecee1d9fd992dfd3fb92d964d560d0015c195a8b0af2038090ec94b",
+      "python_rng_sha256": "1bb337a70e8b145b0bfc83836118b0fc0da1b7ed1893b4f6e1fd6f9e740a070d"
+    },
+    {
+      "scene_seed": 4300289,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the rectangular phone inside with the other arm.",
+      "torch_rng_sha256": "e56d886b94313856d2cc8398428db3c1f341b8bc19b428dc07e63398835b4061",
+      "cuda_rng_sha256": "995d95fbc417c41cae70a47af8a7db8f711a1d86051d9961df604629c8783870",
+      "numpy_rng_sha256": "e6e27bb2baffd5643192f28dcd81375def0a1fb938c882be583e4ebc72b5ce38",
+      "python_rng_sha256": "44f6de4538506f477f103f0ed7eea1ee5f408e00648dd1afbd5b2704aad3ce58"
+    },
+    {
+      "scene_seed": 4300302,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the rubikscube for twisting and turning into it.",
+      "torch_rng_sha256": "478fd2c796037c989fea7a7ec92abe30bc7db7d76a68c4fae3aaacaecdaf3d39",
+      "cuda_rng_sha256": "8df235bf832a49cf0b204b4a2ff8d13956a1f7e75895ee86fe63819959d8857f",
+      "numpy_rng_sha256": "8b67a2a863802df942fa593ffbcb9662b78d44dac4744c2beb9be459dcf071e1",
+      "python_rng_sha256": "fd15ce635de144ef91fbeab11f2be3b784c4b55b4b64c77b6875d787d766bb7e"
+    },
+    {
+      "scene_seed": 4300320,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the gray base toycar into it.",
+      "torch_rng_sha256": "8c75e76690ae0931e7777d0dacbda850f2366883cdb896a76ae8de6e18e69b81",
+      "cuda_rng_sha256": "52cdc329867e27ae08e35824b62e43bf654c60f0fd12f6e3da5d8850d0d29454",
+      "numpy_rng_sha256": "39e235bd0790f7cf1cdc6640c52bf0c6fa09fbedd705df2444286e363ff64aa4",
+      "python_rng_sha256": "68a560856d28f50aeea8451f9030b6d0044b966d9277da344d07606244b6cf17"
+    },
+    {
+      "scene_seed": 4300338,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the hard black box for card deck inside with the other arm.",
+      "torch_rng_sha256": "530eb37e72442caf2838a9ae820b6fefb03f743ad5f462a599ca549990ed467c",
+      "cuda_rng_sha256": "5c68f1f74930481e95f2b5b7046fa5a844253f5a773c5f1f2340f15cf2fb7942",
+      "numpy_rng_sha256": "c6ac22a1c519e7cb0f9c31c7e0b1047d1d721feb4929f7dc214a4723fce60994",
+      "python_rng_sha256": "7e9dd4665a9e846c7fd9b768595bf483cf72bd55eacef17cc3a682cc80346b71"
+    },
+    {
+      "scene_seed": 4300342,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the flat-edged rectangular phone into it.",
+      "torch_rng_sha256": "05aaeaf3cb023289b0ac45c82aded4a220329bad3a7ea20c1a413c10929c6daf",
+      "cuda_rng_sha256": "67cd29a8c27057d46b51254840aed4400e780aaf344dff4c37d33cbce7f362e1",
+      "numpy_rng_sha256": "7c050dfa143e8142ccb0e464587d249272d796f35f9385f2b3619b12b732be0c",
+      "python_rng_sha256": "e241a54805a5027ab8efad5638012a56395e91876672319c331a27d6f06da484"
+    },
+    {
+      "scene_seed": 4300347,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the handheld rubikscube into it.",
+      "torch_rng_sha256": "3a181af5fcd1c1f82bf333a76d983c44b94cc07c9b5c4a09dcf3333f3aa8d176",
+      "cuda_rng_sha256": "4d5447d17066184e099a9107de99d12b44dc16130eba9333f3c9d858f8cc1956",
+      "numpy_rng_sha256": "2e16d5d4b3eb914b30754455623ecefde85378f3b1d69cef920222ebc423be30",
+      "python_rng_sha256": "5f9eb85892466a4e1ad851db7d9fb586b7866229fad171520f69f93b55fd1cd0"
+    },
+    {
+      "scene_seed": 4300372,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the stapler with silver metal top inside with the other arm.",
+      "torch_rng_sha256": "c1aa7fbeda1b148c235f60e5da6761a7f3b55f0fdba79e2161e0368916d3a2ab",
+      "cuda_rng_sha256": "f3c615cdb138ea5f6355ae9d703c75676ab04a494059e018a672dc7bc9dfd64e",
+      "numpy_rng_sha256": "6e67cc4e6934d16e59b90e7b2c7684ea9e0bb007463964ff7de867aceeb99baa",
+      "python_rng_sha256": "f651aa1e88ec5c970be761471b6243ca4665142742a2417b255ba48ded90d726"
+    },
+    {
+      "scene_seed": 4300387,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the red tea-box inside with the other arm.",
+      "torch_rng_sha256": "0752198edc91ad6ef23b82475c5d0cf41522c1bc0969addfb2f9c82e5752d9a9",
+      "cuda_rng_sha256": "604e15ed0b385cdc5a4ccfcad7a0e096d3cee32e238ccf28e14821888418c9af",
+      "numpy_rng_sha256": "e0e88beccd7da4e7d8572d1edbc72dc01038e376ebc779819bff4101ecb45eeb",
+      "python_rng_sha256": "63532c1991969ae8659e5f3bb3cf4ffd6e00f086f7eb52523e1601124a9a0add"
+    },
+    {
+      "scene_seed": 4300390,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the white-sided phone into it.",
+      "torch_rng_sha256": "866034defdc9afab3e9f09f8c8b827ce73f7b00af04f1bddd97a5deb9e8045f4",
+      "cuda_rng_sha256": "6f858db3146736cdf54e97a06ee837109b1746ed18e354f1c8d6d4110a74f099",
+      "numpy_rng_sha256": "a4a805c7c0541242a25efb0fc12446c95c649309bd127805696176a923b46661",
+      "python_rng_sha256": "14809f77f298c9b4155fe663a2960861f08361066b45dded058fd9fa32844829"
+    },
+    {
+      "scene_seed": 4300391,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the small stapler with simple design into it.",
+      "torch_rng_sha256": "51c206476278a9e6241be2a3f154577c9ef5f69d9404239d80d42487a96d34fd",
+      "cuda_rng_sha256": "eaa247c61dcbfde75e0779dac37b574b4f19a0bbe3afa5d81153e5c8ea7ce86a",
+      "numpy_rng_sha256": "0c75cdd9abdb904306b1eaa6395a82421fe05ff1d08c0a569d88dec68c705d64",
+      "python_rng_sha256": "574e099044d8ba63c8cf9dbf22beb47f2e08399987833188de5504327fb78e65"
+    },
+    {
+      "scene_seed": 4300393,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the rectangular red playingcards holder inside with the other arm.",
+      "torch_rng_sha256": "00e1140c9936d878ecb3ab276f0f8972f658534d1f5ee9a0235de8ef0bfb710d",
+      "cuda_rng_sha256": "cbc288d332cbb358fe7953359f42a1024107a6caea99115097086b44aa76282d",
+      "numpy_rng_sha256": "ed419e77698b8161a5193ab55edf9670365a25ff404e4d5305182a42afcc6b9c",
+      "python_rng_sha256": "7ed5592f777fcf78b85611ced2c925c0f5e18ca7d61dc64ee22ee26259b1f929"
+    },
+    {
+      "scene_seed": 4300396,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the bread loaf medium-sized into it.",
+      "torch_rng_sha256": "c5571477849b665b2bdad4d8ed6daa239048e9c014e9210ece9da5cafaf0f325",
+      "cuda_rng_sha256": "1dd4be693ef77b1371562a25d332e6c07e9c5a354cb8b6de56343f7119c1461f",
+      "numpy_rng_sha256": "fa376990ed9b4e2970eea797d7543fd3d539de25ee0f2d4c774439ff69a5f1b7",
+      "python_rng_sha256": "fe9bf31fd7dd9b63cf381bd4cf48478818e65cb033d67c8c65f97f356f935efc"
+    },
+    {
+      "scene_seed": 4300397,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the metal and plastic stapler inside with the other arm.",
+      "torch_rng_sha256": "b6cfb4349b453a8e140c2e9aff01544eaf3eeebbab4666563cdcd2a2551806ac",
+      "cuda_rng_sha256": "05af216f1774d30938282fe21edbde66a819a9edda4f4cfecaad6fc3c9fc225d",
+      "numpy_rng_sha256": "c52a97953a1b370d6b287bbaa5d99f6dfedcff1648368a5291278be2a9ead0ce",
+      "python_rng_sha256": "96483d2ccfa5c3882fdb5c8f45f39e2a0919de3eb845bbec89b77fdea2393202"
+    },
+    {
+      "scene_seed": 4300400,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the bright blue soap bar inside with the other arm.",
+      "torch_rng_sha256": "6a8112747ba4eb29162f891f091dd9fe0218eeec6c66cd3bd672084b1eebe04d",
+      "cuda_rng_sha256": "33b1a1ae2cffdf4e2a46bd25a8eb200d1646b2f2542af742658b715f5406373a",
+      "numpy_rng_sha256": "960c8f1aad62c807fe6602ac00974792f49abfba7cfc95b39298e7fac1de4ff9",
+      "python_rng_sha256": "ddf0653ff357da13406f9afcf87b8ae33a49dea5e7a17bda6be1dd99fc3b5a4f"
+    },
+    {
+      "scene_seed": 4300405,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the gold text on playing cards box into it.",
+      "torch_rng_sha256": "7c54b789af52f6c498ffe6c99d114b87a7a18d5db3e9a3ca8ca0ed542208cfb0",
+      "cuda_rng_sha256": "63e979885f9b69395170c291affacb5be058d2137cf61a9471cd0a6268c542c9",
+      "numpy_rng_sha256": "390a9969563a22c6500404ae14be945ce816cc79aefdf7e0dbce1fb839308add",
+      "python_rng_sha256": "7b11739bd8f30fa45ac988d70be695ea8fc59d0e12eb8e3617fe23117682f161"
+    },
+    {
+      "scene_seed": 4300408,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the phone with flat black screen into it.",
+      "torch_rng_sha256": "4da7aa7e232800855f1ea21661c24bc9de14cd7fefb919652b6b643f4fc6efb4",
+      "cuda_rng_sha256": "5c2bbaedd281b11447d61dfd7208844d2a05df9519712398ca96e1d10b5edea3",
+      "numpy_rng_sha256": "2e440a0886fa3b8171c3a2939e54375f31a780d4befa5dafdaf718c070c1760f",
+      "python_rng_sha256": "84bdd9c86b08b1ea32b5c68c20849a6c588940187f7a4d7bfbc772a550ab6f8c"
+    },
+    {
+      "scene_seed": 4300415,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the solid gray rectangular cleaning soap into it.",
+      "torch_rng_sha256": "65fc7c61267ac90b9a9dd8ae45818da447bebd03580d9850b10ea0f39c644151",
+      "cuda_rng_sha256": "ac1c73e1ddcdfd46251c35139896c9bbeb47884a37338f0cb35ea2480bbfba2e",
+      "numpy_rng_sha256": "d35c93ef1f4f8e78bffc71e3d026a6171eaf0f2458dc4a1ba1ec499fdbe24f27",
+      "python_rng_sha256": "3b9d86d599fb3437e58fb6a3165e69f45f3de18e8def60a71f421430be08c677"
+    },
+    {
+      "scene_seed": 4300418,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the tiny pink car with four wheels into it.",
+      "torch_rng_sha256": "bff4dc3ceb5b5b356fe36acf8e24b8e5928ad1f7727a9335319dd865c0f537b6",
+      "cuda_rng_sha256": "b9156084faa6ab23fb1fc68aab7a01d0bdfed8ac6184c51d5f20c07dfd356114",
+      "numpy_rng_sha256": "a03cdc61fccf1914ab187555395f66b49211cabc831ac152ce0385f574aa02b3",
+      "python_rng_sha256": "1addae9ac16bc128c171cbb7cf973e3e047e81c2de9ba80ce9b311d6c0dedb8b"
+    },
+    {
+      "scene_seed": 4300435,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the handheld rubikscube into it.",
+      "torch_rng_sha256": "3a67bd291b8198c396afb7dcfa079aeb9a8d50117dc1c7a97d3154f8bf529fcb",
+      "cuda_rng_sha256": "917b74b92641230c647c29d924af9a129e743ed3ddd02626a595f7b2edbd7429",
+      "numpy_rng_sha256": "95b136d0aa7fec3aef2be6ee0e9d7e80f8b5fd5135e8b22939022edc900b8330",
+      "python_rng_sha256": "2059362d1cb36fea990486be82218b9eeac0f3894e65cbdad6bfeaaa466dba97"
+    },
+    {
+      "scene_seed": 4300441,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the soft rectangular bread loaf inside with the other arm.",
+      "torch_rng_sha256": "f2b4d2559060f36321f9399b11936a46a8906f86add892be44a61a868e8f37cc",
+      "cuda_rng_sha256": "c93e53d5c7fe35910ca806bb34f45f99fe35a02781acabb9ba5d308954adc275",
+      "numpy_rng_sha256": "0b3b953b026c6972202b19f80dd36c4e760774f1ec903769240c4cd6fa1401ce",
+      "python_rng_sha256": "8d92398ca46dd12fcf3e630e8770574c30feefea4835f4bccd5cfdaa1cae725b"
+    },
+    {
+      "scene_seed": 4300448,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the box with coffee graphics into it.",
+      "torch_rng_sha256": "d5f87ea0f9ea08f4c5e65d4e856839d4b138b144a4a532a7a89e29b3fa8eafcb",
+      "cuda_rng_sha256": "085f5c35ff5dfdf4c8dc284e1cc46fa3e2dcc5f2ea44b581223cb9a36e26433d",
+      "numpy_rng_sha256": "63d4bbd2c453e007d0e5ad2bcbab61f3815fc5c0bbdb96f0cdef7bd18585e46e",
+      "python_rng_sha256": "10607bb09a2b027c6dc8ac23dc4f46b161263eca5b4087a3ed0ec4f116f8b717"
+    },
+    {
+      "scene_seed": 4300452,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the brown soap into it.",
+      "torch_rng_sha256": "c9a735be267f0a2d0191790de622e10f7a251e76cc1a6ebd3e8dae04896ee575",
+      "cuda_rng_sha256": "f5492399d365c5be9c2850a1e62bd1fcfaf630b04f48d3c27eca84c791068e7f",
+      "numpy_rng_sha256": "065a77f5ebd2436439a18a707dd38fa4e78d8be7a60967e6d429d470496d91e0",
+      "python_rng_sha256": "58945b626bc14971b6e50398f95bee0268d1e523982374390ba0cf45e044ba1c"
+    },
+    {
+      "scene_seed": 4300458,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the modern phone inside with the other arm.",
+      "torch_rng_sha256": "373d4c8df9c113b4a11c8f7878fe8942769453269fab9c7f61789dcfb2cd9a2e",
+      "cuda_rng_sha256": "43ecc93a72e92df46c6cffab5ab6fae86b2d83c6dc91179699c7c390ff2b4be9",
+      "numpy_rng_sha256": "803f9eac6d180d40338f4cfdfb1b735bfc88bcbe1498a2c408f9497b5a644c22",
+      "python_rng_sha256": "9f7122668dd8fdac66d3b85bc4a0ed17d61f5eadd8798ae2b6025f22c1d5225e"
+    },
+    {
+      "scene_seed": 4300464,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the palm-sized black stapler inside with the other arm.",
+      "torch_rng_sha256": "6eb37d5153cefde6c2008789df51dd21cffddc533fe03cb07ea56a36502d01e4",
+      "cuda_rng_sha256": "2ad11c3e66b3b830a54f336785ad821f9839e16636f2c38ecadefd7cb6b00fa2",
+      "numpy_rng_sha256": "1f6c0654764c6b400d244d0063616fd2bed6b8cc3ab1a699631f3d9f547371f4",
+      "python_rng_sha256": "9600446d17099d6a61e44151c9605f4d4894acbe794f630c5fcb9e5a757d1910"
+    },
+    {
+      "scene_seed": 4300471,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the blue toycar into it.",
+      "torch_rng_sha256": "f115686619f674bf40926da39ddc0e9de9815bdb16f7be51f5471d18048cb6ce",
+      "cuda_rng_sha256": "f68bec5cd1e6586b1cce1d1b24d01cc8dd13a7354d71f3579d563c23933e0cbd",
+      "numpy_rng_sha256": "9f6eb8ddfa03f718d02eb05fe3de243597816440cf5dda42c4cc55c323d1628e",
+      "python_rng_sha256": "f2f88bfcd9ba46f3757f203193ac720086c33c95f0b4c4d1a2a75bbe214ede3b"
+    },
+    {
+      "scene_seed": 4300474,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the bread loaf medium-sized into it.",
+      "torch_rng_sha256": "b4bf2f79f449daf11c5beb9f25d7e7c996b567670ed1d987b129a1e94f1628ca",
+      "cuda_rng_sha256": "27ad0cf3be8535f3eb0690cc30212ed424ad431460f917527d840099d56f90da",
+      "numpy_rng_sha256": "aba6a3db3fc485764175b6a4556bf8846d18ef08f2cf005efd814e0420b4c799",
+      "python_rng_sha256": "404ef9094e6e3206c3bde644b6ad41c040ae6ac232643c8a2bacfebe75599fee"
+    },
+    {
+      "scene_seed": 4300479,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the blue toycar with yellow buttons inside with the other arm.",
+      "torch_rng_sha256": "90d0577dcbaebf9d061b0ef31e3d0178ab1608b9ba5cba79d29052e3c199686e",
+      "cuda_rng_sha256": "5c33b2417381604158ad331ba2c0445231eebf4f556494cf23585462f5894441",
+      "numpy_rng_sha256": "960c0d207991c538a46608fbda6b809b4c80241e0ab0cbafc9f7c7c6d662e297",
+      "python_rng_sha256": "c71097122a7802018738540537617cacdf387ea4c2d7a6d13803982d267c61c2"
+    },
+    {
+      "scene_seed": 4300484,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the blue toycar with yellow buttons inside with the other arm.",
+      "torch_rng_sha256": "203273e17d79c1a522206f8f2b500f389bee6cf161ff3ac311ce7601bbf35d2f",
+      "cuda_rng_sha256": "ee7ebb4eed850255dda67112f2bbd783393462e2c9a493cdaaef0ca108dfa392",
+      "numpy_rng_sha256": "099ba13cc1fac6816a9cf2e22c970fd359ea3b994c8462d31be7d9e14f4ce2e9",
+      "python_rng_sha256": "0d0efbf0b90b600a7ca61469909f9a32ec38f43f7cdc1561138ba08ba1c094f1"
+    },
+    {
+      "scene_seed": 4300487,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the palm-sized black stapler inside with the other arm.",
+      "torch_rng_sha256": "8b4861c722cb0b3390813d14c073faf60b6719a00e7623d03d40390394acd810",
+      "cuda_rng_sha256": "29362ff27df3c4667f0258bbc2d4e397658563c7905ba594a35b1c529fd3d074",
+      "numpy_rng_sha256": "6e39bf601a47514157548979c8cdb927727486236e35e4a6b331a25c7141cdfc",
+      "python_rng_sha256": "e0d92b8c5dc57ccd06688a6c9d377355d0ef7a90a85467cb02977704c9006524"
+    },
+    {
+      "scene_seed": 4300496,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the plastic teal car with wheels into it.",
+      "torch_rng_sha256": "8a21cf4ff1217dfca1acaa320e2d00f8a228be9fc245f0547fbaf0a1fd384f0b",
+      "cuda_rng_sha256": "8dc8c30c9eb43149a7da7c0b2ee3b98092d383845fda65d2071a017155b0fd56",
+      "numpy_rng_sha256": "4fb0babafd450a4807f3dd244abfcefdc6daa01809180eea5f145b454db3d401",
+      "python_rng_sha256": "b52d15ef20334d1ac766505a1afcc85de0ea7217a309ae022a3ad7b12f3fbd0b"
+    },
+    {
+      "scene_seed": 4300509,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rectangular stapler with curved corners into it.",
+      "torch_rng_sha256": "744422d44f85f84517bcc8f27bc7cf0a1bc3c8c3c795641846d301a8a970f79d",
+      "cuda_rng_sha256": "a803d030a19bd1a7cbec8f578bc78b951f5bb72c9c7c68bd93fd9117524a0633",
+      "numpy_rng_sha256": "007f1ec905e47fc8e2e4cd4be37b1cd27c9b3b8e0ca60dc5ab8b475d6e478900",
+      "python_rng_sha256": "c86d955f86d235679b4b569e2236c76a2c6819aeffef78fd43d638fccbf3c141"
+    },
+    {
+      "scene_seed": 4300512,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the rectangular red playingcards holder inside with the other arm.",
+      "torch_rng_sha256": "dc9efc2174df0182d02e67d9394024c3a8e23fb6cd1dc3e651c24f062fdfdbd1",
+      "cuda_rng_sha256": "cc0488c02f1a52dffdd748f836777c8c3464dc0e8d62e9339ea67856a2fd873a",
+      "numpy_rng_sha256": "cf099e7b9cde8768fa5a1dcf250ab6ca3efcea7821b794e1f563597382c4d528",
+      "python_rng_sha256": "aea989b4f9cb01f39763d49d4e4cb65f14d87cc5ca46d205fce3585cd6360d6a"
+    },
+    {
+      "scene_seed": 4300535,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the compact toycar with shiny black tires into it.",
+      "torch_rng_sha256": "d95ae51a1839d521f272ce94bcf7f58c027a6857418ca5f1d0bdd33178d3d2ad",
+      "cuda_rng_sha256": "b6898e3038713ce59704405befbe811f5f16c891278f5658b1791ce7d7d4c732",
+      "numpy_rng_sha256": "e76c33e006099f51cc555c032c5032bb004b266660b0a60214b89e09b7a6877d",
+      "python_rng_sha256": "2f3c18cc0036c86f4e68caecb063cfcdb620dd3931326f3bcba9b0638ac56dbb"
+    },
+    {
+      "scene_seed": 4300542,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the rectangular red playingcards holder inside with the other arm.",
+      "torch_rng_sha256": "7b9a73e4facdc6af96af178e241f2f6c0f91e223379852d399e8994193271e47",
+      "cuda_rng_sha256": "aa7c5e3eff8971327a256e9e6d12929a9cf27cdb668cff37adfc61e69d1b37ac",
+      "numpy_rng_sha256": "b56389969ba16d69083a92fa864ffa86bd50b5a3f7f312433fd7cc14a9a022cb",
+      "python_rng_sha256": "b260b8f0dcd666e797660e83a45649e9ff1f603e95f4910423e13aee08e5dd23"
+    },
+    {
+      "scene_seed": 4300570,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the brown soap inside with the other arm.",
+      "torch_rng_sha256": "622fd63fbdb5a2a48f3ae7610baa82cd12385fa753b32bf35af39155e477a736",
+      "cuda_rng_sha256": "699a495acc6b4eb616882121a66c63ab49731ab88b7b740657633d6fd9a13945",
+      "numpy_rng_sha256": "12d45594479157601cfba133c62a4d464f97fab2cdc25aa62334da1bb6d1c3a6",
+      "python_rng_sha256": "53dc01c31a3b6fab9e30c586757245ab939582cc1b31fa3d4294f937ad493f7b"
+    },
+    {
+      "scene_seed": 4300575,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the hard black box for card deck into it.",
+      "torch_rng_sha256": "9fedf87b065103c1e6ac0bb90927258d69bb2976a5f727d46b1355232d5640f7",
+      "cuda_rng_sha256": "4df55ef34142e5585812e81fe658e827346023f28a7e5303e9d0857afc2f90a4",
+      "numpy_rng_sha256": "735108f32e190d1ad2fff7c3a9d9fb975c0f1063f9fef4158935f511014cade7",
+      "python_rng_sha256": "8fd7d05c7bb6196463db64444272fe53dba005283fc5b6f593ed72e6d87abbc4"
+    },
+    {
+      "scene_seed": 4300579,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the multi-colored rubikscube into it.",
+      "torch_rng_sha256": "f4f1f1e709039dbe47b461b37c7d6db1630003054d382e743195989cf022dd45",
+      "cuda_rng_sha256": "e96484021ab698e3b19142a8c82689e1b0a61c2f41b2f727514faa827bc8cb1b",
+      "numpy_rng_sha256": "0bf396198bd0051a3cb366d78a679361fc7032a4110c3764c062c5b50cdc4926",
+      "python_rng_sha256": "7ccf37661638911391002126a877f913e274c376b88c68cbe13123bf23478d07"
+    },
+    {
+      "scene_seed": 4300580,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the rectangular playingcards pack inside with the other arm.",
+      "torch_rng_sha256": "c0c855db610aa157a489851f6300093a0599364d31315d819b3fe3fc39b6da00",
+      "cuda_rng_sha256": "ef69c7918bf5cd707d788c436d6a56033dd353e1817a32eca8693e3598d8f977",
+      "numpy_rng_sha256": "0f9f4e52005ae2446d106e1159aa24e9dfc64a4d3732f29a018ae570509a2cd5",
+      "python_rng_sha256": "bf9e1a872449c5a190b34b3a1f1bb98e80386542186232004913ae759ccb8c89"
+    },
+    {
+      "scene_seed": 4300592,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the plastic toycar into it.",
+      "torch_rng_sha256": "fa7de02147ec9cc48d072c488c8500b7c025df75824bdba84c3c8431b3fc3bb9",
+      "cuda_rng_sha256": "c4a7b5a1cb6c970716807b91eac656a1361e6f3f6b49a7cf3e8b647f7449c843",
+      "numpy_rng_sha256": "b5ec0a89c55e461ae0644fd91035ca32d2eed7024ceda1e6db2ce70adaa2473b",
+      "python_rng_sha256": "3e077df46f894a65c302b807e5dd2e1fa6d42a289fc6282f84ad2fd0614cc606"
+    },
+    {
+      "scene_seed": 4300599,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the rubikscube with yellow top into it.",
+      "torch_rng_sha256": "280d6f72676033b61a86db30445a2026b7a5b225320d7fd66fbf588255600df3",
+      "cuda_rng_sha256": "dbde23439cc3bb1f6e3583878e845f13982dc8d8bb909b020504794939982ea3",
+      "numpy_rng_sha256": "5d61cd31a0f3f595c6bc2e199389d39841542d1d49f96b39d7eeabb33ecf5327",
+      "python_rng_sha256": "c5968827886efa86fd0e8398e592bb2e87a3c31baa03129c17f9b5f8e3d2172a"
+    },
+    {
+      "scene_seed": 4300610,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the box with coffee graphics inside with the other arm.",
+      "torch_rng_sha256": "052360f48147226c6ff8259bcd4d6d0c620bc7160cb30a2548953b57161715ab",
+      "cuda_rng_sha256": "d9fe8d74ee7edd8739f9c7fa0e3407d22206cd093fe3364e2ade2ba274d4c955",
+      "numpy_rng_sha256": "c100f88b50e5ee45f50b0087b4e89a7c334e784ab7c744136e199dc40c6fec0e",
+      "python_rng_sha256": "60877414765ed05cde4691a5f5abd378ac39e027af67144d90a6cded7763e45c"
+    },
+    {
+      "scene_seed": 4300611,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the smooth soap inside with the other arm.",
+      "torch_rng_sha256": "ff80988ea2e08a8b8f9a488d839527a0056c165a27edc1874669ddcbd90d4a76",
+      "cuda_rng_sha256": "5c8e6f7d0dc0510e5d254a94b2b98b0b5c42b545baea436d20fd64a7246dd878",
+      "numpy_rng_sha256": "20d415a2c112a52f76c3acab1a7ce011847d6f3e719c0005327458cfc474e41d",
+      "python_rng_sha256": "35af3a7285a49c0b1468b87ffd446a706fb7f6703b01bd5952b399b910161213"
+    },
+    {
+      "scene_seed": 4300614,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the hand-sized black-gray mouse inside with the other arm.",
+      "torch_rng_sha256": "ce6b7975cff764428a189ff28f97da9208d2cd6ebef354e7344ee7264b0608f0",
+      "cuda_rng_sha256": "431499e0c7971b8011bf2ba1779de56054920fc63ab245a5e613cf87fb0e281d",
+      "numpy_rng_sha256": "52a41832c4116e5936ab244a981983297565af1adaba8f153e4e08a6d0e8da4e",
+      "python_rng_sha256": "abf8c0559e4aeedf7c3820fea1a05d936d3a04f60ed4d9574cdf0463e93c2bc8"
+    },
+    {
+      "scene_seed": 4300617,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the playingcards with red packaging into it.",
+      "torch_rng_sha256": "fb5f9f3d8173c02593013806cf2d5932c266c125ca6c703dcf6e6e63fa02e412",
+      "cuda_rng_sha256": "7ab758704a9bea6c6d079fd10237eb4a50880d4b90ba2b93acfbc9c64ab23f49",
+      "numpy_rng_sha256": "cc4be7c9cb865921c1b4904174088c6581d73a966a5831954539d8f923ed707f",
+      "python_rng_sha256": "a0f5e7d1bd087b252f42531486ed43979d663fa23a918d52c29bc185f3eb93aa"
+    },
+    {
+      "scene_seed": 4300623,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the toycar with smooth finish into it.",
+      "torch_rng_sha256": "809edf597412fb118703155c2ec194eb948c0bbb8f75ceab7f6271989f9075d3",
+      "cuda_rng_sha256": "6ae234e9f4a4403e89171252a3423a20c7b8eca8df6385c475f493a0fbc85e7c",
+      "numpy_rng_sha256": "72e89593d4b5ffd09ef9ee4e15d926a8fe5682b690cab1aee90f11dae170504d",
+      "python_rng_sha256": "313e32324b4a74b3756f500c90d4e3c51c6ad718b80a94a54433225410b73bde"
+    },
+    {
+      "scene_seed": 4300639,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the oval-shaped soft bread inside with the other arm.",
+      "torch_rng_sha256": "badc2878b8c9b2f55ae0c89780924bbe9f3140b0ac067ba444c9ae1f1109d186",
+      "cuda_rng_sha256": "e48cf889365b66532b0bb855066197d2a81b3327117e4fe6a10e96645ed99e7a",
+      "numpy_rng_sha256": "c12fc33cacd2cc81bb8104bda02cf33afa1742d75d2717902b29afda94910eb6",
+      "python_rng_sha256": "882074c19fab833208d2ed2873d22906af838eb390a226a8d54bd2d78ed521de"
+    },
+    {
+      "scene_seed": 4300647,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the hand-sized wireless mouse inside with the other arm.",
+      "torch_rng_sha256": "27e0d7f2c371c56e78d9e84f98536011c24189fbc42fd85b7cb076a856efd4f9",
+      "cuda_rng_sha256": "4bee4002a26ea6c394035a347f477784dbb8b6d77a75fedd04639782057b3e68",
+      "numpy_rng_sha256": "e881fdc982cc8b5466b6b21a183a543eaa7f6653058f5ea7b7cf19b002db047d",
+      "python_rng_sha256": "01b6cee2a97091e72e5ea2b3005c64081872e81a641f1dfb7988eb94b6d56a2c"
+    },
+    {
+      "scene_seed": 4300648,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the loaf-shaped brown bread inside with the other arm.",
+      "torch_rng_sha256": "ae009ae21a6fd4f883aba44f11226338f1996b864b9670f0059ffc0f9609bb5c",
+      "cuda_rng_sha256": "cfbde45783b2e8cff6a81a826a9c55b395c194ebf18cc91e55e2adc5cd62ea55",
+      "numpy_rng_sha256": "d0c1b12301b47f6334a3fe2f52295ae4aa2110265e5b1fffb3b2d1c77b66c66b",
+      "python_rng_sha256": "b66fba3615ae2d50f492a5472fcb6fd25ce697a47025d4b9db7d4f9b8d105ab8"
+    },
+    {
+      "scene_seed": 4300650,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the hand-sized black-gray mouse into it.",
+      "torch_rng_sha256": "6225b64184af337243a7c00f4939ec855974d50852bee5f3fb65a5bc58f9f345",
+      "cuda_rng_sha256": "f3944bf1e7a546fb5e2a9e5e8c18b7e847375750c66bff1bff376edc471ba533",
+      "numpy_rng_sha256": "826ce138d6f862a83e968f435e1718105b95bc40be2131127d6161e06157f821",
+      "python_rng_sha256": "4d02b99dd1ba86b446d64b25a20f0cdc67f24a3ef6d3644338572f244165b930"
+    },
+    {
+      "scene_seed": 4300655,
+      "instruction": "Pull out the drawer of the cabinet with smooth finish and set the rounded loaf bread into it.",
+      "torch_rng_sha256": "f450fcd177e10775ea2d17cb7ad2ac10f43f5787607fd1c9dc16148719d5e159",
+      "cuda_rng_sha256": "a3ad80adb5be6bcaabde4c179d39e7ee7be9149ebf0bf8bf4fbff7b180e073cd",
+      "numpy_rng_sha256": "b0c8608011964c01e6eaa1adee0963a1c2e8de30b1cdd6f039547f38224e3ce7",
+      "python_rng_sha256": "3a07d694c2f18457e025c2fd6004d4d8edc0829e038f830ee998bb58e334c016"
+    },
+    {
+      "scene_seed": 4300671,
+      "instruction": "Pull out the drawer of the slanted wooden cabinet and set the plastic teal car with wheels into it.",
+      "torch_rng_sha256": "490fb6797d64341cb175a91711cb57cae6c221e01416a82d1332dc9a583e4db3",
+      "cuda_rng_sha256": "a8c170614ba885835a44795099a1ba6f22c485455aa4c7bdbbf0b04aa046525d",
+      "numpy_rng_sha256": "214695a350999b3604511d76548cab4f1e386a4f876c77865a0d69fc5bb61565",
+      "python_rng_sha256": "3ebf1b697fa730f848e829326ec6d27252cc1439a345d826b563e41e5e3c5426"
+    },
+    {
+      "scene_seed": 4300681,
+      "instruction": "Open the slanted wooden cabinet's drawer and set the rubikscube with yellow top inside with the other arm.",
+      "torch_rng_sha256": "e7fb206e1f9cf3241fdd1e911c2accf56a3aa8cd237b5d32bed66bc8dfef0a27",
+      "cuda_rng_sha256": "b96e0f137cc02847e1ced1df28b02caf7c114e9ed393d284257899de423f2c1e",
+      "numpy_rng_sha256": "63fcce6ca1a377883b8e8363dce379b9496fa983f269321ca7735987dfc5e611",
+      "python_rng_sha256": "f2c04098df567a19f5efe14583757687e6218469ba938467bb2b43d52d7d107a"
+    },
+    {
+      "scene_seed": 4300691,
+      "instruction": "Pull out the drawer of the cabinet with light wood panels and set the soft rectangular bread loaf into it.",
+      "torch_rng_sha256": "3c39499e7d70ae0bc6589f861ef335b12aa7e001615b0631bd58ceadae95ea39",
+      "cuda_rng_sha256": "d219d70b1662419cd48cb4b4aa25fe21f4225ecb71e08d61a66f153cd0b033fc",
+      "numpy_rng_sha256": "6b1778c509f13b5be07842e8af999207d3dfd20e9e2a6c944fc226bf14f76778",
+      "python_rng_sha256": "71f0f70fd8e385ae89abd20ce4c3029dfd118adc6313e058d6e0808ac28f56a9"
+    },
+    {
+      "scene_seed": 4300714,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the hand-sized dark gray mouse inside with the other arm.",
+      "torch_rng_sha256": "a55f258879cbeae7ca348713f031392636823ad1dbe4471fbe9502879546dd73",
+      "cuda_rng_sha256": "fe1883a08cc990c4ad02ecb9f091fe04814516cd9039809e78ce67c9bef90be5",
+      "numpy_rng_sha256": "f712e29a3420d7519dda0ccdf7befd4ee6a8efc0ef84e21f4e23e04c826c3cf0",
+      "python_rng_sha256": "0cc2433f16be48d149b082f7b0610d9ce741a1dae90f1f7552d0c3c7b2e307bd"
+    },
+    {
+      "scene_seed": 4300724,
+      "instruction": "Open the cabinet with light wood panels's drawer and set the hand-sized dark gray mouse inside with the other arm.",
+      "torch_rng_sha256": "97e7ff0aa4481c820162f39d16597db1f3387eecccb29ef3362f0e378b3d4954",
+      "cuda_rng_sha256": "2eded95d6a3ee61b49718a073dfcdf4dc19489907cd4d23e456cbdde7270b041",
+      "numpy_rng_sha256": "0a7e48aff9d895ec75613092e9dd28491e7fb23714ec35d28525bd0d6e599d35",
+      "python_rng_sha256": "428e03a33f33ca4cad5c3434f4973f9acfea0af48f873546782be6c93b4f768d"
+    }
+  ]
+}

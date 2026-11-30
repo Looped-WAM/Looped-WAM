@@ -1,0 +1,23 @@
+# Python and local environment
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.DS_Store
+
+# Local models, datasets and outputs
+/data/
+/models/
+/checkpoints/
+/runs/
+/outputs/
+wandb/
+*.pt
+*.pth
+*.safetensors
+*.log

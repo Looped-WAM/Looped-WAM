@@ -1,0 +1,805 @@
+{
+  "task": "place_bread_skillet",
+  "episodes": [
+    {
+      "scene_seed": 4300001,
+      "instruction": "Grab the bread loaf with soft surface and drop it into the iron skillet for frying foods.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "248865e47565d713569cbbd3becf7c6ee33e9925ec1f3fc6dc73c43bc4a8089c",
+      "python_rng_sha256": "f07f697c93e1cafb22948b834144afceace810a37c984890d24dde7c991f684b"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Grab the bread loaf with soft surface and drop it into the pan-shaped skillet with hole in handle.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "e5ba4344c3e32ed89d42b7c1213b46935af06980ded2c6ea8a1ae2072ddaca8b",
+      "python_rng_sha256": "93067ee2a28aabdf632ce5588cfe9b6d240a59ac5a617859acffbcf06681ee3b"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Take the bread loaf with soft surface and put it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "dacf0c06c88d33b95fd90078896f864a047cb4cb7e2c230e77562927b1346ba9",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the rectangular bread loaf and place it into the versatile skillet for frying and sauteing.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "824efd758bb14ccb3b457bfaa3cf015b1cb9275f4f0a904623d21b2427973e5a",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Use the right arm to move the spongy golden brown bread to the round cast-iron skillet.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "5ace1029ac24dc9ffb7f0616efa421ec440f32373d32725d778f5fb68c40ca74",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Pick up the rectangular bread loaf and drop it into the pan-shaped skillet with hole in handle",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "52b6176a9248dd36dde30798697739f3aa896c9b7e5c60c1fecae31e08741d5e",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Use the right arm to grab the bread with golden crust and set it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "cb253767a6419caf3a2cae5a513ad91120a346d95b09aef3d92d0d36cdf2f1e5",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Take the bread loaf with soft surface and put it in the iron skillet for frying foods",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "167cb7146819e013543c89342baa52c8655b883de753b858c1e565a8b9a8de09",
+      "python_rng_sha256": "742059cad0cc84bba4ae39a4ebcf5bbe59c169e41accb6e4e3e9dfd90600fdd8"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the spongy golden brown bread and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "c0a61a1f49c543d140617a767e3aa427f27e40e78f3c7498d045ef65be86f83f",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Grab the soft bread with golden edges and set it in the dark gray round cast iron pan",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "e1bf9fa6353720e145158ad506cfcf6fa172e74c038159e05ee71a5688db9f7e",
+      "python_rng_sha256": "7398b6a5ee9ea7249a1bda972636dd91fbeac71ff65a065faca3faaab16b57f7"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Grab the bread with golden crust and place it in the round black skillet",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "1a02eb06841fb7037e239e426f60b11387b8aaf04226a6ae951007ca41cb3496",
+      "python_rng_sha256": "f7a57c288eab99ddc08b613c50c01af8055a29a99d842693b7659ade33d9f51a"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Use the left arm to grab the soft bread with golden edges and set it in the black skillet",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "4af85677f4976d382ddf91c0c606cb0299251edd3e00bb8f574e9c073e209a6e",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick the soft rectangular bread loaf up and place it in the round cast-iron skillet",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "64663f456ce4e3e4d22c2281caf4b0a1d1bf0344cccdad3026c87e296ac30ef3",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Grab the oval bread and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "7020ca99378d98a293eca1866f8a70a5f9240561cbbf2cfd464bcb0a4c2a5a09",
+      "python_rng_sha256": "3fc465f896a331e757e8506a8147769e0914ac9f3ddf695f2052433803618044"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Move the soft bread with golden edges to the pan-shaped skillet with hole in handle using the right arm.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "3f6438dd913ff18c6da5fface5eea093cb6a4487a97f48aac6b3071dd17df03f",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Move the soft bread with golden edges to the iron skillet for frying foods using the left arm.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "6333b16740398d52836971b524c6e3b2139cc09fa6496f50a7b8bea16020cf95",
+      "python_rng_sha256": "bbcbc10e0188cefc07696966f10a0741ef99c62300a93d3d8ab0c9bf6a94e2ea"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Grab the bread loaf with soft surface and place it in the black skillet",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "d607a30692689485308771940a95e0a8ee1ecebedd64a10715643cb0b8c91f7a",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Grab the rectangular bread loaf and set it in the medium black frying skillet",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "c50e3a0c251455e3a565c334423b7864effd6d0f6b53e989587cee103462e0ed",
+      "python_rng_sha256": "e524a0efe90d027cd69df37ea9f692ecbc20d82770a6095582d17e4c9811f514"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Move the spongy golden brown bread to the pan-shaped skillet with hole in handle using the right arm.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "9dc8655fcbd840b55a6c5567024dd18e6c1cffbc471645ddc39e013c08761bd4",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the left arm to move the rounded oval bread to the blackish-gray cast iron skillet.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "8699beb5f7e8f55eef3a3ee601239933c0d5dd6d7844ba5b53f51569751e59a2",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Use the right arm to move the rectangular bread loaf to the dark skillet with shiny finish.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "70e5a14426e2da0ba55437cc23a9c77bf15d8b61db2a656eb0efee1b6f8fc2de",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Use the right arm to move the rounded oval bread to the black skillet.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "8639d7ef0cdbcd814c7c9ba34f1ffc682ff65128303f94a116f171866b878b9b",
+      "python_rng_sha256": "4b72e668741b31fa9405dc64f7c4e79734bd6a3ba452d9958fa648d248f349aa"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Move the rounded oval bread to the black skillet using the right arm.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "af6a5b21c853546ac80a88b794fe2e266b724fa373591992be5d43edba2e24fe",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Grab the soft bread with golden edges and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "11396fd5c739aaa7ab727510577ea23cdad86c2aa3d2dd9edca6f249bfa3cde8",
+      "python_rng_sha256": "2c129515719e50e1110a6a874bcb98a51ed3f36ab5c07b2b152163ae0f158564"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Pick the rounded oval bread up and place it in the smooth interior skillet",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "4708fb7b86b3405514e9fc475e851fa698c49fa5c033361754b47d847efe56e2",
+      "python_rng_sha256": "1d1ea1ae46934057ff7394a82213a9854d6155aa874cb866087e8e73f73e5d47"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the spongy golden brown bread and drop it into the round cast-iron skillet.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "5f83e53f8ebf1c4588d8cf80c764e7db83ca6247ea7002a96606b878cc4ce643",
+      "python_rng_sha256": "0868d7b0f6da479aaacedeacb0d5f2e35cc09171b77aa7dc200f6a59bc3e7165"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Grab the oval-shaped soft bread and set it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "585b4b892b24f3eebef8b4af145edfef31c2ac171b7dec6ef9302c070e0a1848",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Pick up the soft bread with golden edges and drop it into the dark skillet with shiny finish",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "d6c00450c9e602d376434c9669c7d69729c045559c436a30271cec6299e157d2",
+      "python_rng_sha256": "d01b1ae10950ac5cb306ad30863875fa3902f547311ae7c0b2dbf1181fb00d96"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Pick up the oval bread and drop it into the round cast-iron skillet",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "3ef32b335dcc4e77e1fcb08c30754b1a33ddb47afa9cbd06ca9da79dcc6c15a4",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Take the square bread with light spots and put it in the iron skillet for frying foods",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "c2d04fcb1c3265b545d091a5b4553313849f023ce8b85fea0609a41deb409f64",
+      "python_rng_sha256": "4729938a77ab6a710ca609cfd7c60828eb977e3f12092049fcbf8933be94c2d9"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Pick the oval bread up and place it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "3157bd277ca8e01ce9dd563001dc32d11ca7f056573e3743581cb6ec4e6f8b2a",
+      "python_rng_sha256": "c88d173d34b3bf0ab6cd498c5c7beaf878f760edcf53dbb14c59c0cb88543fb9"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick up the oval bread and drop it into the pan-shaped skillet with hole in handle",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "a8af45e42203436b4fd13a4f8b3ade685cf55f0cd2d2f6ff6fcb963ef8f55cff",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Take the small loaf-shaped bread and put it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "ca8c6b22f51665c03ce61915dd3c5dd02906bede7391b3acfa98e3946bf6023e",
+      "python_rng_sha256": "27b168b055eedf620ab9df64ca77e347fbd2182c382e8a5a977ab17d1bf17446"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Grab the spongy golden brown bread and place it into the dark skillet with shiny finish.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "f18eae39cb5434ab4f1b1e3605cdb0f0e457c1e687042fd3dcd2fce823312544",
+      "python_rng_sha256": "03b97b47fbd9c6f02cc79d9d3d4b055c1b462db2007b13bf34b0f50403d03fc4"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Grab the braided top round bread and set it in the pan-shaped skillet with hole in handle",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "44c4bac29d8b1dd205afc4003ba7564189a4b32c106b811fbd11825282037aa8",
+      "python_rng_sha256": "e05f20e1f4c238850cf5addcb952f62cee07352f82f5731c78349082aceca918"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Grab the round braided loaf and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "5f3f27195469cc527571b2b5d9ae37be86c2639284cc55a6824ff094cf9505dc",
+      "python_rng_sha256": "21222e2f12ea3167f023131b07e2fc29822b0472ddd4db8f0a79ff79203b068d"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Pick up the bread loaf with soft surface and drop it into the round cast-iron skillet",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "c0960ba00779bf9667d33f1a1ba32ae7634861db1a3c4551e93e698115116dee",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Move the bread loaf medium-sized to the versatile skillet for frying and sauteing using the right arm.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "dbab9821e063a685edfca1202afc5ffe40f846633404c2c992fe8a07eca39ad8",
+      "python_rng_sha256": "22db61961e3373fbefdf3f669a3cac07c2acb21feee5105ec0fa61dca22833e8"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the rectangular bread loaf and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "03f7ed113157217c50d39cbc850c8feaa1e76e99fd8addf735748264ae88c762",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Use the left arm to grab the small loaf-shaped bread and set it in the round cast-iron skillet",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "3d5b49056a9ab24a6f076cf10c773293fdf3da03160fd0ed44c880ecacc2ec9e",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Grab the braided top round bread and place it in the pan-shaped skillet with hole in handle",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "aee591729472a8ba375fb36d87b4e744f87e2a7bc1f48cb2bee05ba1564e31af",
+      "python_rng_sha256": "53da19bcbec1047ee101d86f93409fae709c383491e643ee3bc670d1af86063c"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Use the left arm to move the square bread with light spots to the pan-shaped skillet with hole in handle.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "621c7009dc41535c91474e71ae91102403a994302b44c79d773a1628c8b19edb",
+      "python_rng_sha256": "683d667cab60e2508912487426dd2163bfceb4a29a0d45d56dccaf4dccb90e64"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Grab the braided top round bread and drop it into the round cast-iron skillet.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "3a2eeaab30f370965e40084f500e30b4181186c2d120f192704a5adb59d4a403",
+      "python_rng_sha256": "ae05f89d721cbadff5841443bd435a9bbbcc80cd4e3665a0900a1d7667f34530"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Use the right arm to grab the square bread with light spots and set it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "375d9a56a17a80cf67af06f81b8e4fe1cb44e143e42db01e2523f5ac7a5dbdd6",
+      "python_rng_sha256": "98c48d2151fcb695138fff15a119b3cee06db6b6541f7cdfd3e2cb6ac6d9a447"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Move the rectangular bread loaf to the round cast-iron skillet using the right arm.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "1f924d00a1f2d3285de6bf871369e670e7375a5c5d8e72cd9a30c61923cad5d8",
+      "python_rng_sha256": "d145e5010466556b2a70b823f99054bcd3e177439a8d5f463443be1679893f87"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Pick the soft rectangular bread loaf up and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "51437b63891167a121077a4f0a755557121cd9e991ca3b73a0da0eb057a08c55",
+      "python_rng_sha256": "f94298a304ed870c33cab7ed027a8820d36d943ef8b821195d2a63cb129b77f5"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Grab the spongy golden brown bread and set it in the black skillet",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "5959e1f709996f3b60c523f38ed94e2352fe129b8389a90e832cb7aa3cc3aa77",
+      "python_rng_sha256": "4c03deb4ea07431e1ff0d611314d5c9fadcb8bf4bcbc7da466f7da23f97a1f6e"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Grab the oval bread and place it into the versatile skillet for frying and sauteing.",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "bddf628267b0777d6a8dfa999dd0a00ebc4ebc657a030e1ce23528b161001c5f",
+      "python_rng_sha256": "c8d1d302b5226d326695a87caa58c03dfc4453eed92b3e969bc2c65b49a90146"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Grab the bread loaf medium-sized and drop it into the cooking skillet with grippy handle.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "aa826fa8d0fb974a965bb9b3fb1ef31d9b4509d28018b66835a67ee554755396",
+      "python_rng_sha256": "03d1b77deb6ed1a10a3e7d2c07d620a8e420a5af3e2a255515ac745aa40aa0a2"
+    },
+    {
+      "scene_seed": 4300138,
+      "instruction": "Pick the bread loaf with soft surface up and place it in the round cast-iron skillet",
+      "torch_rng_sha256": "9e431c2f868754c5186e6a5642ed688fbbcab62f371cd19ca8322e1085c48fb5",
+      "cuda_rng_sha256": "d8011999df0f98456525cfecb97ef5a78e493accb02d95e931eb9334354b0fbe",
+      "numpy_rng_sha256": "20a0707d12a30a6b37317bc594879cd75e55b907d1ed8b420c9ecb5a90805e45",
+      "python_rng_sha256": "9f611872591b77c62f24279bb164ef91952d82ec50a9aef7cab40ca872f732db"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Grab the soft rectangular bread loaf and place it into the pan-shaped skillet with hole in handle.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "63419017f3b82bf01822ac366750395a8fee26f29b35f54c95130a492bc0e399",
+      "python_rng_sha256": "5dee1e62893f438529351c8e0cec7125c8a51b5d46d6dd1e04fc5d14e0bf1dfb"
+    },
+    {
+      "scene_seed": 4300143,
+      "instruction": "Move the spongy golden brown bread to the round cast-iron skillet using the right arm.",
+      "torch_rng_sha256": "5ec9621e19047af235d34a976eec492288b1bff77a4de78df29813dd94234dc5",
+      "cuda_rng_sha256": "42b78f37d506b508c2d2c8deaa5e085bed012e6dc151168cc3786157d4a6da4c",
+      "numpy_rng_sha256": "36f1cf63518372d8b3ac40156a119b795cbf46a60510d3090dfba348542a3657",
+      "python_rng_sha256": "953b67d550813862ec6ed48d8b8ff609f027d65f7a76260efe1e2134fcdfdc36"
+    },
+    {
+      "scene_seed": 4300147,
+      "instruction": "Pick the soft bread with golden edges up and place it in the black skillet",
+      "torch_rng_sha256": "504e12686e64e81f42e947b8978ab99c9bfb01f6e13c486fcc9b0daa74612c50",
+      "cuda_rng_sha256": "0ca42f2b4b85b5ea23700b6c154156e3288cb8719d2d86b383d5887dd4dfd700",
+      "numpy_rng_sha256": "a7448bd0c81ebb972aabd8125603db6f1d0e0da212eabdf1c4d292e7cf89b8aa",
+      "python_rng_sha256": "7c74bbf1de5953d0bc3d6191a621d64166ee06119399a42728f507b1f61413f7"
+    },
+    {
+      "scene_seed": 4300152,
+      "instruction": "Move the bread loaf with soft surface to the round black skillet using the left arm.",
+      "torch_rng_sha256": "c35e9d0e050a186527079923e82c8638863e4ef916cda4d3376e627d0e15b80f",
+      "cuda_rng_sha256": "5176cee83286e95595ccd515ce48e8673ccd657cfbda7dda2a2f78f6fc35b968",
+      "numpy_rng_sha256": "8413139f3d9c5c8ebfa6383bfe04665f489b9f0ae5ecaaacee4d6fe23322819f",
+      "python_rng_sha256": "887995024638768e4ff987785d23e408186de8728a0c028ca7ed49d7ebf78b54"
+    },
+    {
+      "scene_seed": 4300155,
+      "instruction": "Take the palm-sized braided golden bread and put it in the iron skillet for frying foods",
+      "torch_rng_sha256": "9b9465f4f93b24f368d9bf3b5d92bffa1b1513ee72450ecfa5eba0a301f1b807",
+      "cuda_rng_sha256": "fdc8cfa3fae7379e21217997b236989c61239b9b411461597bf94ef9b8a3afb0",
+      "numpy_rng_sha256": "7258b05fa63d8673e3e7bf3d9328c2f275a73ef029ec3ecb193b39ae01299389",
+      "python_rng_sha256": "906cfa28776617bb533245beb0fff2d19ba662a7e4e9b11d6a20ebde3022d906"
+    },
+    {
+      "scene_seed": 4300156,
+      "instruction": "Grab the rectangular bread loaf and place it into the versatile skillet for frying and sauteing.",
+      "torch_rng_sha256": "e67b8e5dc2a04ce5cf1866360e2616b0c0c2076d67d00ebffaa42085a9262ae2",
+      "cuda_rng_sha256": "0d5dcab90c77f54acba9f015b280ea2949e6af2a27ee4c9d846ebf4c131b0d47",
+      "numpy_rng_sha256": "8dcf1950352cb7430c793ee0d7ca1a2ee551df9358caf9b9709da1ba9ee34e9c",
+      "python_rng_sha256": "d7779d15441da231013012605bbdb233bc029dc890fb9567a35dc6fa8e43f918"
+    },
+    {
+      "scene_seed": 4300158,
+      "instruction": "Use the right arm to grab the small loaf-shaped bread and set it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "a8e19e9da7a455d60326fe0ca5e82ca893bdc6e90b7549b140f5899fe3c96cf9",
+      "cuda_rng_sha256": "2d396904fe6e25c007ef3706d321633688ad5ccc8f8ac70bd974847a2027bb46",
+      "numpy_rng_sha256": "9bc94860ed5d68f4ffc4e56132f643b5c9077da624f1ff5faeaf1c39001bfa02",
+      "python_rng_sha256": "c51a1b631a7c8ea11b8e93c7c8245603eb6231f146f0ebdd6c6c38b5971ada57"
+    },
+    {
+      "scene_seed": 4300165,
+      "instruction": "Grab the bread loaf medium-sized and set it in the blackish-gray cast iron skillet",
+      "torch_rng_sha256": "d70a065e1875316ae78be4c60c91488115f0aa91b49bc2fabfe79bcffa75d44e",
+      "cuda_rng_sha256": "c2d607bd8f9471e78c57d3af2f137d653ae7f61082e0cbc1c36cb10f8c9484e5",
+      "numpy_rng_sha256": "72ab2ba5b1cce8dc945ded45ad509b91454e5474637e7136e6b0eb7c0eb2966d",
+      "python_rng_sha256": "13f3331d2c25878e4886cf6d6844617b5adc1ac6cfadb2a7ea2e1a66c72f4d0c"
+    },
+    {
+      "scene_seed": 4300169,
+      "instruction": "Grab the oval-shaped soft bread and set it in the round cast-iron skillet",
+      "torch_rng_sha256": "6fc5a4e2c756b8e35db3279a9a0686c8581dc401ad9f3b01965370cd1bb913e5",
+      "cuda_rng_sha256": "3a4f84dd72860c265212e27a83191897e5dcab017af5ebc948874ffb1a48b78d",
+      "numpy_rng_sha256": "afbec4cd31567e40315a481454caa906f5d9ddadfeecfed4647b1ef1fa9e9e51",
+      "python_rng_sha256": "bfa3b7348d7de8c6c051d195d45744f0d7bdec46c4aa7f1288ce6dd5e062c644"
+    },
+    {
+      "scene_seed": 4300170,
+      "instruction": "Grab the soft rectangular bread loaf and drop it into the dark skillet with shiny finish.",
+      "torch_rng_sha256": "7c00874454c46af253bcc49a4a26b22d5c3a73ad1fa019178dfd5fc454ae89c0",
+      "cuda_rng_sha256": "ad11499474c6e447b6ea15e4cc97c3db7d01d4f2f61768bde8cd4c11a345ab51",
+      "numpy_rng_sha256": "466a9dd5e32581ebba7699fdbc47532bb1c5cb5dfd621fa1ba6256bfdd21cd2f",
+      "python_rng_sha256": "37a27ae3de1d463d3ed22fc15b6622c70bac724cb8cd1f15dfb5e53dc8ad860f"
+    },
+    {
+      "scene_seed": 4300173,
+      "instruction": "Pick up the spongy golden brown bread and drop it into the dark skillet with shiny finish",
+      "torch_rng_sha256": "c5f8a418bd03fb2d675600fe07361b8891046299cfb4051180b963d5d679b338",
+      "cuda_rng_sha256": "d9aab562665dd07cd0b2ede8fa743d08d077de3b79d8f22826be1e62e361ffdf",
+      "numpy_rng_sha256": "2f040cd10720a518a013a0dbdf77a548b4ff41058fde4e9e54ca19d26d6853b2",
+      "python_rng_sha256": "cd88a39b96c48d9e5a7b9d1f916488e410941bca314b3dd9f64ca3b41daae12b"
+    },
+    {
+      "scene_seed": 4300176,
+      "instruction": "Pick the bread with golden crust up and place it in the smooth interior skillet",
+      "torch_rng_sha256": "c8326b435650091782f0c5e90093f2293de8030cceae5461bc5c799b75977ae5",
+      "cuda_rng_sha256": "b6607ae2aed3b586da8298c02c7f02709412b93dc4788441964983bba06f5212",
+      "numpy_rng_sha256": "4e94978eba0389866ca187f8df5a834cb6ce7545b506c313b9cfdbd62e66ea5d",
+      "python_rng_sha256": "2539668c2e0e694d1ee0892c7eaaac5f16733b8b0622f48717f6b94fbf29ef01"
+    },
+    {
+      "scene_seed": 4300180,
+      "instruction": "Use the right arm to move the square bread with light spots to the pan-shaped skillet with hole in handle.",
+      "torch_rng_sha256": "c3f069b1f2051e9c8245b406e2c920f02c3fe153df21aaa8bafb679651c4286d",
+      "cuda_rng_sha256": "29793e97ca43621f268434034195c27843cea540d651c31bbcac2f20868a419e",
+      "numpy_rng_sha256": "3eabcaacb91e6d8226849ea491d68d643c0b0c51580f97b14fc4d09a4834a189",
+      "python_rng_sha256": "ef66868fe60f287969f014b99ca8830ca2ed6c844fa1661f9dc8f69e1ea69087"
+    },
+    {
+      "scene_seed": 4300181,
+      "instruction": "Move the square bread with light spots to the pan-shaped skillet with hole in handle using the left arm.",
+      "torch_rng_sha256": "34f0f37d4f3ed04835600d7f3b3a25b0db7095954f199efb767f49573d11db5c",
+      "cuda_rng_sha256": "32ca4830be16a387e53f587e60bc56edc7fe8f6c35b292e0d483755fa4a49072",
+      "numpy_rng_sha256": "80f111c3775a53dfe8efda063298c40ee7473745ac1b98c050f87c584d1f7cff",
+      "python_rng_sha256": "d34c3f102117a02906cba9a2d242f212ec584bf9584077fc4d1661b708996e9c"
+    },
+    {
+      "scene_seed": 4300186,
+      "instruction": "Grab the round braided loaf and place it into the black skillet.",
+      "torch_rng_sha256": "648a39c4368d69709ae6475be18026a70f25ceeb2d9d37c9d6a4799e9f0ac4c2",
+      "cuda_rng_sha256": "aa82dfe27dcb68ded7d1bccccab4f423f0ea46e0ab6d9f821bac2ff833587b4e",
+      "numpy_rng_sha256": "4e05344d77e85bdd26a5d95c10c704674077d45cae10c3c993d730b55aa7bcec",
+      "python_rng_sha256": "d95214bc1d96781633dd089d10875b342225aa18e95398b4d3a1793cfac859c0"
+    },
+    {
+      "scene_seed": 4300195,
+      "instruction": "Move the round braided loaf to the black skillet using the right arm.",
+      "torch_rng_sha256": "c3d2b7ec243cdace735b98f3ac829a6812eabc090e558ff56502a2a2720de016",
+      "cuda_rng_sha256": "b3fcb2eda967e19f6dff169ae5cb7f5cbfcf61d126f7591aeb667adb2efbd15b",
+      "numpy_rng_sha256": "3e844be2eef440566cba45ee08177bf88f7e8bda4c8067667256756cc21a6239",
+      "python_rng_sha256": "3439766537b664af997edb424086e5af90d5b168dae80fd9c6c7b4e51179b227"
+    },
+    {
+      "scene_seed": 4300197,
+      "instruction": "Use the right arm to grab the oval bread and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "e110b4fc738a82036bfad67de0aacf83bbc55d2726a45eaca1f7f6a2da4ee414",
+      "cuda_rng_sha256": "9bc8f99fc5b0fdea76ad15a24ad342294eaf1578e68a68dbe86dd862e3da3f64",
+      "numpy_rng_sha256": "4662ca01cbd40fcf505d6b14c78527c62a23459e06c9c1c4bf8aae58556c5eb6",
+      "python_rng_sha256": "439e7b469ce9094e0e0db358f430cfbe9ddffd7b0eeb283ae787dc97c561f37c"
+    },
+    {
+      "scene_seed": 4300203,
+      "instruction": "Pick the square bread with light spots up and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "1a8de73f9e1b170e7fd2ad4d3dda1222b99aa52f049e3bf22788ecfe5b4c3b91",
+      "cuda_rng_sha256": "faf6ee4c4800468bc167caa611457a2f84de932459d7fbab81d043f4dbffed19",
+      "numpy_rng_sha256": "4e5f7768f50cde84f1d8bc40ec79d13967fb2cde128d44e5a6bc723b838ea242",
+      "python_rng_sha256": "281dc9432468d318d0f126f2abc74fd9e6d7c219b7203e21fa04e89631947ff4"
+    },
+    {
+      "scene_seed": 4300211,
+      "instruction": "Move the bread loaf with soft surface to the iron skillet for frying foods using the right arm.",
+      "torch_rng_sha256": "7e4799a4c3f87c615ff34124d84fcdd0d5e78ec78f233ecd5729f13bdb2ab6bf",
+      "cuda_rng_sha256": "0fe4e194723bf2ac21a5b65097a30c106eae2d8bef862bc0ba193b61c49af18d",
+      "numpy_rng_sha256": "b71805175b019f1bc1b9d4be3082be305cad6844a4ccea750ca1e042c9c66590",
+      "python_rng_sha256": "32f9b44a9ae8ea67322a8ec2f08f585ec3aaf39063355e5fdefc203447b2eef4"
+    },
+    {
+      "scene_seed": 4300215,
+      "instruction": "Pick the soft rectangular bread loaf up and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "bf30ff679b8874491484f561c6e87cb0f51a2b456e9a96b079013696fc42ea9a",
+      "cuda_rng_sha256": "ed39c91c84904d8bed41c247543a931a3d6ea87dfb226c94b37dfebe90ef8534",
+      "numpy_rng_sha256": "4d45e160a5d626f67bbb3ca6a125f4be7fe57ab4cc6fae04ab9374d33cf97d67",
+      "python_rng_sha256": "9bde5eb2a1f4efa64e5b0c02b25252f88b63b9abcc50d23beea7d2dddd3e7889"
+    },
+    {
+      "scene_seed": 4300221,
+      "instruction": "Pick up the rectangular bread loaf and drop it into the black skillet",
+      "torch_rng_sha256": "e3271fc68ae0345e854f1bf95fd12665061feae34e9c1fdf0330dbca249f2903",
+      "cuda_rng_sha256": "b0e2659b5be766cf2e79103b54ce76e4ab31f22b5a0963bddcd3a774f730b4f0",
+      "numpy_rng_sha256": "381ccc1017f707217efd0756f88b7e0b45a754ea0ab147eeeaf42882bd7baaff",
+      "python_rng_sha256": "a65d64d4db44990def0206d723bc6a2269d5fc2bd8232bf35ff855f5cdfd0cdb"
+    },
+    {
+      "scene_seed": 4300222,
+      "instruction": "Take the rectangular bread loaf and put it in the round cast-iron skillet",
+      "torch_rng_sha256": "a666fc0cf796ad2a962a0e9ed7816b656335a928a2fcfbe6e197404426b3920d",
+      "cuda_rng_sha256": "c986b93ab502a48ab6c078e1731c6e08413fa429cd20e2624d38bc182354f7f0",
+      "numpy_rng_sha256": "1cf756662679cba19613f99e9456d8717619f7955abeb92a25dafe5e379e8043",
+      "python_rng_sha256": "29985a97fd816eb0708e20056f2e916afac393c1f8411bc45b2108ee6a5fb167"
+    },
+    {
+      "scene_seed": 4300224,
+      "instruction": "Move the soft bread with golden edges to the pan-shaped skillet with hole in handle using the right arm.",
+      "torch_rng_sha256": "b5f06f2e6bac85fb694ac03fba24075d88af02d381ac628463c1081bcaaf7da5",
+      "cuda_rng_sha256": "7b208a307559f70b821e709c738d855b52c6bc301b2a0b73bac85bfba40d1511",
+      "numpy_rng_sha256": "a7ba1fb46526c6c80190fac19776d8dee23b824b6310a6c1b3a5230019b96f8b",
+      "python_rng_sha256": "6be5c8068d9a30c062fd4d77739d66496a97990735b945205759659d679c2114"
+    },
+    {
+      "scene_seed": 4300227,
+      "instruction": "Use the left arm to grab the soft bread with golden edges and set it in the black skillet",
+      "torch_rng_sha256": "c88ac399313fb18dc639df5bc93b526825420a6b3f0781e02e098f95bd95ab51",
+      "cuda_rng_sha256": "752ac2a1bd5451ebd7f8a8280a9f97b4cabbec2661cee9e285d6d232ecc78bbc",
+      "numpy_rng_sha256": "7695a7e52ae0b023bfb32e331cf92cda363aa4f5e0c250c6e70bbcc92a3b766f",
+      "python_rng_sha256": "0c5d66db07ab94bc3f98fd9290c1a6cc2785ded4ac35ea4f5af5642f4896a18d"
+    },
+    {
+      "scene_seed": 4300228,
+      "instruction": "Grab the soft bread with golden edges and set it in the black skillet",
+      "torch_rng_sha256": "847575255332c0a9dc8fb89e85d4682d33ff860a26378a76710af479a95baf11",
+      "cuda_rng_sha256": "75c1e44aa4375ca48c12dc2531e82b9b273a680e935cfe3e5f61b2721b9e23dc",
+      "numpy_rng_sha256": "b4c1da4635603e552e5453719d2fede54d364bb84dfa42e742fb7f4fa61b1bac",
+      "python_rng_sha256": "a445f9cd2f73caa6f95fa611b070277044372a629bcce4447b822b27b587cbe9"
+    },
+    {
+      "scene_seed": 4300229,
+      "instruction": "Grab the round braided loaf and place it in the versatile skillet for frying and sauteing",
+      "torch_rng_sha256": "7ca6adceaab31245eef23dd554dfb50c4b702b5a90edd6882740fdd795f043e6",
+      "cuda_rng_sha256": "7fc665d9bbe441d6dc0cc845b362c3c75ba2cb151e20d05faa077505a4e561cd",
+      "numpy_rng_sha256": "47a47f1bb1d4e4a78b948a2118c1e20c90ed15bf70ff1980a90e2dd9ef27ff73",
+      "python_rng_sha256": "dde4c9d7be6f4bbce2ddc9a6bc0723249422bf59e524e8c69652f023813c71e2"
+    },
+    {
+      "scene_seed": 4300234,
+      "instruction": "Grab the bread loaf medium-sized and drop it into the pan-shaped skillet with hole in handle.",
+      "torch_rng_sha256": "61070cf53addf023cfb085a3d090a2c57d1afa3f2073b87bd34db3111f9c0e70",
+      "cuda_rng_sha256": "cca8d4238f699afa98564ac4a1f58d075d93f2a0ed60d4d7440c836ad2b1f402",
+      "numpy_rng_sha256": "f531f4c7d0e188d499d778d531a2ba00fad32aed6b88b094cc50f216808ca9f4",
+      "python_rng_sha256": "601d40849d7ac948573e1c0bcb03eeab0fb30e472b737f81ca4920663c500b78"
+    },
+    {
+      "scene_seed": 4300238,
+      "instruction": "Pick up the bread loaf with soft surface and drop it into the iron skillet for frying foods",
+      "torch_rng_sha256": "7b20b553f9639e74db68fbb4983183a0ad2b30264bb9cec273b65dc9754bae6b",
+      "cuda_rng_sha256": "076141af37e53689a60dcbfcdc0caea0a8e8e6434f49526c6687dc54af0508f7",
+      "numpy_rng_sha256": "af892708ca954b4ae58878fe3e0092896d2588f39b85da78a171adf2bf00206c",
+      "python_rng_sha256": "f23291cc7435c8e24fd510429636a0d8485cde7320abfaac272e286a526f4b7e"
+    },
+    {
+      "scene_seed": 4300239,
+      "instruction": "Pick the rounded oval bread up and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "fa9dff95866e086cbc4259a3b2a5c543225fd1fe84f0704d8d50e9f08ba69ee0",
+      "cuda_rng_sha256": "4a0a6a0e249a242ba65dfaafe13222b009948df5594f2577e8c99d8c544ea7d0",
+      "numpy_rng_sha256": "7dc9adec78918a39ac75a571d26b294c306a896743ed815dcfeafc29fb2ea92f",
+      "python_rng_sha256": "a3e8ab21bb67f11885470ebee0b9b2823f3545b2375f3bddcef07a668eaaa109"
+    },
+    {
+      "scene_seed": 4300244,
+      "instruction": "Grab the oval-shaped soft bread and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "bc49c4afe582bcd642b9afc451a7d372d15e1f03e5168a1a51153b9938020b45",
+      "cuda_rng_sha256": "ae49d922d86748fdb87407bfb2d313850384cbf7a9b4883b2f45c1a56900f1ae",
+      "numpy_rng_sha256": "1657e556fc944afff373b3acfbf782cadb3deae1ab1ee646a9cd7d3865dc253b",
+      "python_rng_sha256": "8ab3a4309c6015e5427d1b89d8eaefe2764f2e607b5afd42e70229594fc41ff5"
+    },
+    {
+      "scene_seed": 4300246,
+      "instruction": "Grab the round braided loaf and place it into the round cast-iron skillet.",
+      "torch_rng_sha256": "90471e62f20d14c2b6496be464be710597b148ae8ddcbbdc0b73d975763a63c8",
+      "cuda_rng_sha256": "1b6ea74366e4b616b19bcbbbd1f745f2ac750b7261fc67d61d1bd7e6c4bef102",
+      "numpy_rng_sha256": "4aa1d0adb6cb9e3938854a17f5257f82dac28261f59b410123cb276b96bc9b0c",
+      "python_rng_sha256": "7d21d2c87e8b3e881daaa75642a3c6ab6cfdebcb40c97365600fcf8a54276899"
+    },
+    {
+      "scene_seed": 4300247,
+      "instruction": "Grab the rounded oval bread and place it in the black skillet",
+      "torch_rng_sha256": "86a91911550a245f087c871c640cfb4c71e2f22563ff9d2358115d15cb17cda8",
+      "cuda_rng_sha256": "090f7a0fdd70a95557601feef2ceb8ef589fd980e9862fd0d0a0456db0bac046",
+      "numpy_rng_sha256": "0b6dfb4c7787f3b1d61a69263b2c182d6a980fb025f8142c39d3cabbf6860406",
+      "python_rng_sha256": "4823d09435c6793c3ee9179e2f678fef705bf06e3b57b99fdb9d5d50422fc585"
+    },
+    {
+      "scene_seed": 4300248,
+      "instruction": "Pick up the spongy golden brown bread and drop it into the round cast-iron skillet",
+      "torch_rng_sha256": "447e5d4b9a631c05800c2317c56667c0ef1234199f5eebb3a3a39e6bd9d04356",
+      "cuda_rng_sha256": "8a9d5f1d1f4d3fd40314c7fcbea280487595fba332229735be5b96d169bf1811",
+      "numpy_rng_sha256": "b653d52cac2b1595d76c5eeb142389ee3f9f029f9fe397132c9d21ec4bd716c1",
+      "python_rng_sha256": "4d858feb8e63a30178eed69809c8accf661ace640ca76aea30db324a277d3d70"
+    },
+    {
+      "scene_seed": 4300251,
+      "instruction": "Grab the bread with golden crust and place it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "45311d55dde9cee07d39b4929f56c6eca39efb821548a44d12e0bcc9f2a28d88",
+      "cuda_rng_sha256": "ad5898a399171772c124c44969132c51bc03bf84f1fe27c0c581313553ca0d8e",
+      "numpy_rng_sha256": "edb116f41fc6f88bbc1094748bf55f3e54f1873bb258ced4ca13fc2798c130de",
+      "python_rng_sha256": "3f3b20e94f532abbfa812c56a983b3cbf4e19812d116e870d097ebac8cdf8631"
+    },
+    {
+      "scene_seed": 4300253,
+      "instruction": "Use the left arm to grab the oval-shaped soft bread and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "d674c5a851451bdb7d45e5a91253a6fe0ea0ac20487cc741fce76a0aa90f92c0",
+      "cuda_rng_sha256": "01603edaa9ccf63bb4a8a935d0aeb05be83aa576ab5ba6beaf4467ff7192a2fe",
+      "numpy_rng_sha256": "b0bca68db700e118c03d1018e89f0299dbb1e27ff4e84935a425885030e9b7c0",
+      "python_rng_sha256": "8da7883c118e38ad7c223390d3214975777a0017ff38918cc976a703459ec1be"
+    },
+    {
+      "scene_seed": 4300258,
+      "instruction": "Move the oval bread to the pan-shaped skillet with hole in handle using the right arm.",
+      "torch_rng_sha256": "6031480941cb4ab66b725147351cd40df5b34a97b4a6a3905a717a3abfb17db8",
+      "cuda_rng_sha256": "9aac191e548f60d072218d08aaf499edccb38544e51edcd10206d8ce5e43adbc",
+      "numpy_rng_sha256": "96c787d5e818686c11b9aeb3863cb20a9054a48ab486c19c7ee24c40dd410709",
+      "python_rng_sha256": "6ca7508f3bea29a5f6ee2ff23a2b15daeaed99bc1e3d55e031c85ac4333ae962"
+    },
+    {
+      "scene_seed": 4300260,
+      "instruction": "Pick up the square bread with light spots and drop it into the iron skillet for frying foods",
+      "torch_rng_sha256": "04561be7a722129fd3827f655a92f41d0c8ef4bf2a354c770b8e80161d4813e2",
+      "cuda_rng_sha256": "01a7e4894ca5b993806e2abd3896ff6756f4040297a65be30539c4888c32022b",
+      "numpy_rng_sha256": "c7e69e541a01cdb1397bfabc598ac141acad5caa674bb49173991046fcab555b",
+      "python_rng_sha256": "a51f3e287a28c4b9884d059ba062d1c1a27fb2467655ce2c6f7f6e6ef2b682d8"
+    },
+    {
+      "scene_seed": 4300261,
+      "instruction": "Pick up the rounded oval bread and drop it into the pan-shaped skillet with hole in handle",
+      "torch_rng_sha256": "14e250825ef1c7eea3f23f7871913d71874d1a5379532fa1bee10e2878734981",
+      "cuda_rng_sha256": "e96427a4e29cd2c058a3fcf29861e4e6770ef5bb6388d922300346d8d46ed2e9",
+      "numpy_rng_sha256": "636e2ed2117e54f0be1cce95fe732cf7422291148a2f0826f0e5904e9bcc83af",
+      "python_rng_sha256": "2d6e18862d2c4220d0ae156eff9c7bd3b9fba8a40bd3801d84c69583ce137e21"
+    },
+    {
+      "scene_seed": 4300263,
+      "instruction": "Grab the square bread with light spots and place it into the smooth interior skillet.",
+      "torch_rng_sha256": "1b57a29d8a4f4c8e3d3f2e7d83804974f40dae7631d23a710898570a483e3c53",
+      "cuda_rng_sha256": "d59d3cb304219263b931aeb91ff94e2607b93aab9d83e3def7c1362219d1fe08",
+      "numpy_rng_sha256": "6151e92c55fce260a821428986d6d80940afa816eec0fefb64243f1d565d1549",
+      "python_rng_sha256": "67430b0df7881a2225bdb0d759a2fa5274c049da05c819fca00cff390b0c64ed"
+    },
+    {
+      "scene_seed": 4300270,
+      "instruction": "Use the left arm to grab the bread with golden crust and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "c6553b36d72150f2c0ea43eda342609841016582322f04a7544c871f83fdbcd5",
+      "cuda_rng_sha256": "3fe11712ca791bb843d992229af98fe4ce8caa1feba44f32c1b2cbd8074c6623",
+      "numpy_rng_sha256": "36d57b87211bfca85c75d3e28c92c0cefffd37c007e1efb946162c5a1ac4f6c3",
+      "python_rng_sha256": "9a5e2fa8385c4f01963a4dd13f33ce7bc1ebf107da0dda9b2cf34f78cf6b4b3f"
+    },
+    {
+      "scene_seed": 4300272,
+      "instruction": "Grab the spongy golden brown bread and place it in the pan-shaped skillet with hole in handle",
+      "torch_rng_sha256": "185062936492e6caa6ed382e5fbd05f16c634d30f6c519168baef086be6a88c9",
+      "cuda_rng_sha256": "04f9c7d2908f8c4e8b04ac641c35f8dff3e52991c7e48ba78a1eb19dcb97ae35",
+      "numpy_rng_sha256": "d8d25930f40a0a9dd755c3c875b8efc1803b003faba12268f35f1b17c2216394",
+      "python_rng_sha256": "d5e6ca77d818afc94cff774c3aa089c1e05d62eefcabc6870157f87320f70154"
+    },
+    {
+      "scene_seed": 4300273,
+      "instruction": "Use the left arm to grab the oval bread and set it in the black skillet",
+      "torch_rng_sha256": "634fea0efe536d5d1781e27b607ad69c09258fbca266d85619574bf6a258a692",
+      "cuda_rng_sha256": "c05cec6dc3085f216524726586ddf65ca581e8def465820c13127161e6b0e8fc",
+      "numpy_rng_sha256": "e647fee62b3a884ee9d77fb124aba8032cf97b1b85a5b479172d83f6d5788bb4",
+      "python_rng_sha256": "9dc1fb0666ad644c14c5221bb566a36d79c8ae892ec180db3455a930e19337f0"
+    },
+    {
+      "scene_seed": 4300276,
+      "instruction": "Use the left arm to grab the oval-shaped soft bread and set it in the round cast-iron skillet",
+      "torch_rng_sha256": "070b7d792159402704a4c71d40f7004bed0df20277cab97eeccac1aef55559d6",
+      "cuda_rng_sha256": "c86124fbc7e7baffaa002dda85ea0b4ad67453d28d3a2ac29105121900b5f3d5",
+      "numpy_rng_sha256": "01a9993721ddeb723c997f060af61fe8a02a3a6759debefa5b16152bc72fc2f0",
+      "python_rng_sha256": "1b9e4db5cadc66d0d7d2c294b5deeb4aa271293b023c5e1cbff649c110be2633"
+    },
+    {
+      "scene_seed": 4300278,
+      "instruction": "Grab the palm-sized braided golden bread and drop it into the versatile skillet for frying and sauteing.",
+      "torch_rng_sha256": "611b8c24b97f8b8499e222ba19a04feccaa68a2412859f42a03ccd1f950672d3",
+      "cuda_rng_sha256": "17809aff5b3200608c859d4ccffa9f538e2bf8ff6d652dcd48c09844c18e367c",
+      "numpy_rng_sha256": "f3bafe638a1ca9b29f158ab12ace93644941db5ed59fa51fe602f74212abb23c",
+      "python_rng_sha256": "c32d82f07982cf1e83546bbc28178f24d39277e91149bfa8bd0be14ca52a81ad"
+    },
+    {
+      "scene_seed": 4300283,
+      "instruction": "Use the right arm to grab the rectangular bread loaf and set it in the black skillet",
+      "torch_rng_sha256": "ca09ef655f7738a3b387997ea41f4c4d1832cb9d303c8bc21813fe51646566e9",
+      "cuda_rng_sha256": "5d1e1b305253c04a7232277f1f9a9a0727ad81c3bb24bad594c0ecc5deaabe0b",
+      "numpy_rng_sha256": "438ff63810b30586fb8e34afbf24efc5e714d303cfc0523749a50577d5cb04fc",
+      "python_rng_sha256": "e6e3e5ff9755708970dc9c08825471da63477a199f2e9d1e3f1e8c7ae4c43c0e"
+    },
+    {
+      "scene_seed": 4300290,
+      "instruction": "Grab the bread loaf medium-sized and set it in the dark skillet with shiny finish",
+      "torch_rng_sha256": "1ef8cff7c26840f84dabadf60f48a993c8c2f0a15c386c2503262814f10a251f",
+      "cuda_rng_sha256": "b478f89bcaee5cb08c1fbdbd69fbf6cb65078c53b2fcc477f20edb8b951c3f18",
+      "numpy_rng_sha256": "1c47ce9dc9abe5ef0e37cefb185b6cba799669ab4cc95b4e158bcc46f152e0e3",
+      "python_rng_sha256": "3788a1c315b22cc82fb9fd17649ec535a690fab00aa3240f919b9f67d9a42395"
+    },
+    {
+      "scene_seed": 4300296,
+      "instruction": "Grab the oval bread and place it into the black skillet.",
+      "torch_rng_sha256": "5a44049a88c2f0f2e74fe0aa7b50d945efd603b9fd1d103543602bb286b5c6df",
+      "cuda_rng_sha256": "460bacc99eb02f29cbc16da3ecd4aecea84930f382b057ae5d76402c350cab0f",
+      "numpy_rng_sha256": "c7d98d70fa905ee562ff3623a20f5b8cf56e176b33fac26dd527afc1aafd6d96",
+      "python_rng_sha256": "342470947cf030b73c3ce93feaa22f996385e87eea2755ddb0a450afa1397fe6"
+    },
+    {
+      "scene_seed": 4300299,
+      "instruction": "Grab the oval bread and drop it into the pan-shaped skillet with hole in handle.",
+      "torch_rng_sha256": "f8b5b47d3b213bf5143a1de0060d480e06f8b8e8e474603fc45430bc49ed7895",
+      "cuda_rng_sha256": "6c4f26980956760cab807c1cd722574c33a11c31b213107303e9454af2e21be2",
+      "numpy_rng_sha256": "ce688d0a1506f3cfb4d449fae895d2dba11f9a068276e5ca89e008f08525d811",
+      "python_rng_sha256": "35f7ce003c04a4d02cfe381711550ac40d19a9154d0167ce5f0cf063cf95a056"
+    },
+    {
+      "scene_seed": 4300301,
+      "instruction": "Grab the bread loaf with soft surface and place it in the black skillet",
+      "torch_rng_sha256": "58a0c1e809f7aec2b55c06883e2276c1c4ce0d6927dbfa635e79113b2fba2bb8",
+      "cuda_rng_sha256": "bab3dc8687ce1ecb0ea0f70671980be24a77a1c97e8a1d9b3635d6d16690547a",
+      "numpy_rng_sha256": "79b3e79178ab1f258d34c6dea37cb6d934996f12fdd4f13539315d48b32a5cba",
+      "python_rng_sha256": "39eac14bb4a3c8f5748104ff24adc7cf5a1cda703d82d65ca12f5ae4e8de38e1"
+    },
+    {
+      "scene_seed": 4300304,
+      "instruction": "Use the right arm to move the round braided loaf to the versatile skillet for frying and sauteing.",
+      "torch_rng_sha256": "ca51746085368213da0b475257fed69e4446e7cec5dfc2feddeb660e1f8b2abc",
+      "cuda_rng_sha256": "709ec1fd536c9cc17f81399de104ccc0e58224c90beb98cd64cc1a6cfd16c62a",
+      "numpy_rng_sha256": "150dc1a1877754a5c150e1827894574955b2229b1ee750474202edb811d62274",
+      "python_rng_sha256": "715b898296ab9d01f4235bf468e4d90c46c3c66de175f36513e017d9f8fc2ee9"
+    }
+  ]
+}

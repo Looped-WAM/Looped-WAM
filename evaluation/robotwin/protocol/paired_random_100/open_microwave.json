@@ -1,0 +1,805 @@
+{
+  "task": "open_microwave",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Move the left arm and open the kitchen microwave with slanted shape.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "fadbe1ce6ebcf547af78391234bd3bac06a64f783b7d6cfc2233ae541a97f571",
+      "python_rng_sha256": "999f23b7cef4677adaaa80780c1607b4f05f4b513a0e10870d678c35d4ad26a9"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Locate the dark gray microwave and open it using the left arm.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "663ba87bd4f71415ecb54a282420e8554b1cb9006e27f06d70367e5a04539f00",
+      "python_rng_sha256": "b6a94a2915ba58c9cf1d3cdfaea4f84b8128f182541659d5b40bfecfa84fb998"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "922ac1b151dd7dee5cfcbf8750eee256b8a3671bb9a4b91726f4287d3c176ea5",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Pull the medium-sized rectangular microwave with textured top open with the left arm.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "8318e13a5127c422268a17a42132e84eabb6aa71d945d4f28fda576cce490899",
+      "python_rng_sha256": "9c2b6ed5fe96f20a249e343800245274fa6a95fc87326ae12355dceb8ebae1b4"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Open the medium-sized microwave with angled walls using the left arm.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "fafc54bab7738fa5eb7b6275115e87e93803473eb9fc8c96fabc8499d706cfba",
+      "python_rng_sha256": "042fa365fc3c2854b96231c9e0bf602c34d2b6a84fe35b44b58d50d06bf286bc"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Open the dark gray microwave using the left arm.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "a76b4b2c924e37916d63bb4372d5c339b2c0092979c51b4a1562d9cd1ac4e375",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Open the medium gray microwave with top vents using the left arm.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "37b6fea8dce573d936ae181f4654de5ec7edb4f5b6df02aaf0073a1246a93978",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Use the left arm to open the kitchen microwave with slanted shape.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "e45894597a0fd251d1b83f502db494dd8ba4e089d472d79b62c3bf8b008bd5cd",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Locate the dark gray microwave and open it using the left arm.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "adee6f42ea73e4434beac540722ebd4f9a1c9151dff9e95ac8fb427935c7e7d5",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Locate the medium-sized microwave with angled walls and open it using the left arm.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "73c133bbb559605ea4747b38d70b630886c48610cfe16087e2c5d42d4006a523",
+      "python_rng_sha256": "82d550040559ee118e057cc55420521ae2ba06e85c5af143c7d362c2886c6759"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Open the dark gray microwave by pulling its door handle.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "8233e46019bf558518fdf9e85d874d8de4902351a7ad1367a7cf227b613dec5b",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Locate the medium-sized microwave with angled walls and open it using the left arm.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "45b4cd11c1892ee54143ed70acc00d14f179ee96e5cfe17a951221f298080144",
+      "python_rng_sha256": "c476f253d4007f17796bede687cead3d343762ccaebad28f89a96a2d73778172"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Use the left arm to open the medium-sized rectangular microwave with textured top.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "12ee4d1e6dec95ec841c1034492fc933460c8d9a37eecc00b35d60f9541480c8",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Pull the medium gray microwave with top vents open with the left arm.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "893f9f32b553d950571b98363bb6703621ca94513a7aacfe17eb4646f83e121b",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Use the left arm to pull the handle of the dark gray microwave.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "3cb5bba250bdfabda127ee13ed08e81d3c4a6a13aa081eece8697ae5819fd886",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Move the left arm and open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "7d794d2bab285785152d84b4f165be8859793cc2c5ffa0a1c52e17f5d57abcea",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "67470f0348e98e21eb3a473a436ef73b50c49d6b0a0518e92284ee709fc76844",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Pull the medium gray microwave with top vents open with the left arm.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "832b0cc9bf7964ae0b70ba9ee6246f2d3a6e1343e9be6248d1c78b1c33f2d96a",
+      "python_rng_sha256": "7cb420c9c254707cba6c818f2ce92684fa35480b6098a41c2cb7fa3653f21c45"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Open the dark gray microwave by pulling its door handle.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "1c89e465b64fb19043ad32d38ae0cebd7c065b354bf3578ff714eaa13b7c0e52",
+      "python_rng_sha256": "703ceb06474c5fd094718c06f32ba7d011336e4dacca9cf26426826477d36ab9"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "f1a1f2b1cf135c08b261f2498fed576dfd38a1f4d0adb3ad495ff5fb0104a71a",
+      "python_rng_sha256": "e9ad73a479e44f8fa16ce2a1c7485fe826dcd4b6bc0ed415c1256322b2f50462"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Move the left arm and open the dark gray microwave.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "f34d17d3f154165e73d1dd98e3470456817a51d238fcc10bed87c837420bfcd7",
+      "python_rng_sha256": "c489cabba90fe8595847221c79c63a4350a410342d3c98fea5028b6bf9e030f3"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "6d15e4669c3d1df2ff8ba53935982b55686a621d8849d204a32435f4aacb87f9",
+      "python_rng_sha256": "2aadd2ce4adff45894c6432ad5adb636e26cd019d5f8950ee706c392a24c7756"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Use the left arm to open the medium gray microwave with top vents.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "9689d3356f72b7ce7d77a1402d2b5279c81f27237fcbf25ad6ff6e7681a5c474",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Open the medium gray microwave with top vents by pulling its door handle.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "dcb04434c4a1b67ffa2a94965baba842988f423b53d6a130cab3f016a7fc2aeb",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "9a6fef1f17c202719402089a1f4a628a93b07f1b32b04f6b4f18749829414ea1",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Locate the gray and yellow rectangular microwave and open it using the left arm.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "719101f93d56215f4c9bf9f9117f134499e8cc3bb2e8f9e89a581ae11c335465",
+      "python_rng_sha256": "b6e3f9ef812f74fcd3f01ebca252ff8f294c21aafc8006e4c402dfaae4734e57"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Open the kitchen microwave with slanted shape using the left arm.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "bc4a53282d1b6d9ac41114dc3c8c257b0f6a107cbb3a00e8c8e141deb62dcc55",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Pull the gray and yellow rectangular microwave open with the left arm.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "fa15fa571218baebe727fca91606479e4e9b1c6aa4f6a2f90364d453e581e72f",
+      "python_rng_sha256": "aedd980cccaf31f67b22e13d098dfdb9de9a2bf980d722f36886e5893b1a93e5"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "121543f10d367b9d92a517d10340d78a2efff1e03519a3290eb77c2398446f01",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Use the left arm to open the dark gray microwave.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "9f0f59b766b46ff3ed6bad0f60e7697b6e95f308a44caba6c1f017812b005680",
+      "python_rng_sha256": "96d3101eca09e3ebc383fcb83c813887a58b2ad01e51aa56ced20f8753bdff32"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "52e4a171929f4ef74365ff6fee49ddf205973240ca22de8d9bcea4e1ba9d5b3a",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Locate the medium gray microwave with top vents and open it using the left arm.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "d15fde44f945b1bf80bf8dee8ab00ab09fb6738bfe8a7da00049e8840e20dd5c",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Move the left arm and open the kitchen microwave with slanted shape.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "e3b7a178232c97ad27c7f46337966da89dca79727365eabb5abf6158c9b1a5ad",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Use the left arm to open the kitchen microwave with slanted shape.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "68bf4b15047d8c532a631de342fa5818926905d400c8cb39a85fcee03f823277",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Move the left arm and open the medium-sized rectangular microwave with textured top.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "21196d987f0e94a3518661dfa7e25d759f05db929da511c7669cce0b844b8738",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Pull the medium gray microwave with top vents open with the left arm.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "4b05c6a9ffd3c44a21802d49b246c0da38dc4416be5358f1f4082f19c01e71c1",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Use the left arm to open the medium gray microwave with top vents.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "c5b715133440294ce68752d0c8586ddb09bd21c29aeb9853907eedd76d728631",
+      "python_rng_sha256": "9f8d5f39344506d0cb015323da3e6975cb4a22bf6c8b19f3b8ea1ac280efa2fd"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Open the gray and yellow rectangular microwave using the left arm.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "4a65ebeb5a64ef1dcbcf6bc5d7b688546d0280eefc324436302195452e5777ab",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Move the left arm and open the dark gray microwave.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "e1cc638e10b6937a52c51d7bf026edd1ff832bf74f4c7036ed5fb98ec1ddaf5f",
+      "python_rng_sha256": "ff011cb01ae778162b9b77f6b19c9a6dfbf2abe65510d9ad81ffbfc8525219f5"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "18698742b227c489de6a67f814cddd2e01e439b65fe9e0b9898dfef9b6dd546b",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Use the left arm to pull the handle of the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "42060c75acf0c1c5af995aa197895431fbb753402fe31133201423fee7af5ef5",
+      "python_rng_sha256": "38e5b1f43640f0abfa6dbb02ae0452827ead7116c13b6dc2249237b30a869213"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "5eddcbe2573cb2776d74188c64788b6b6b5ba187ebc19a04cab0a2da5085bbd7",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "5c6981c8acef08c7ab0310f8bae5c8c82ba90cfae9c63a7f4b170fcb4c13a95f",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "faa8c8cba28d522b2c38c188a69a16a2027b5f26b92438dd2f537a91e173de61",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Grab the medium-sized microwave with angled walls's handle and pull to open it.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "bd33336500378eab079fb115f33e5c19fa0e35162efa2487b7e1b30a386b74e2",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the medium-sized microwave with angled walls's handle and pull to open it.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "93404a0ef4a1219445c2a311a3d84bf78a0016874db6415ec96d66121f54906e",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Locate the medium gray microwave with top vents and open it using the left arm.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "07706315bd96bb5cffbf4033f5efe810dbb57d39b8174db3e4c34f5c95d0d7fc",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Pull the medium-sized microwave with angled walls open with the left arm.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "c55f8d279e44d7c309b5ad7aeb3872c4b4fa970c1228e4050aded50107680451",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Open the kitchen microwave with slanted shape using the left arm.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "fd6d150d4c956fa0a913ad86c17da3e477c69314bd9ae8af730733b3225ea209",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Open the medium-sized microwave with angled walls using the left arm.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "1f55bb900170cfcd73cb6823b864b1e99cbeb2aecf4d6caa748b309f4649d8ca",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "61a9b929b632b6429f0ebc04b68a463c05c1da9ce4b9e14474585d00371432c1",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Use the left arm to open the medium gray microwave with top vents.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "9f04b62d96ab2458b0ea07d8995166e03ce10602008894613ca21eac9e152f50",
+      "python_rng_sha256": "04846142893e40699881dce60f6e7df37387a94733ff99a4cb2a067e69902c26"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the gray and yellow rectangular microwave's handle and pull to open it.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "6f3745bdeb8c5be457bf4f68c7cbdab621596401a742618fc49f7889f47b94e0",
+      "python_rng_sha256": "641f101336ed62fcb90e2d5f33a7727fef71fbe8f1d3bee803603279c25c7d68"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Use the left arm to open the dark gray microwave.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "6dc97dfb087778ef5df2b705a8d6d1b50eaee1f512ab1ab4f7cf60e594ecbd86",
+      "python_rng_sha256": "724e23b9bb3abbcb04c84fffc2fd61d9085acdbe5f14dfa28e3020e0aff82a7f"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Open the medium-sized microwave with angled walls using the left arm.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "096d223db05571f8927bcbea2e4042adf327eca6c62c5e9503dcc6b78a6cbf25",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Use the left arm to open the gray and yellow rectangular microwave.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "4205cd3dedf6d23b53667d114e1301133bafa70c7e0c1d34a079dfb081118c63",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Use the left arm to pull the handle of the dark gray microwave.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "dd501d6d8bdd0cb6cec9599a54dcf8c37def9917fffc1b4f00a0131fac481bfa",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Locate the kitchen microwave with slanted shape and open it using the left arm.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "f3b92305933e7a49fbfba65335dc597cfe376a8f2bebd4e0456ff4fa48b77d54",
+      "python_rng_sha256": "6ac21f02050cc27442b257ce281f0ae2d59be60511ded9cac3a69963080adea3"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Open the medium-sized microwave with angled walls by pulling its door handle.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "66a827e9884df5cbfbc594804fba3451ee9e0c12d35bcbbeae153c1d97f11a2d",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Open the gray and yellow rectangular microwave using the left arm.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "537ed9ba8b942947656c53b84597e2e296525a678eb7343983f6b14c15c896c8",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "be15825d4baa6ddf2a731fa4db3e66f74cce10618d963b1547cb1557003a17e9",
+      "python_rng_sha256": "9b8d153a97efa535cb6bbaa2f4030c69aebabaf68d643fbdda91c169ea1e5db4"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Open the kitchen microwave with slanted shape using the left arm.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "b26479e0dae716c52f36be0b752b5898d7c9187d1c14329c0b6fe7d68b41228c",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Open the kitchen microwave with slanted shape using the left arm.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "969ba30393556976f2abf7bffc16dcec315cd1a7cbe41c96c17fb74f88d6f867",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Locate the medium gray microwave with top vents and open it using the left arm.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "367be63add07d59b3175b64f6fb4b3b8e61ce817c78467a820cf8b8bd4bd80fd",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Open the medium-sized microwave with angled walls by pulling its door handle.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "7055ad0fb42e5e019e03c6503f06090bacfd4e95ef48f9145b16d38421013ffe",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "0b7e0e1f588f49d9e035ba4eba2e1b1149e1b29201a49f737c6b27acd8fb6bab",
+      "python_rng_sha256": "2928df65d57aa92f3244b8dec0863be4919c853e35dd68dd1373e5dc3c236c51"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Pull the gray and yellow rectangular microwave open with the left arm.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "306371dda705a779c712d7a570a707a69928adcb63b20f41f6248ecf2b06178a",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Use the left arm to open the dark gray microwave.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "c4811eb77771c68c91fd43295ad137da417b54d5d849c0042d2ae5ea08e70caf",
+      "python_rng_sha256": "a1a2ca200ee45e6d96fb723dc01f8e5867fd108e6fef0780d20f8c81516b3f39"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Use the left arm to pull the handle of the dark gray microwave.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "f9366b745a8c3f8b8b8f60f41410b5579734c2ca0b30ec479243a888aa6c6be7",
+      "python_rng_sha256": "afd6af3986698b4884b31a5b85afacd2af4c61622198b119330ad72093d38a70"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Grab the gray and yellow rectangular microwave's handle and pull to open it.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "6ed6c6ad0810afa8afe79e7f8444cff9968a95ca39132e152c0dd2c4f33cb88f",
+      "python_rng_sha256": "c0f3d1fd12ec1417cf428434ed4f83aa31aeced2ae75e9d446811d736719b55c"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Open the dark gray microwave using the left arm.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "8aed67e81ea2554a07f98b5517c6b3d62530102c8afcb3174ef9caed4dfb464e",
+      "python_rng_sha256": "955481ce98b894cc9e1ed06377a0b80702d48d30b0665f414fc2fcf933daeb62"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Move the left arm and open the medium-sized rectangular microwave with textured top.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "5e774257fd494caface19b0a3c6d44782b7d09b170d583be02082ca83be8987b",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Grab the medium-sized microwave with angled walls's handle and pull to open it.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "733ec1cf3bca6d8b3e3481a4ba5e53f68322fefbe9b0c52d0c2b68723247f664",
+      "python_rng_sha256": "06643c829fbf67d57a07b751ae2b069eec0a93542199602b2a6cc231a201195a"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "d217cb155aabdc60dac57ca6f3f7e6ed5a5bb1b4d35d6a2e4e622358a2d0afc4",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "e4d45604c35f4b89b9911b85010ce8ff01c764ae72e1e1b7cf6b5ea2d431494d",
+      "python_rng_sha256": "8c19465fe00985d649d070e27b15da480d178e6fe0b771c0fcf706e313971396"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Locate the medium gray microwave with top vents and open it using the left arm.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "565e6cf86b3433b892ef4a3c03f7890db9d5e388daab3e0963af50cf1ebf5ad6",
+      "python_rng_sha256": "458d0e567e64b0df97562514d5ab8f21527825b973fe837244a3f84103bfb939"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Open the medium gray microwave with top vents by pulling its door handle.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "c44fc3fc8cd09d1391bfd4d7ed2a0510929cfbeb21dad32dd1be9ba80c359046",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Use the left arm to pull the handle of the medium-sized rectangular microwave with textured top.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "a312997f5f3e8338edf109c67187ffa375e805c1954c08508e361c9762354c9a",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Open the kitchen microwave with slanted shape using the left arm.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "611bbfce827f65c7e145294b5dd55d99fb5db4fc5314b311f8e0b364a85de74f",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "166cba589fa4f54c629b36445888b7f786a012c9c61185ebbcb7ad45ce0f0e73",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Use the left arm to open the gray and yellow rectangular microwave.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "c4f5fffaa290cf7412011dcc1b435845f19cde1d749fdaf1cbfbbdbf289fa32f",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Locate the medium gray microwave with top vents and open it using the left arm.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "11d1ab86f55612de9a45d5ed2adebc71382d585a58be0eadcdf84622bea256f2",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Locate the medium-sized microwave with angled walls and open it using the left arm.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "a3d596ad069d01f88c4f11bf124b36ac22198926f3b7c8871719bb562614d472",
+      "python_rng_sha256": "3ce3cf4ca18ddfbb8e2c83009d23f99e1a47c8bd801dff728476de8f9d826108"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Open the dark gray microwave using the left arm.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "7c5d5c4d2e9a580c217660e84239ec09408c05008bd0c7390cdb948623e6bea0",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Use the left arm to open the gray and yellow rectangular microwave.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "d8ee2669aacb858d4f21245077f53c7dcea8eacd68c03d01bcba50d742ec1f14",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Pull the kitchen microwave with slanted shape open with the left arm.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "e7646eee782e3d5cd1279df06fcf30493fd38eee666870489b0e93dc890f2900",
+      "python_rng_sha256": "3213adfba615c638e08f30022765397a1fa0f161cf5f2b91c0d75f8e0679e2b3"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Locate the kitchen microwave with slanted shape and open it using the left arm.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "0e0da0666f96bfbddc3ec738d665014b04a2a1664d79cbb84fba88e98e91e862",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Pull the gray and yellow rectangular microwave open with the left arm.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "22de7fdb5182d355e1f11c43a92f84a450bdc5d9b01e63a00541d4751bc30458",
+      "python_rng_sha256": "6572acf82782257dc6a0d975acabf1301edb168107a3f36b619a84f5946103bf"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "1d13bea80015f0cc4e581a15cf3e86583fed40675073aa08fea1062cbdf15d3c",
+      "python_rng_sha256": "3ed2aed823132ddaef29204e5afdcb8052ca487d89e96e78637dcb4af9fef797"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Open the medium gray microwave with top vents by pulling its door handle.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "3eb7d57a70c4d6f5d277090808a82b719dec4ef3f92addfc2677d90bcdd19abb",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Use the left arm to open the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "78e574af80b53ab864c427103cad8c98bd6de9e8d7909f4832fe81f310d33cdf",
+      "python_rng_sha256": "20e50b2baef9731c256e857d47e74b054a5718b08f1bb00bf80be6745bdb9fd1"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Move the left arm and open the gray and yellow rectangular microwave.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "10c563ca3720bd8e779f24a5268dcb7b2b8a4ced3a34640ce0d288f330930028",
+      "python_rng_sha256": "19f38d265968959ddcfd99c54aa998a2215151fef0272d8bf569a05a959f9d9a"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Open the medium gray microwave with top vents by pulling its door handle.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "a23c883e67a6fde6ab8b7903840fd3d8cb16bbef533e3a4b7469ffd492e5a544",
+      "python_rng_sha256": "bdda8952cd6f1cc1d33e8cecc6ea9980439e66c8d894a5d2092e8fafae094894"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Use the left arm to pull the handle of the medium-sized microwave with angled walls.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "bf65b746361af4933b11940dc80549ef460fc72817671e6910388088a4a6a606",
+      "python_rng_sha256": "4ba466d3a560b01f43e896209cf2676fed57ea49c64e47af9ef753734c18b564"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Use the left arm to open the gray and yellow rectangular microwave.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "1031e272434b97f5a536062690bdc762c196539c22be842343c153c6d8c34e6b",
+      "python_rng_sha256": "8e6c04b8bac5acc1f6f5656bff721649854e64480b8d8a0acb8f82d2293addb1"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "469d9ab2ccce700e1364ae13dda28d7fe6d3d1d6ceb1e9075f2cb00b056df6aa",
+      "python_rng_sha256": "921fa1a0c6cea6223381df99865f64e06fcd5194e6870998778709a0a7188f14"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pull the dark gray microwave open with the left arm.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "09a55e694366a4e90d97dce7e9c867f6934a817a49a7a6acb79c8d90f92e5c4f",
+      "python_rng_sha256": "4ecf99768d1e921206f4386b31d79228d48f5c997737c48320cb39bc12deaece"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Open the kitchen microwave with slanted shape using the left arm.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "6612d31b7b07b43bfad3930f4fbc5106951d2b1f04c72f8f7587366eec0ee52e",
+      "python_rng_sha256": "58e7a0980858547604d84d223831d29363cf449a58f651ab17b9f99507587542"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Use the left arm to open the medium gray microwave with top vents.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "e099ac08576618d759fd41a06c6ea9c53ffcafea206a49cfcae7bc39edc37700",
+      "python_rng_sha256": "4e7a970413cecc1046d625d3e59be9db7d14574835261a8c110d35d7999661ea"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Open the gray and yellow rectangular microwave using the left arm.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "3d33c77ae503a1b363e62b1b274be46fc4225613aa7c6b80789a8bc48d553dd1",
+      "python_rng_sha256": "9f4472316f3e3887c203a65b18c966b23928452441047b30132caf552c20ca89"
+    }
+  ]
+}

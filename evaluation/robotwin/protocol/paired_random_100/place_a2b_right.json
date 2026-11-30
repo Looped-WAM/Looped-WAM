@@ -1,0 +1,805 @@
+{
+  "task": "place_a2b_right",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Put the oval bread to the right of the white-sided phone.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "faa0d2696f07c3e8cbf1956de6aa0249fbc5237608d0f4f883ed1a47f49c7972",
+      "python_rng_sha256": "0b6c0cb3cfdcc94342120f9d76677b2fb2256d35854fd7ba88a12d26523530c8"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Set the light yellow soap for hygiene to the right of the rounded oval bread.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "9bebbf7e52a2f597827703760da6a9db0410196c0fe93ed556cd382031f02a98",
+      "python_rng_sha256": "f07f697c93e1cafb22948b834144afceace810a37c984890d24dde7c991f684b"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Set the coffee-box featuring cup and beans image to the right of the hand-sized wireless mouse.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "9afa1796f006992b9f879ba7074b6e5d51f4a842aeeb9caee13f47748471560f",
+      "python_rng_sha256": "c6c1a86581f2c3a92e06dad8bc4b689f8a8b048de4db25e96865f62c14312db4"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Place the hand-sized wireless mouse on the right of the multi-colored rubikscube.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "10f6bc522b0f33305943811b113da29b55216dbf6d4e4e2b5cf363a4f7f8c3b3",
+      "python_rng_sha256": "b20638dbab7b4233adfda24b333115cfb3dcde7659e4854beadc39a40bec8ab0"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Put the bread loaf medium-sized to the right of the small hand-sized stapler.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "227aa82f0fafc751da2357d592a3ce4b0ab977ccf57cbb5b7dfb61b73ee3a12f",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Put the tea-box with smooth glossy finish to the right of the woodenblock with circular sides.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "b66d52dc33dedaa2b29ad7f0163bc9864374504b5867c620b1c537b49f9630ab",
+      "python_rng_sha256": "93067ee2a28aabdf632ce5588cfe9b6d240a59ac5a617859acffbcf06681ee3b"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Put the rectangular silver phone with rounded edges to the right of the bell with raised round top.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "c266767c70fa5adc9c1f7c24bed9b51fc45372a1a9d734d870e03655ad88647b",
+      "python_rng_sha256": "8f7fc22c1aa3a4ecf02d496020c38de91e805ede4acb4c9e5a45c5891ccb685e"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Place the blue stapler for holding papers on the beige box with golden decoration's right side.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "fd3e18acf79adbd220365722a3610b150015f27857d13f8223a56b182956d2ad",
+      "python_rng_sha256": "28505badcc3bee5d4c5257c03b55e18243e2e41a7a77b7b3f9e38219a1ada009"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Place the coffee-box with orange circle on the right of the black box with smooth surface.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "10fe13bc949b2f59f181f20199f8a2cc2b5d266488192d487904d519a3432190",
+      "python_rng_sha256": "9eb2a4a3edb70b9832381504e3fd53b410e92d6d299e8cdddbe99a9b22aac3a7"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Put the small packet of playingcards to the right of the spongy golden brown bread.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "782bd29e324fdfd36def0a0c58603c4336fc9a474c65fa1d006f1fe863146b89",
+      "python_rng_sha256": "d51687158494672a6d5dfa050c67a2a617db4b2585998b2c61dabc421011e40d"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Place the medium-sized bell on the right of the rectangular playingcards case with patterns.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "06d944c126be2f7c3da5d42c7b6cf83059c851c659927ce453a89536d448f4ca",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Set the multi-colored rubikscube to the right of the lightweight bell with smooth surface.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "dcff2a1fda8e5b00d131f6afc46ba1fb3eaecdad549c4e99247a4085bfe28d87",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Place the lightweight bell with smooth surface on the right of the dark phone with shiny finish.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "a8a81bbf7606d973b557ae9881a9cd904ef560b1992b235a7b1f673854045854",
+      "python_rng_sha256": "94b8229972aa3c2e6c47438f069fa07647db215a1636f2a11609f3ce11e9f0eb"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Set the medium-sized bell to the right of the rectangular playingcards pack.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "294ca67070d9c9277549137d8ef2014e3fa7cae45a483ca8fddf5984694261da",
+      "python_rng_sha256": "96ce3f1d02954074a727523090af2319021534159de33b506cc62999a279095a"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Place the gold text on playing cards box on the smooth woodenblock's right side.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "c4db80f4168ec7dadf148bca4346ff52b515b72dff8f04a749b7497db0c4d06f",
+      "python_rng_sha256": "6ec7e63ba505ab181b0e3173ce6cfa9d9d6c63dad6f93390afe2480c3db468ff"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Put the small box for playingcards to the right of the red tea-box.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "d9efde14b8a275078b8cea239f2518f78f1a2b222c9f940781de5f0bb07b211c",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Put the plastic toycar with four spinning wheels to the right of the box with green leafy patterns.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "af2bffa22645e624d2b7807bf5fd8ca0316e74ae55a036ef31551073e50fbecf",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Put the small packet of playingcards to the right of the small tea-box.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "c19fd534a14f26afef0087f9a368a8527539d7c22cd5094ba5be99d0152d64d3",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the mouse with scroll wheel and place it right of the blue toycar.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "0503c6ebed2e996ce21c7a7c96111f7d1fdc830fa695bf963f786f34c30f0930",
+      "python_rng_sha256": "93fecbdb4f0a5f1a752811bf92edd55f1fb314a21d72b4f8eacb2d0bcbe9d047"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Put the blue stapler with smooth finish to the right of the palm-sized phone with glossy finish.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "09f080ddbcba28a0059e740b7537fea3cd86ec08cf8166e1bacdb9fb8adcd2fc",
+      "python_rng_sha256": "b13f9593e47853aaf81bb9f7a1cd0d68b25af9635499a3c9f5c53ac513633da4"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Put the smooth textured coffee-box to the right of the irregular woodenblock.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "aaaae7a74109c63c0f40265b9ee4c7dc8511f054571da16e3829cdc875e73755",
+      "python_rng_sha256": "af01fcd9f3b149361965fe04afedba44fccba8ab0ef2266af3f9a9bc8024ebb6"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Grab the blue toycar and place it right of the multi-colored rubikscube.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "9d2d33d65ef5bfe66fd1da2cdbabf99c7c22ea4c93c1a65a4d2819a3594e6893",
+      "python_rng_sha256": "742059cad0cc84bba4ae39a4ebcf5bbe59c169e41accb6e4e3e9dfd90600fdd8"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Put the hand-sized wireless mouse to the right of the compact toycar with rotating wheels.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "d6ebd9f1da22cdf636d5a6493ef6b12296dd4fcf6ee79735638414306b4a7e65",
+      "python_rng_sha256": "b5fad931fc1c4e6eae40c96595594df82949efb6064300d12aa30402fab5dbda"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Put the bread with golden crust to the right of the blue stapler with smooth finish.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "54708d173166f7e28b1dd491a462800e78063279bcd3af5bb99060dc9ae8e668",
+      "python_rng_sha256": "1bb522b761c482dcdc12942e3c4648963cf8f6af837a45f5ad4a33e8580683fc"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Put the bread with golden crust to the right of the smooth metal bell",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "9ecc0bb67c43b5886e9bba30eb82a7d00e9338ae9e5358acb8c1ad4340af39e6",
+      "python_rng_sha256": "fe88eab023152c424e5a13211fb0f33e27269ccceac2daf70188ff8df465ae4b"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Place the dark gray computer mouse with logo on the right of the coffee-box with mug image.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "b0188e7979b5428c3c2199601fce54a3159d6d0c477a357f496440d08409c2d9",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Put the black tea-box with golden details to the right of the flat-bottomed mouse.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "89f51d36817beec30c660a1792163a2e1b433734a691d9d66f94ba5535cbd4d2",
+      "python_rng_sha256": "54757509b92a867abd37c06b90eae844899a5e131142f7e61ae0284ec81d9a44"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Set the rectangular bread loaf on the right of the skincare soap bar.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "c76b201c0d94bee345811c5f2f563376d75f7bb72eb10f7c6f10dff2b8c77c7f",
+      "python_rng_sha256": "7398b6a5ee9ea7249a1bda972636dd91fbeac71ff65a065faca3faaab16b57f7"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Put the blue bell with glossy finish to the right of the skincare soap bar",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "1be43e636e08dd186882837362a2d3523a33fe7f5b677f70d876b72b2d170c3e",
+      "python_rng_sha256": "f7a57c288eab99ddc08b613c50c01af8055a29a99d842693b7659ade33d9f51a"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Grab the smooth metal bell and place it right of the playingcards with red packaging.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "8bddcc5bbb1f3d95a4374f30cbca9bc467df7d7cc0e9059a878dc6007ba6e2de",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Put the small hand-sized stapler to the right of the rectangular silver phone with rounded edges.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "60ff446f85623206ff6af04d12e4ad141d4644beeafa13202b0b2ee47a597b47",
+      "python_rng_sha256": "37b7f5ac9df95d2163477a908c12042151c4e438348aaf2f5b26b477336e21eb"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Set the light yellow cleaning soap to the right of the dark phone with shiny finish.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "870f3b5770f2084c734a8a27d81917230a8eb386d899618cafc9d821d756fde0",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Place the toycar with orange wheels rightward of the rubikscube with yellow top using the right arm",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "083763d79f0feaa4fb734a93b81176d25a507287f090fd40d0a3c51d4b4add89",
+      "python_rng_sha256": "32ba2f96e327e1de05c43859a442e3b4d4935f15f6916c2efba2faf83f20ba53"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Put the solid gray rectangular cleaning soap to the right of the small rounded plastic mouse.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "cab2c476a73f74b9f0d7b2639643cbed6f272e4d8c65c6f875e3051a1293317a",
+      "python_rng_sha256": "cb8fe55e96c423b5ecec13714a7dfae29aef755317e750e011dee813640ea546"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Grab the flat-bottomed mouse and place it right of the rounded oval bread.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "b15dc6535ca9af6c138a412c6cec6bd14e22fbf06c8df1508b721b1b11d28156",
+      "python_rng_sha256": "3fc465f896a331e757e8506a8147769e0914ac9f3ddf695f2052433803618044"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Put the compact tea box to the right of the soft rectangular bread loaf.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "1defcd62ed8ec1094a476d9b0d3c9c4913bec523024af33be5ef09cf6ba5b252",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Put the blue toycar to the right of the phone with shiny black back.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "e397049887722ccff41eb97c5c388fe2edf5d624d15859b9a228d21004ed515b",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Place the compact tea box on the woodenblock with circular sides's right side.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "16bd3057bc5a04fc2ab5b0122b5bc215ad45a744702a73aae6451367b9cfe262",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Set the coffee-box with logo on top on the right of the rectangular green box for tea.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "5e8694a8c1454217179922382370113ed3778cd5e873c1a1c0b72c35abe036ad",
+      "python_rng_sha256": "a53b7e14294dac52968145cec3beb9fce4b9d3df13840392876a4c9ed74b556f"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Place the rubikscube for puzzle solving on the smooth soap's right side.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "e42f8dfec8f16134b393c0611d77d8cf0add8173333251416aaee3e816223050",
+      "python_rng_sha256": "0425ce2d4599fa28265becb4e9f402a8fb44ecb22350be195338dd65c1196053"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Place the box with coffee mug design on the right of the multi-colored rubikscube.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "202d9d9bb7264e4644f11c806a403f337518f70847e6a31b26b7199773388b40",
+      "python_rng_sha256": "30a264e501ca0378f374278298f642c753785cb9fdd1a6222e9a233ec1b099de"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Grab the blue stapler for holding papers and place it right of the medium bread loaf.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "9ca3eba5d4719aa6d78a205822b5a127eafef2b13d1bf8fe7d82e69c42db915a",
+      "python_rng_sha256": "f15c8fc72fc48cf013e1f47f684245b27949554c282d96afc1c807ebfae51e72"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Place the small stapler with simple design on the flat-bottomed mouse's right side.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "5e75df3fbf18fe69f1f472094fadf9dbb53d6bf270a7e2263ae718cfb2f8c283",
+      "python_rng_sha256": "84dc67b5325d0dfc68c8f153e0c3aa98a4b36898c082a0b3c38e96ae000b5743"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Put the small packet of playingcards to the right of the white-sided phone.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "4452c6f699e1131d2cc585fa06dbad0dbe7772af4907e89ee72270f9841eae19",
+      "python_rng_sha256": "e85f8411060d35b47c11e5f1a87e5c61a50a527cb254dafdf3d784ccee749bbe"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Set the tea box with green leaves to the right of the rectangular phone.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "6f71bbd8e43dada024cb7765780c33b847b8e5a1a07afa5c883b98743cdeac71",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Put the blue bell with glossy finish to the right of the medium irregular woodenblock",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "0fd717ce699dad26fa098e5599c5d243762c85f787c1b2a6f906ee04a5367094",
+      "python_rng_sha256": "e779e3c08cc777f8e0673280c5547279b141e1fab313c0abe826c189f6b88031"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Set the blue bell with glossy finish to the right of the rectangular silver phone with rounded edges.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "8b801aa10e4a263859a067845b4a3239a9029f9ab62e1699075b50a1e726883b",
+      "python_rng_sha256": "94f1303b240627526787f28aa799e3ea351397408c98504b26054c615e63dce3"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Put the small packet of playingcards to the right of the smooth woodenblock made of light wood.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "ab87033f63ea68daa36f6be5a25acdbba31fb139ed7a28f24e0c437cd3fbba0e",
+      "python_rng_sha256": "ac96cc534bc0e515334c30c1f8804f29f237d1b00e3359774429f1f6c689f78c"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Set the palm-sized bell on the right of the mouse with scroll wheel.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "c7ebb2c7569e964110c38224edd09c8ad90c0e756b0abfc7ec79d5168d2d4ea7",
+      "python_rng_sha256": "7efc7d6d5106168c25fc1bf157be272c3bfeb6e61865c075819da9d46839863d"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Put the spongy golden brown bread to the right of the small packet of playingcards",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "362a6236f13ed03516b107187be0cfefd5c5876dedf4e901732a9e112296db2f",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Put the gold text on playing cards box to the right of the palm-sized bell.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "224b810f5a9849cbd917aa505382e60b3a4196cb4d8900eb579f6cc5e2ad2bb1",
+      "python_rng_sha256": "60c6c10cf988de91cab9167f992741e6d8e80b5abf6f5fce44f1a6d2fafe30ad"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Place the palm-sized braided golden bread on the right of the tea box with green leaves.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "521784be80793199ddf41cf85a9233026631fe619ab9908fdbfebc310cb26043",
+      "python_rng_sha256": "4b72e668741b31fa9405dc64f7c4e79734bd6a3ba452d9958fa648d248f349aa"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the plastic toycar and place it right of the red tea-box with golden designs.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "fb82373e72739717015fee4ffd347c75b380b09bc847862e6c6eb8f40e1c3949",
+      "python_rng_sha256": "5ea5987aa9d6cd84d34471fed526e95a44786c07b86757ff8783fba496b6e7f7"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Grab the dark gray wireless mouse and place it right of the small packet of playingcards.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "436a661ee6f6626f6e0a685ee5b8f030d13f37be06005e3d3fc4bda303fe1967",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Put the blue toycar to the right of the rubikscube with yellow top.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "5d96fa7232474879a8eca633fe0595e76925ee7f76557a9bc24e7318460e0d5c",
+      "python_rng_sha256": "2c129515719e50e1110a6a874bcb98a51ed3f36ab5c07b2b152163ae0f158564"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Grab the compact toycar with rotating wheels and place it right of the smooth woodenblock.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "bf5c231ef15d706fe20a20ca4cec7e0e8da40d522ba40c6f3a07658ddd07e734",
+      "python_rng_sha256": "da52efcba524dbed4087f233aa9e0f3b55c5decde86ce35ab4154ad6b780fb59"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Grab the rectangular stapler with curved corners and place it right of the wireless mouse with left and right buttons.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "a57114b6f6e8bd93e484596b1cc719385f5781a249658a43c33aab198073022c",
+      "python_rng_sha256": "f62ab4d3c0148056117b42b745c0b480e0e1958c2c084647b9e4bf9c20d17b87"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Put the medium tea-box for gatherings to the right of the cardboard coffee-box.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "705947b01dacf142ab1cd2a3ec9e4247e0c1692ae2da7eebc132449c9f5a78b8",
+      "python_rng_sha256": "5b54dc008d66e1fa7cfda7b31f240d8a0839490945b069d32837beee1a42e71e"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Put the spongy golden brown bread to the right of the palm-sized bell.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "e9f389025d204e88f7ffd5703e25c4787a9397d992fa629939163ef8c6eeff08",
+      "python_rng_sha256": "50d518032448ee263c04e06482a676e7975d3e2fd7acc3708c6d636bae5ab347"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Place the skincare soap bar rightward of the loaf-shaped brown bread using the right arm",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "b8b889d7c566328c296ba7e035e7c5ef460e3224c0aee15fabf504ef6a9770d3",
+      "python_rng_sha256": "1d1ea1ae46934057ff7394a82213a9854d6155aa874cb866087e8e73f73e5d47"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Put the blue bell with glossy finish to the right of the round braided loaf.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "3704705aa8376ae8ebb0aa46ffcb369e73ad5c98901f68bef3a80e0521033f34",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Set the phone with rounded edges on the right of the coffee-box rectangular with smooth texture.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "7402c0ba0a94f5a695bdbe4bae426f65a2822d25c8de825bf29a49e2b7552a74",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Place the soft block of bread on the palm-sized bell's right side.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "dcd7d21aa1e176431488d822dd0a31ccd69c2ecd269ef0c2bdce156c548ce7b3",
+      "python_rng_sha256": "d2503c2a49e01475758239ec9a5f6c39c8a1571ac7c69b0f0c4f6bc31254ff97"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Place the hand-sized gray soap on the rubikscube with yellow top's right side.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "3333d3e5853c8e5fecd65012f93d78494fa15dad536f9b39d1481c2a5edae1a8",
+      "python_rng_sha256": "deb513129f960616fd13ce05de39eda4fbd8560aa53703ce9bc0eea02d062fe4"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Put the small loaf-shaped bread to the right of the blue toycar with yellow buttons.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "90689c24ac5c634eb02a919dec7350d4d0e5ff4ba665708b5272cc30d7b59af4",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Set the toycar with rounded body on the right of the dark gray wireless mouse.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "13b1a770854a6b5c6e73b01c8748df2a4d1fdacec6bb4bfd73fb1c962ce6ae52",
+      "python_rng_sha256": "e8830e72ff502e99753f983d1a2ca1460d8a60e7c0917cc3bdc62b017ded466c"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Set the small box for playingcards to the right of the white stapler.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "303a329b583a1164afb3338421ca237350b50b26d7ab6a737e2a41e2f1b8107e",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Put the braided top round bread to the right of the rubikscube for puzzle solving",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "e770f88cb2132d1ec790cfc38050bfbae7708ba16130bd96e8d44ae43abd1ed5",
+      "python_rng_sha256": "ecdea0a065d5dac964ce3914caeff8a3de3012e9712cdbf2021bb816806fe79b"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Set the medium-sized bell to the right of the hand-sized dark gray mouse.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "03e5bf51e04784c38b8893d78210b910c8342a7449df861c772b5601626ee67d",
+      "python_rng_sha256": "d01b1ae10950ac5cb306ad30863875fa3902f547311ae7c0b2dbf1181fb00d96"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Place the rectangular red playingcards holder rightward of the dark gray wireless mouse using the left arm",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "cf02668e2ab10e297acb97298a61cd2d6eda0c048bdb6d31cfde31a8a3a8b6bc",
+      "python_rng_sha256": "adeb561ff587496b1f815c4150feda563afe9bb5c2748baf33eb9d3033e090b2"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Place the rectangular playingcards case with patterns rightward of the rectangular stapler with curved corners using the right arm",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "1563b54b2bb371fc2bd9ff86fe900b251841747fb57480e54f34240c0c217c6b",
+      "python_rng_sha256": "e02af358a4bdcd935a71e38406a1c139b38a2e921e61988cc406b08f83c6f2cd"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Put the blue stapler with smooth finish to the right of the dark gray computer mouse with logo.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "b8b36683c730486191eb84f29e9cd023c4e306bf6f656a21759b0058d4aed447",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Set the dark bar soap to the right of the coffee-box rectangular with smooth texture.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "d9c6fdd228b0c6170143206b12389c2fb938730b74bc566ee30e1b9732b9dd2a",
+      "python_rng_sha256": "8a64cb191f98a1a2aabe64e72be181af6f67b3dbca0b7a10e4acfde031028086"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Place the blue bell with glossy finish on the smooth textured coffee-box's right side.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "d5afbf5b03c68aff9c8d6b049d8929f611e74edf21ead0c443883f86b12c6b3b",
+      "python_rng_sha256": "1af30298d4a22173efc30cd8c42a988aa7ba170414e032af5d72daac5126979a"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Place the phone with flat rectangular back on the right of the handheld rubikscube.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "69e330929acae257d71462a99fcd7d88fb3392acf0d404835c29749c86227048",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Put the hand-sized black-gray mouse to the right of the plastic toycar with four spinning wheels.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "b15c209b4e7625fbd7d3a9663480c1e8315d189392d579a8fee1d046c33fc700",
+      "python_rng_sha256": "8650a361f0ca3bbcd779b624c7c506f1f4cf11277fe49ae3e4e3d2e6b1f25afc"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Put the rubikscube for puzzle solving to the right of the small box for playingcards.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "41be9f23133a8a01708b14e800c034c567de522cc6dcd4f15ee50a8017662e31",
+      "python_rng_sha256": "03b97b47fbd9c6f02cc79d9d3d4b055c1b462db2007b13bf34b0f50403d03fc4"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Place the bread loaf with soft surface on the right of the mouse with scroll wheel.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "2ff2d728d72a548da20f73ebc50c4d6ac21e56bbe045ec50fbabc1d549d4b880",
+      "python_rng_sha256": "e05f20e1f4c238850cf5addcb952f62cee07352f82f5731c78349082aceca918"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Grab the blue soap with printed patterns and place it right of the hand-sized rubikscube with colored squares.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "6a5d7e6874359d8965e31584d608791670ef6f9534d3082a6a194dd66c83725e",
+      "python_rng_sha256": "21222e2f12ea3167f023131b07e2fc29822b0472ddd4db8f0a79ff79203b068d"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Put the cube tea box with shiny embossed patterns to the right of the blue stapler with smooth finish.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "20587a3d67ef816853bbcd727fdce054efdbc39eae5538bf690ec943d42e6204",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Set the phone with flat rectangular back on the right of the lightweight bell with smooth surface.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "02ccb00687a62b36bcd19152e486d3746bb9441c040bc1ca4227204cd6db252c",
+      "python_rng_sha256": "7cbf8723982e4cf71a99de17052a73f056c0a4802af2eff9e3e366977e25d6c0"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Put the cardboard box for storing coffee to the right of the oval bread",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "b9b04b483edc39f8e3c019c0e13112e71c7a4ebeefb7143a6b6024fff0e5615e",
+      "python_rng_sha256": "d7d8d6cbec1036b4e98bfaeba9d8f19cbe94622d98c17adf07c60749423ab3fd"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Place the multi-colored rubikscube on the right of the phone with flat rectangular back.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "9aa8401a17c4068ac8dd5265326d61e99891b818f1fe53861da2b40ac62558da",
+      "python_rng_sha256": "689dc53074e46038a81c27d7e0638303586641f0518c716bf34734f6a09f0902"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Put the rectangular playingcards case with patterns to the right of the stapler with smooth plastic body.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "ec54cf26e253f657d65ad2ef7d45b9e55e9d9c3ca1046af36a4a13a6f942aaa1",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Grab the small loaf-shaped bread and place it right of the tea-box with small handle.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "a911f9716e6dfdd66195dbb51fe80e75a17a12baf7b174231dfb45fe1cc9e05a",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Set the red stapler with silver chamber on the right of the compact toycar with shiny black tires.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "bb3bfbdbedf13abfbc87e135dabd9859a7d12239ab9e943b75e119455e8c590c",
+      "python_rng_sha256": "cf34c18d25ec82f0843a9727b8e5aa34b390aed6c5f68815abe06c592b0aa691"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Set the bread with golden crust on the right of the teal toycar.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "9e72f69bab11187c8292c1360cdc8233ccd496d68a2ab92402db7320f8927eb1",
+      "python_rng_sha256": "dce8651a6a5be4154b077cd09fbf514accf11da7f4616defae926845d1f52d19"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Place the plastic toycar with four spinning wheels on the shiny red plastic stapler's right side.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "9380612e07660052f4cb803aa7ab6fc95cae336645484467b4fa88dfc8119e89",
+      "python_rng_sha256": "53da19bcbec1047ee101d86f93409fae709c383491e643ee3bc670d1af86063c"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Place the toycar with rounded edges rightward of the black box with smooth surface using the right arm",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "2f7261d8b800c600e5aff76c2e0172c64e78f699021035d520e5e04e05c35c4f",
+      "python_rng_sha256": "9f39b7050ccac6c7d41740ef6b6f5a5fcafe52a4d317d20ba95521e9b8ae64e4"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Grab the coffee box with slanted sides and place it right of the rectangular bread loaf.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "7dabb5c287a4ad42720c802d4a5069052c8a9f5d2a3eb193100802f3ba9a671e",
+      "python_rng_sha256": "ee676ebf22134a85e62e3eee454776d7da20819095d4cd156a777d54df5c592e"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Set the small packet of playingcards on the right of the medium bread loaf with soft crust.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "f37140618d1824745c0e9a410ab187b58d85917da1e28fa2888f6d50de25852b",
+      "python_rng_sha256": "683d667cab60e2508912487426dd2163bfceb4a29a0d45d56dccaf4dccb90e64"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Put the glossy tea-box to the right of the round braided loaf",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "8e819d21e5d06f030b07c69dc8cd882c129e921bbca74afa1acc5fad704d4409",
+      "python_rng_sha256": "d9250ddaf937997191210799ac3992f149dc46294848d6ec54fc34b958a8d1b4"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Place the smooth coffee box on the rectangular red playingcards holder's right side.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "68640b8502325d1e0cdeb766b41ede014c771d8c6942768c2ea82fa218b567ff",
+      "python_rng_sha256": "98c48d2151fcb695138fff15a119b3cee06db6b6541f7cdfd3e2cb6ac6d9a447"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Set the rectangular silver phone with rounded edges to the right of the coffee-box rectangular with smooth texture.",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "b7e3ddd2f4b618ad219d98adbd1c30dbe95f385b64f905c8d16b37ff3f5a76b1",
+      "python_rng_sha256": "f94298a304ed870c33cab7ed027a8820d36d943ef8b821195d2a63cb129b77f5"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Grab the light brown box for coffee storage and place it right of the hand-sized dark gray mouse.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "be62001a867b84509e240eb52d24ede64321e1be0072846a518592f9a7c73bbc",
+      "python_rng_sha256": "ea1a03d8d2904cc9ed3d060279513404ab395754f8011121c7e3bce3479bf8ec"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Grab the rectangular phone with curved edges and place it right of the tea-box with smooth glossy finish.",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "b394783151006a6fa5a79b98b95c91c4f5972782a50ae2b86b2b09680ad027a6",
+      "python_rng_sha256": "0b7599e3320911687b8c280d1b201469fea10322b20ef585665c63a75a7b3ece"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Place the hard black box for card deck on the white stapler's right side.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "5e0013a9908d36eb61b7bf0920519ffc20aaf15fe5f26b3c735ff38b1b39d8ea",
+      "python_rng_sha256": "4c03deb4ea07431e1ff0d611314d5c9fadcb8bf4bcbc7da466f7da23f97a1f6e"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Grab the square bread with light spots and place it right of the rectangular silver phone with rounded edges.",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "8f5933e917f5f8be5825a4c9d277b154570c7e25f469a0d61400b5e26484d458",
+      "python_rng_sha256": "ce426136147819a2fb6453ef3b47bb8fba8991945f6b5c6c7db9c28108108aeb"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Grab the loaf-shaped brown bread and place it right of the tea-box with small handle.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "7ee9e4d6dae38a3ccd4ef4bae2f68ffdb9ffb245ce1a946dd624567c360cb7a5",
+      "python_rng_sha256": "45aeb6616c9c7ac4be7f4c0a5534adf719c566e7c3d18a0e0aae4787e5dd0bf1"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Put the dark phone with shiny finish to the right of the hand-size bright blue stapler.",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "f1f93112aa69d1fef317cc653425e332c28726dc1c08f2007a9b9fb3d89629d2",
+      "python_rng_sha256": "c8d1d302b5226d326695a87caa58c03dfc4453eed92b3e969bc2c65b49a90146"
+    }
+  ]
+}

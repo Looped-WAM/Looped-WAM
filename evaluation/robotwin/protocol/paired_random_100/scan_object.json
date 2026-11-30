@@ -1,0 +1,805 @@
+{
+  "task": "scan_object",
+  "episodes": [
+    {
+      "scene_seed": 4300004,
+      "instruction": "Pick the handheld scanner with blue activation trigger, grab the cube tea box with shiny embossed patterns, and scan it with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "0e2a6fd354903bc4ba2ba6bdc87c9074ae34edbeb8d4968977d76989c2f5619d",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the small scanner fits in hand in one hand and the decorative golden tea box in the other, then scan the decorative golden tea box with the small scanner fits in hand.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "ab629be4a0c78a9b97781e57832357a48623d01cf5d45f0064b565108e44561d",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pick the handheld scanner with blue activation trigger, grab the compact tea box, and scan it with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "d9352ebcb28664d7cb2674039c51acf4b7a534a18d3ff0f9696ac5caf0c76014",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Pick the barcode scanner, grab the tea box with green leaves, and scan the tea box with green leaves with the barcode scanner.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "a9d1fcf9be1b34f615cc342f374f9f50f77ad34ad432c23d14d391df205d9b75",
+      "python_rng_sha256": "94b8229972aa3c2e6c47438f069fa07647db215a1636f2a11609f3ce11e9f0eb"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Pick the compact black barcode scanner, grab the tea-box with small handle, and scan it with the compact black barcode scanner.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "0475d1b6c0256b36e9ae2f654b27c43c4a356e92cba369929ee2b32b3e26010f",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick up the small scanner fits in hand, hold the tea box with green leaves, and scan it with the small scanner fits in hand",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "cda4e3bfbec66b961b2f1fa42f325c40d92ada668b27f6bdcb892c93e6952b7c",
+      "python_rng_sha256": "1bb522b761c482dcdc12942e3c4648963cf8f6af837a45f5ad4a33e8580683fc"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the scanner with wide top section in one hand and the light beige cube in the other, then scan the light beige cube with the scanner with wide top section.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "6063c1e617e6e8ffe82ea5b3fd1517ec1b393d80ad19ec4e755e8edbb2dcea11",
+      "python_rng_sha256": "c046acf3e4fb06b9214fcb320ae89a88e5497eaad22ef064349cd00e7c29a3e7"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick the scanner with wide top section, grab the box with green leafy patterns, and scan it with the scanner with wide top section.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "752a9a1a6407fd25dc15e0bd37ec9d21de8df5ff9a4ad3e795cf6a00b010bdf3",
+      "python_rng_sha256": "f7a57c288eab99ddc08b613c50c01af8055a29a99d842693b7659ade33d9f51a"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Lift the black scanner with ergonomic handle in one hand and grab the tea box with green leaves with the other, then scan it.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "0eb60d4d2710ac9055ba22c81489727e439b221739b2bcd4007cec95fa8e2d34",
+      "python_rng_sha256": "0425ce2d4599fa28265becb4e9f402a8fb44ecb22350be195338dd65c1196053"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Pick up the black scanner with ergonomic handle, then pick the cube tea box with shiny embossed patterns, and scan the cube tea box with shiny embossed patterns using the black scanner with ergonomic handle.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "26d1fb310889c2f186ca1aaa5d741580d8e12a46ae145b35173f614f41f02d37",
+      "python_rng_sha256": "30a264e501ca0378f374278298f642c753785cb9fdd1a6222e9a233ec1b099de"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Pick up the black scanner with ergonomic handle, then pick the medium tea-box for gatherings, and scan the medium tea-box for gatherings using the black scanner with ergonomic handle.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "79d88b99d809db3d96d62cddcc1d957565434ea9a467dceb0f8645ab3e34b11e",
+      "python_rng_sha256": "e524a0efe90d027cd69df37ea9f692ecbc20d82770a6095582d17e4c9811f514"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Pick the trigger scanner, grab the tea box with green leaves, and scan it with the trigger scanner.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "22d6d6f2cbb031f13ae4d081b947b1019e38f9019e20a88f85c0fc049dce63d8",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the black scanner with ergonomic handle, then pick up the turquoise and black tea-box, and use the black scanner with ergonomic handle to scan the turquoise and black tea-box.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "896ca7ee9072f826acd18a249bf36061e129addce1cb5a508804c4a1dc08dd0b",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Pick the scanner for barcode scanning, grab the red tea-box, and scan it with the scanner for barcode scanning.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "01aae10ae7dda07c81ad84390b6d3e4a5e17d64fade839ce827785e606ecc8af",
+      "python_rng_sha256": "da52efcba524dbed4087f233aa9e0f3b55c5decde86ce35ab4154ad6b780fb59"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Grab the handheld scanner with blue activation trigger in one hand and the glossy tea-box in the other, then scan the glossy tea-box with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "ddcde03fd9993ea3e8328d96f8c88cfaa098322c8df14b82e42543077e46a6a2",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Pick the yellow and black scanner, grab the light beige cube, and scan the light beige cube with the yellow and black scanner.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "55e52552b15559557b6970c2e3fd5c10d43f819962ca697a02a621a1b28aeed6",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Grab the compact black barcode scanner, take the small tea box, and scan the small tea box using the compact black barcode scanner.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "ea38e5dbd45fca089e550b5f292dc07e0e30657c3afe18466ffc2623d64d942c",
+      "python_rng_sha256": "d01b1ae10950ac5cb306ad30863875fa3902f547311ae7c0b2dbf1181fb00d96"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Lift the plastic yellow gun-shaped scanner in one hand and grab the red tea-box with the other, then scan it.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "137ce5e65db5de9576079341718f10f04420d1d59b1b356151bd62cae9a062f4",
+      "python_rng_sha256": "adeb561ff587496b1f815c4150feda563afe9bb5c2748baf33eb9d3033e090b2"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Grab the barcode scanner, then pick up the compact tea box, and use the barcode scanner to scan the compact tea box.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "127ba0462e758a941608101fb7b17610c34e536358aa764a5582b0ce7ee76c20",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Grab the plastic yellow gun-shaped scanner with one arm, take the cube tea box with shiny embossed patterns with the other, then scan the cube tea box with shiny embossed patterns using the plastic yellow gun-shaped scanner",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "c89af7d32d03f97a49a1d57d5cb5bdfb03b4b3c28156b39b12865dee3c5ebf9f",
+      "python_rng_sha256": "7cbf8723982e4cf71a99de17052a73f056c0a4802af2eff9e3e366977e25d6c0"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Grab the small scanner fits in hand with one arm, take the tea-box with smooth glossy finish with the other, then scan the tea-box with smooth glossy finish using the small scanner fits in hand",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "cae916a998d3b2a3da4bd6682fbc63cfbb5bc98bf9d3d8c23fad0dd3518a3639",
+      "python_rng_sha256": "e997c79bc2a252f7f2ea2468619612ad37fc5d9ac51c6f79ce29cafbfd22da14"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Pick the scanner for barcode scanning, grab the tea-box with small handle, and scan it with the scanner for barcode scanning.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "d65a261836f413b0cf09d857aa9cbd420d9c863ee812f709b432042da93f1557",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Take the yellow and black scanner, pick the tea box with green leaves, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "c1df28b21a869bd394818c7f05a0bd4064d6612a79b207a53f15f52a71817aed",
+      "python_rng_sha256": "dce8651a6a5be4154b077cd09fbf514accf11da7f4616defae926845d1f52d19"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Take the handheld scanner, pick the box with green leafy patterns, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "31e60b3afd1b960c76977c96a2198f0cbbfc7e4b0543b0c70a1c542aba9011c9",
+      "python_rng_sha256": "53da19bcbec1047ee101d86f93409fae709c383491e643ee3bc670d1af86063c"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Grab the handheld scanner with blue activation trigger with one arm, take the small tea-box with the other, then scan the small tea-box using the handheld scanner with blue activation trigger",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "f33267a143d53bab71761cde2ed4383be0bf49585faa2a69de0de02a134506c7",
+      "python_rng_sha256": "ae05f89d721cbadff5841443bd435a9bbbcc80cd4e3665a0900a1d7667f34530"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Pick up the yellow and black scanner, hold the small tea box, and scan it with the yellow and black scanner",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "578cb11edb66870e1aea02d3aeae16da76368c46d79071528f2ca0b40c154cb6",
+      "python_rng_sha256": "0b7599e3320911687b8c280d1b201469fea10322b20ef585665c63a75a7b3ece"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Lift the scanner for barcode scanning in one hand and grab the box with green leafy patterns with the other, then scan it.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "88a5f9b8d25139eb087455c076b7769c0a0f98dbc40d0015c1a87c52cd32930e",
+      "python_rng_sha256": "4c03deb4ea07431e1ff0d611314d5c9fadcb8bf4bcbc7da466f7da23f97a1f6e"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Grab the compact barcode scanner with one arm, take the small tea-box with the other, then scan the small tea-box using the compact barcode scanner",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "62c0732beeeb29860fb4b3d1ad3ae36c606114d787b5973233d8a50dbd96b0b5",
+      "python_rng_sha256": "ce426136147819a2fb6453ef3b47bb8fba8991945f6b5c6c7db9c28108108aeb"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Grab the compact black barcode scanner with one arm, take the small tea-box with the other, then scan the small tea-box using the compact black barcode scanner",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "54436f825bca9ef9c3a588ba7312c0b30cbc30e21a244aca3b2716ddf96264da",
+      "python_rng_sha256": "c8d1d302b5226d326695a87caa58c03dfc4453eed92b3e969bc2c65b49a90146"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Pick the trigger scanner, grab the tea-box with smooth glossy finish, and scan it with the trigger scanner.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "71fca77a3bdc8ab4a213c0ba8d98e62bded41d5ddfd958783b2234e3f9a9c011",
+      "python_rng_sha256": "5dee1e62893f438529351c8e0cec7125c8a51b5d46d6dd1e04fc5d14e0bf1dfb"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Pick up the barcode scanner, then pick the turquoise and black tea-box, and scan the turquoise and black tea-box using the barcode scanner.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "95f44f9b326e45f9dae33f5741d9a66cca08ba4c4c9f1d7789b80f836b317316",
+      "python_rng_sha256": "b6d371b1830567cde0a4ceabbcbfbe5eb34dc182da904e976b55d7939d2867ae"
+    },
+    {
+      "scene_seed": 4300143,
+      "instruction": "Pick up the plastic yellow gun-shaped scanner, hold the tea box with green leaves, and scan it with the plastic yellow gun-shaped scanner",
+      "torch_rng_sha256": "5ec9621e19047af235d34a976eec492288b1bff77a4de78df29813dd94234dc5",
+      "cuda_rng_sha256": "42b78f37d506b508c2d2c8deaa5e085bed012e6dc151168cc3786157d4a6da4c",
+      "numpy_rng_sha256": "d0dab5f8b64badb404f0cc026766568a2896b9f690e1d3f31dacbe54f4b3baf4",
+      "python_rng_sha256": "953b67d550813862ec6ed48d8b8ff609f027d65f7a76260efe1e2134fcdfdc36"
+    },
+    {
+      "scene_seed": 4300150,
+      "instruction": "Pick the handheld scanner with blue activation trigger, grab the medium tea-box for gatherings, and scan it with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "94d6754195ce8eb8f4d70abe0b25b734004ae099ca28405446724b1fda828517",
+      "cuda_rng_sha256": "246b4c619ff8b572a14120a278a646b34049b11f3dfda8e37dabd673f3a784de",
+      "numpy_rng_sha256": "6c5f42dc0d213156a953d45c00dd1364bb9c0868d2b8fd347067f7c807e964c2",
+      "python_rng_sha256": "0161641c37bb55f69f165e3c7683da4fa938c4d11e99438ddc4e2efa74afef1b"
+    },
+    {
+      "scene_seed": 4300157,
+      "instruction": "Pick up the trigger scanner, then pick the black tea-box with golden details, and scan the black tea-box with golden details using the trigger scanner.",
+      "torch_rng_sha256": "56f4d05a99060955f891b3db3cbae774c64f9d9f399b60e863ea1c5f56c9fd29",
+      "cuda_rng_sha256": "346a34a0e11d40c3862a23ccd96529ec10c0faf1b88bbf96ed858b2891af3d9f",
+      "numpy_rng_sha256": "1544ae1a398f59c972c588a18e2c9a79e621675bc1c43f8c1bfcc420e6e943ca",
+      "python_rng_sha256": "3d7983187a56d74cec3af969f7f370cf9af5a12ac758c96113dc1c44c97bc84f"
+    },
+    {
+      "scene_seed": 4300158,
+      "instruction": "Pick up the small scanner fits in hand, hold the red tea-box with golden designs, and scan it with the small scanner fits in hand",
+      "torch_rng_sha256": "a8e19e9da7a455d60326fe0ca5e82ca893bdc6e90b7549b140f5899fe3c96cf9",
+      "cuda_rng_sha256": "2d396904fe6e25c007ef3706d321633688ad5ccc8f8ac70bd974847a2027bb46",
+      "numpy_rng_sha256": "bba99b958ac4ef00175def1443a48861c2ffa7b8df5fd8ef8af3c87dfa25feb2",
+      "python_rng_sha256": "c51a1b631a7c8ea11b8e93c7c8245603eb6231f146f0ebdd6c6c38b5971ada57"
+    },
+    {
+      "scene_seed": 4300161,
+      "instruction": "Grab the scanner for barcode scanning in one hand and the box with green leafy patterns in the other, then scan the box with green leafy patterns with the scanner for barcode scanning.",
+      "torch_rng_sha256": "451d3bde33fe8922892f39895d6f9e6d4fdb1325f69975315fdc1511e750bbde",
+      "cuda_rng_sha256": "3e1bb84a7583a121305784551b7366ef11da5fed4546e07218a8fa94332bc85c",
+      "numpy_rng_sha256": "05ab02b8dc9c494d1c774dbd75446171037068d03d6554bd018c94493c3b1cc0",
+      "python_rng_sha256": "8c2845c431ded3d0c068b9f01f205cd8cb0ba88d0515e474d17b0e40c60977bc"
+    },
+    {
+      "scene_seed": 4300164,
+      "instruction": "Lift the barcode scanner in one hand and grab the medium tea-box for gatherings with the other, then scan it.",
+      "torch_rng_sha256": "c8ced894b693e86a25e0b0bfe4787d6d590a7b88e6ca469503c4ed8b96592b1d",
+      "cuda_rng_sha256": "0ca53a1c0833fabb5332d8ce518378f8afc7f094b6e61cf7487061e75a2aebde",
+      "numpy_rng_sha256": "004ec464b72dcbf4d4473a612b3c26f54022d706384545a9c3221c9e7ac3b048",
+      "python_rng_sha256": "14a29ded9aa0084107bfe41f5507123ce13fc5d9100830400b2f4c5c311330ed"
+    },
+    {
+      "scene_seed": 4300166,
+      "instruction": "Pick up the black scanner with ergonomic handle, then pick the decorative golden tea box, and scan the decorative golden tea box using the black scanner with ergonomic handle.",
+      "torch_rng_sha256": "491ba7e7aac131a014a6cb78b742d654911e08aca3b0e77fefff2e697eb1029f",
+      "cuda_rng_sha256": "6284f23f1590edc39c83b1bdee63b0c773701408cce426b85b2e3b604614f8c4",
+      "numpy_rng_sha256": "970de485077f4061e9a1fe832a395bb7882e51286d5cb0a7d1a06b28b3fa8793",
+      "python_rng_sha256": "824615865070aa3caba8627aeeb055ed98ff1c009235ca1c5322fbaa7a8d3e4f"
+    },
+    {
+      "scene_seed": 4300168,
+      "instruction": "Pick the light gray scanner, grab the light beige cube, and scan it with the light gray scanner.",
+      "torch_rng_sha256": "8fc4545d7906fbf7de0b562466f976a80dae774952f9a537e25be353dd0ec687",
+      "cuda_rng_sha256": "3a6e794842f5a2b5caae08d30db841b1a7f4eaff7f65409e2a02aee06e27345b",
+      "numpy_rng_sha256": "77f1e855f43c6451543022b943bde1bfa6311dc5b2b8eab4d9b6e804531e710a",
+      "python_rng_sha256": "c7a3c1c19a95c39d66048514149db8d684c1f096e53aad66e29a02d12aa4cf99"
+    },
+    {
+      "scene_seed": 4300169,
+      "instruction": "Take the small scanner fits in hand, pick the cube tea box with shiny embossed patterns, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "6fc5a4e2c756b8e35db3279a9a0686c8581dc401ad9f3b01965370cd1bb913e5",
+      "cuda_rng_sha256": "3a4f84dd72860c265212e27a83191897e5dcab017af5ebc948874ffb1a48b78d",
+      "numpy_rng_sha256": "7203911b54a07b65ad6436f394d205060b25c5312dfc8104c776dfa4b5b65757",
+      "python_rng_sha256": "bfa3b7348d7de8c6c051d195d45744f0d7bdec46c4aa7f1288ce6dd5e062c644"
+    },
+    {
+      "scene_seed": 4300171,
+      "instruction": "Take the black scanner with ergonomic handle, pick the medium tea-box for gatherings, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "c7ab150e1df58ef519aa832d88d1bae9a4f413a8e81dc17e61caf4f0fd912ff7",
+      "cuda_rng_sha256": "4096465a0d9526b1b4637fa4594f0103c63d1657bc43ea4c660efff52a53c85a",
+      "numpy_rng_sha256": "a35615acab138865ea7c1f81eff20bf1b81f9ed839aba09d3062e2e62ccfaeee",
+      "python_rng_sha256": "b788d18522bacebabde22e38c8da7afe789908115a6d20362e3ded6cbc9326c3"
+    },
+    {
+      "scene_seed": 4300182,
+      "instruction": "Grab the handheld scanner with blue activation trigger in one hand and the medium tea-box for gatherings in the other, then scan the medium tea-box for gatherings with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "707349253bfd1ae3169941e299508f1802be9716731242fab76be53668c96367",
+      "cuda_rng_sha256": "d1f362b9917555466ddb7810f11e4820f30e3f8d73335c3c10e367bc2a4065af",
+      "numpy_rng_sha256": "58f07a5ba3fc1b25da196fdca66da1f9fc629233cd24a340dc2f36a89e1280cc",
+      "python_rng_sha256": "f7acb9071e01e9ea34c9797852c4c195e398a51d147c1020194b2cca9d0c2724"
+    },
+    {
+      "scene_seed": 4300193,
+      "instruction": "Pick up the small scanner fits in hand, hold the small tea box, and scan it with the small scanner fits in hand",
+      "torch_rng_sha256": "f80bb4986983b2e22d83b0a51c27a4db6351ce23312be8c2cb77d2aceda55c4a",
+      "cuda_rng_sha256": "46d74356332605d12a7b027987d7ec39fb8c27cd83cadcf09c22acd67c911f98",
+      "numpy_rng_sha256": "2c9eb9e0010383155c279406df8dc8110d027a592dc3bf7d8dfa2e2870ff76bd",
+      "python_rng_sha256": "8a3b43eae5529b15b8b3f67f71ff1b54cce3954171caad5ec7db242f10e3e433"
+    },
+    {
+      "scene_seed": 4300198,
+      "instruction": "Grab the compact barcode scanner, then pick up the beige box with golden decoration, and use the compact barcode scanner to scan the beige box with golden decoration.",
+      "torch_rng_sha256": "e9935d4c156fae703fa759538480358f33f623569dad36a00e6f33ecac25f7b2",
+      "cuda_rng_sha256": "68e2960facea6e4dd78eaf4551bf0bd99b15fcc5474518cc34332228bb715a0d",
+      "numpy_rng_sha256": "4cb4e9101e02c15e3154eaf5acb71670dbd48c4f931587c354a83ebc78acc65d",
+      "python_rng_sha256": "b4df7f69c3f3c293a3ffaccb4c0d45b8ba8635ba3caace91afa3cd932f64eef0"
+    },
+    {
+      "scene_seed": 4300199,
+      "instruction": "Lift the scanner with wide top section in one hand and grab the tea box with green leaves with the other, then scan it.",
+      "torch_rng_sha256": "c1985c69497602e02916fbe0e954c3664fb2295762e1062a4160e0ab1d9fb442",
+      "cuda_rng_sha256": "5c351b7f16b7d01d4997d4077ebc401061726411a7c9962c3c3e624b17aeefef",
+      "numpy_rng_sha256": "80df9f8217f6376992aea3712f4d1e32296d42884805a74f12ac7c6348fa0dbc",
+      "python_rng_sha256": "f7c775c496b1e5569e6e85f15c2fadb91f954ffafe44eb5a7d4c165cfd883ebc"
+    },
+    {
+      "scene_seed": 4300203,
+      "instruction": "Lift the black scanner with ergonomic handle in one hand and grab the decorative golden tea box with the other, then scan it.",
+      "torch_rng_sha256": "1a8de73f9e1b170e7fd2ad4d3dda1222b99aa52f049e3bf22788ecfe5b4c3b91",
+      "cuda_rng_sha256": "faf6ee4c4800468bc167caa611457a2f84de932459d7fbab81d043f4dbffed19",
+      "numpy_rng_sha256": "415c8138db9d1ad681de9ab730a221248b97a04265b1b17bf22243badfe09596",
+      "python_rng_sha256": "281dc9432468d318d0f126f2abc74fd9e6d7c219b7203e21fa04e89631947ff4"
+    },
+    {
+      "scene_seed": 4300210,
+      "instruction": "Grab the yellow and black scanner with one arm, take the tea-box with small handle with the other, then scan the tea-box with small handle using the yellow and black scanner",
+      "torch_rng_sha256": "e5dd22c5e9b473a2279e7cb5502cb56e52549d9b268f32ea80527d42891c662b",
+      "cuda_rng_sha256": "4958baaea192edd0c79f1b6b485f4b961dbc1cb25a82b63eefa01bc665c81359",
+      "numpy_rng_sha256": "4009455a96ffea6c23238ce2d8ae6350ca1eaf70262ae406b0596bd557a8f4ff",
+      "python_rng_sha256": "01391e7649e6ac5de1986b1b06cd738db24ae9e8e2b02c45288d479ca8062c07"
+    },
+    {
+      "scene_seed": 4300214,
+      "instruction": "Pick up the small scanner fits in hand, hold the tea-box with small handle, and scan it with the small scanner fits in hand",
+      "torch_rng_sha256": "423bc8b1c770e4fbdab5b9c1bad794c0e48606e0d59fd7b4b52161c919ddfd01",
+      "cuda_rng_sha256": "7aae9a72ac84fce41acd7563c00257a380851139f03f85e6be7c106169ab6f89",
+      "numpy_rng_sha256": "b92de18e102aae0dd62484b2bd4653ab94a063868318e0891248edd60b0b7185",
+      "python_rng_sha256": "db1e9fedeb67729b84cead4459bd16706f8344ca1077ca41d885fa39e579baa1"
+    },
+    {
+      "scene_seed": 4300216,
+      "instruction": "Pick up the scanner for barcode scanning, then pick the small tea-box, and scan the small tea-box using the scanner for barcode scanning.",
+      "torch_rng_sha256": "2dda2b7c9b0dc7b07368ae56c939ba70dbd6e073a06680e6a6340d6fdce077c9",
+      "cuda_rng_sha256": "a0b5646ce382d4b137db17f94de582b3e1a398eca5412af8fd3401fe6ae6c249",
+      "numpy_rng_sha256": "9bc918a73d669e50b28bea4543eb7528cdeb09ce1c11d771beb95d33e6d15502",
+      "python_rng_sha256": "5affe8b7d3f69ea49ab59f013da49fe909c740238c4d5bcd48a8b9d46ec7219d"
+    },
+    {
+      "scene_seed": 4300217,
+      "instruction": "Pick the handheld scanner, grab the tea box with green leaves, and scan it with the handheld scanner.",
+      "torch_rng_sha256": "e359dd466aea7e87009e07fb869fff5e549d650fd459ddffc4f660d7ba0df5b3",
+      "cuda_rng_sha256": "c395233ee131d297e919ed90321cdf56ac18dbfc0ea90378cd67de61cb3e72ce",
+      "numpy_rng_sha256": "19940dabdbb70d56fcaed634a485c45b2bf2923ddd254500bbb6ed06af1bf1fe",
+      "python_rng_sha256": "2eb5dc1ccfc2288ddb2d2a23aeebe51a057c5d5f05c5337fb122c03fe4d6fce8"
+    },
+    {
+      "scene_seed": 4300218,
+      "instruction": "Pick up the scanner with black tip, then pick the black tea-box with golden details, and scan the black tea-box with golden details using the scanner with black tip.",
+      "torch_rng_sha256": "adfe344d174c4223e158da6de5afdf994ce29f6cb88db541314abda804587501",
+      "cuda_rng_sha256": "1554edcd254b178f2afc78fdd2032b260dacf3e94bdb07a5fa20bd653d56bbda",
+      "numpy_rng_sha256": "fadf83723991c96bcbfa87d0f8abcea3e34edca04576309086e0f8f2b0c60797",
+      "python_rng_sha256": "9bc90c4741840411b4bdcece946f8882bb4f93709137bceab5ac477b014ff36c"
+    },
+    {
+      "scene_seed": 4300219,
+      "instruction": "Pick the scanner with wide top section, grab the cube tea box with shiny embossed patterns, and scan it with the scanner with wide top section.",
+      "torch_rng_sha256": "23ad384b5415f860dcc810dc165f5f96c4c3bae537f164c57359c61eb1e3db6e",
+      "cuda_rng_sha256": "f62dc6dafcb445741783a6f698c5f6bee97a744eeb0cdad6e51e2f1c998c9aa6",
+      "numpy_rng_sha256": "e9b89bbb50a378857afad4a7b9350e8ae4e92c4efbf48bf4231d0c3d62b8d909",
+      "python_rng_sha256": "b3b3d31023fb550ee7e0cf984cd9d1150449b65a85cf015bcfc0e1153059cb20"
+    },
+    {
+      "scene_seed": 4300222,
+      "instruction": "Pick up the yellow and black scanner, then pick the turquoise and black tea-box, and scan the turquoise and black tea-box using the yellow and black scanner.",
+      "torch_rng_sha256": "a666fc0cf796ad2a962a0e9ed7816b656335a928a2fcfbe6e197404426b3920d",
+      "cuda_rng_sha256": "c986b93ab502a48ab6c078e1731c6e08413fa429cd20e2624d38bc182354f7f0",
+      "numpy_rng_sha256": "745a86bbbf4b8baa7396b890f480549c53730fbc8e16049de1df2afe45edd65c",
+      "python_rng_sha256": "29985a97fd816eb0708e20056f2e916afac393c1f8411bc45b2108ee6a5fb167"
+    },
+    {
+      "scene_seed": 4300224,
+      "instruction": "Lift the plastic yellow gun-shaped scanner in one hand and grab the black tea-box with golden details with the other, then scan it.",
+      "torch_rng_sha256": "b5f06f2e6bac85fb694ac03fba24075d88af02d381ac628463c1081bcaaf7da5",
+      "cuda_rng_sha256": "7b208a307559f70b821e709c738d855b52c6bc301b2a0b73bac85bfba40d1511",
+      "numpy_rng_sha256": "8000737c396325be50ce3808104241dfbdb8ce237dc2c694a7862dbe51a6cd57",
+      "python_rng_sha256": "6be5c8068d9a30c062fd4d77739d66496a97990735b945205759659d679c2114"
+    },
+    {
+      "scene_seed": 4300227,
+      "instruction": "Pick the light gray scanner, grab the turquoise and black tea-box, and scan the turquoise and black tea-box with the light gray scanner.",
+      "torch_rng_sha256": "c88ac399313fb18dc639df5bc93b526825420a6b3f0781e02e098f95bd95ab51",
+      "cuda_rng_sha256": "752ac2a1bd5451ebd7f8a8280a9f97b4cabbec2661cee9e285d6d232ecc78bbc",
+      "numpy_rng_sha256": "a7caaa9e56e8542d3e9e4300f31efaea3ca59acf2162cdae095cf958a8f0337a",
+      "python_rng_sha256": "0c5d66db07ab94bc3f98fd9290c1a6cc2785ded4ac35ea4f5af5642f4896a18d"
+    },
+    {
+      "scene_seed": 4300228,
+      "instruction": "Grab the compact black barcode scanner in one hand and the light beige cube in the other, then scan the light beige cube with the compact black barcode scanner.",
+      "torch_rng_sha256": "847575255332c0a9dc8fb89e85d4682d33ff860a26378a76710af479a95baf11",
+      "cuda_rng_sha256": "75c1e44aa4375ca48c12dc2531e82b9b273a680e935cfe3e5f61b2721b9e23dc",
+      "numpy_rng_sha256": "3197453796227a51d66bc58d1cbd249c732a1a1dda01c2896eeba08138a8ffdd",
+      "python_rng_sha256": "a445f9cd2f73caa6f95fa611b070277044372a629bcce4447b822b27b587cbe9"
+    },
+    {
+      "scene_seed": 4300232,
+      "instruction": "Pick the compact barcode scanner, grab the turquoise and black tea-box, and scan it with the compact barcode scanner.",
+      "torch_rng_sha256": "974fb8073d2161ed16c42a9167a9ffce6faee106980d06a37067b15d5bfe3f93",
+      "cuda_rng_sha256": "25efe457f7d3fbbb1f51cf5a282aaef5f3022c31ea615e49a3a70087fe5897eb",
+      "numpy_rng_sha256": "c041cef373fefddddf510195ab4e183e0a46ee93a71bc58ec82236288e635a97",
+      "python_rng_sha256": "e0483fd7599df871b915f168b05a0514cce9b663a7bfe348ccbb71a87ee9c64a"
+    },
+    {
+      "scene_seed": 4300234,
+      "instruction": "Pick up the handheld scanner with blue activation trigger, hold the light beige cube, and scan it with the handheld scanner with blue activation trigger",
+      "torch_rng_sha256": "61070cf53addf023cfb085a3d090a2c57d1afa3f2073b87bd34db3111f9c0e70",
+      "cuda_rng_sha256": "cca8d4238f699afa98564ac4a1f58d075d93f2a0ed60d4d7440c836ad2b1f402",
+      "numpy_rng_sha256": "eadddee1e7bdeb3382576ab2f49ef5665083b461e7582c2252d4f6e2a13e14b9",
+      "python_rng_sha256": "601d40849d7ac948573e1c0bcb03eeab0fb30e472b737f81ca4920663c500b78"
+    },
+    {
+      "scene_seed": 4300236,
+      "instruction": "Grab the plastic yellow gun-shaped scanner with one arm, take the beige box with golden decoration with the other, then scan the beige box with golden decoration using the plastic yellow gun-shaped scanner",
+      "torch_rng_sha256": "124f3e975670e562b5db7e2b93e4895bd922c356e36c33276ccaf7a2e99e3e9f",
+      "cuda_rng_sha256": "8777fdd49acaf5c43efa48682d4ab40f4b25d88c5a56550fff7d4e607d3045ab",
+      "numpy_rng_sha256": "a16051f1cdf4a1c2dfc81c51a1b89d5c7b91d6f133b01a66fcf70bce61d432d7",
+      "python_rng_sha256": "ac704d880449d7f5a6af32b94c094439cb20bc905a04b022881aa89b82d68f3a"
+    },
+    {
+      "scene_seed": 4300238,
+      "instruction": "Pick the barcode scanner, grab the medium tea-box for gatherings, and scan the medium tea-box for gatherings with the barcode scanner.",
+      "torch_rng_sha256": "7b20b553f9639e74db68fbb4983183a0ad2b30264bb9cec273b65dc9754bae6b",
+      "cuda_rng_sha256": "076141af37e53689a60dcbfcdc0caea0a8e8e6434f49526c6687dc54af0508f7",
+      "numpy_rng_sha256": "85feeb2885f56593a8ca2bce51ec73fccc25fe83799a4481b75eaecf701bd7f1",
+      "python_rng_sha256": "f23291cc7435c8e24fd510429636a0d8485cde7320abfaac272e286a526f4b7e"
+    },
+    {
+      "scene_seed": 4300242,
+      "instruction": "Pick the black scanner with ergonomic handle, grab the turquoise and black tea-box, and scan the turquoise and black tea-box with the black scanner with ergonomic handle.",
+      "torch_rng_sha256": "77419dc0dc1f05f1a3bbf7935b87380a94d575006a4b87ee0cc40c9666d4dc45",
+      "cuda_rng_sha256": "cf6fe11d2caac24d069e9f238a63865257007ca29df2fc4d0c84ac9c604b14b3",
+      "numpy_rng_sha256": "374a4987342b4f44bf1e40f9a7bb3c8cfcfab69af7a0eb32fb6f0000e4063c64",
+      "python_rng_sha256": "a6858790e40e44cbdbbdc02c42ca2cffa249a2b05a98bc9312da33fc950b8a4b"
+    },
+    {
+      "scene_seed": 4300244,
+      "instruction": "Pick up the black scanner with ergonomic handle, hold the beige box with golden decoration, and scan it with the black scanner with ergonomic handle",
+      "torch_rng_sha256": "bc49c4afe582bcd642b9afc451a7d372d15e1f03e5168a1a51153b9938020b45",
+      "cuda_rng_sha256": "ae49d922d86748fdb87407bfb2d313850384cbf7a9b4883b2f45c1a56900f1ae",
+      "numpy_rng_sha256": "7ed5fd3c4c3d89c0d01259ce5bb4baf17d69bf6fae4fb93a07b20f9ba7a9eb82",
+      "python_rng_sha256": "8ab3a4309c6015e5427d1b89d8eaefe2764f2e607b5afd42e70229594fc41ff5"
+    },
+    {
+      "scene_seed": 4300248,
+      "instruction": "Grab the scanner with wide top section with one arm, take the small tea-box with the other, then scan the small tea-box using the scanner with wide top section",
+      "torch_rng_sha256": "447e5d4b9a631c05800c2317c56667c0ef1234199f5eebb3a3a39e6bd9d04356",
+      "cuda_rng_sha256": "8a9d5f1d1f4d3fd40314c7fcbea280487595fba332229735be5b96d169bf1811",
+      "numpy_rng_sha256": "caebfc55d1e57e1751f9eb786b268d54b1a82de943f384b0a178d3ca00c01acb",
+      "python_rng_sha256": "4d858feb8e63a30178eed69809c8accf661ace640ca76aea30db324a277d3d70"
+    },
+    {
+      "scene_seed": 4300251,
+      "instruction": "Grab the scanner with wide top section, then pick up the tea-box with small handle, and use the scanner with wide top section to scan the tea-box with small handle.",
+      "torch_rng_sha256": "45311d55dde9cee07d39b4929f56c6eca39efb821548a44d12e0bcc9f2a28d88",
+      "cuda_rng_sha256": "ad5898a399171772c124c44969132c51bc03bf84f1fe27c0c581313553ca0d8e",
+      "numpy_rng_sha256": "aacecd3777e9cc5d69e1f31312c57661b087bd5a6bb10878100c5022c62a9266",
+      "python_rng_sha256": "3f3b20e94f532abbfa812c56a983b3cbf4e19812d116e870d097ebac8cdf8631"
+    },
+    {
+      "scene_seed": 4300257,
+      "instruction": "Lift the handheld scanner with blue activation trigger in one hand and grab the red tea-box with golden designs with the other, then scan it.",
+      "torch_rng_sha256": "81e680e48f238324b71b2fc63f061358e871faa328986c9e712aae09f464da36",
+      "cuda_rng_sha256": "236b6022688c40e4f789ae9bb04d95ddf963866a1e40699888cf33c47e53960a",
+      "numpy_rng_sha256": "2f99c1e95f2741631bc1faa94844ff2b5561afe220ca5f197769fbcb12efcd4f",
+      "python_rng_sha256": "1d225c4cc90d05f4da5f470cc2fadc6742b7079e87f11400eae93401409b57f4"
+    },
+    {
+      "scene_seed": 4300258,
+      "instruction": "Grab the compact barcode scanner in one hand and the small tea box in the other, then scan the small tea box with the compact barcode scanner.",
+      "torch_rng_sha256": "6031480941cb4ab66b725147351cd40df5b34a97b4a6a3905a717a3abfb17db8",
+      "cuda_rng_sha256": "9aac191e548f60d072218d08aaf499edccb38544e51edcd10206d8ce5e43adbc",
+      "numpy_rng_sha256": "b8098dec8b1aaa8fdfa5551d550911ba69938d39ac89fb03c0f813a8e918d2af",
+      "python_rng_sha256": "6ca7508f3bea29a5f6ee2ff23a2b15daeaed99bc1e3d55e031c85ac4333ae962"
+    },
+    {
+      "scene_seed": 4300259,
+      "instruction": "Grab the compact barcode scanner, then pick up the medium tea-box for gatherings, and use the compact barcode scanner to scan the medium tea-box for gatherings.",
+      "torch_rng_sha256": "78e0d7e26cc1f7bf6cd55a1a8854623c5db9b1797a4dd9b5b188b7f6818ceb46",
+      "cuda_rng_sha256": "e863d3fba5720df9ea7aea1c9b7894bc75f180dac47839b8d911ffb5797d373f",
+      "numpy_rng_sha256": "d14dff933344c31b7c9ccfe4f0c1fff29609ebd41fcd999a2697553247a122de",
+      "python_rng_sha256": "139f18673cd26ec2ad9c5b2626331999c8873204ffd900ca6d67b7080355fd58"
+    },
+    {
+      "scene_seed": 4300261,
+      "instruction": "Pick up the small scanner fits in hand, then pick the red tea-box with golden designs, and scan the red tea-box with golden designs using the small scanner fits in hand.",
+      "torch_rng_sha256": "14e250825ef1c7eea3f23f7871913d71874d1a5379532fa1bee10e2878734981",
+      "cuda_rng_sha256": "e96427a4e29cd2c058a3fcf29861e4e6770ef5bb6388d922300346d8d46ed2e9",
+      "numpy_rng_sha256": "02d38bb70064a30bf3e010d4b60473895a797cf6752e1427ebdf468eae9ea9d9",
+      "python_rng_sha256": "2d6e18862d2c4220d0ae156eff9c7bd3b9fba8a40bd3801d84c69583ce137e21"
+    },
+    {
+      "scene_seed": 4300263,
+      "instruction": "Pick up the scanner with black tip, then pick the small tea-box, and scan the small tea-box using the scanner with black tip.",
+      "torch_rng_sha256": "1b57a29d8a4f4c8e3d3f2e7d83804974f40dae7631d23a710898570a483e3c53",
+      "cuda_rng_sha256": "d59d3cb304219263b931aeb91ff94e2607b93aab9d83e3def7c1362219d1fe08",
+      "numpy_rng_sha256": "8df0aebb5d2bf81484447fe4f7423975b407949a1f7b09245ef45e0c8bf7f35d",
+      "python_rng_sha256": "67430b0df7881a2225bdb0d759a2fa5274c049da05c819fca00cff390b0c64ed"
+    },
+    {
+      "scene_seed": 4300265,
+      "instruction": "Pick the handheld scanner with blue activation trigger, grab the tea box with green leaves, and scan the tea box with green leaves with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "49cb37db5d191131b8f6e8469bfaa8037665ac49bf2406c989d0823e70b3fa9a",
+      "cuda_rng_sha256": "cd22f32e1d4e5bd8328c768fca1733b8f0ce3939a7093bce063bf44c3fcf2481",
+      "numpy_rng_sha256": "988f1658d123094813c444d775dceae9a6ded04c82cd60f752c6e334f1f78129",
+      "python_rng_sha256": "742b0b96e34fda761d5e749d8c02c4a458687fba5754d56508ec4eb737c9a280"
+    },
+    {
+      "scene_seed": 4300270,
+      "instruction": "Pick up the handheld scanner with blue activation trigger, hold the glossy tea-box, and scan it with the handheld scanner with blue activation trigger",
+      "torch_rng_sha256": "c6553b36d72150f2c0ea43eda342609841016582322f04a7544c871f83fdbcd5",
+      "cuda_rng_sha256": "3fe11712ca791bb843d992229af98fe4ce8caa1feba44f32c1b2cbd8074c6623",
+      "numpy_rng_sha256": "d3a2bd4401cf9b8c06df12af26ec24e021641815fc498811665c20dc8a1629e5",
+      "python_rng_sha256": "9a5e2fa8385c4f01963a4dd13f33ce7bc1ebf107da0dda9b2cf34f78cf6b4b3f"
+    },
+    {
+      "scene_seed": 4300271,
+      "instruction": "Pick the handheld scanner, grab the box with green leafy patterns, and scan the box with green leafy patterns with the handheld scanner.",
+      "torch_rng_sha256": "e4bebb2b192830859804097457811099691ac12ea4a6d9d40bd558792dfb9fd2",
+      "cuda_rng_sha256": "b06e3aa3718b49f9ca106176401d2d6070617b0cafd4cb41fa6bf3f4b35d02d3",
+      "numpy_rng_sha256": "22ecd107aaefe13f459ea8ed64729296b78eadf7a34b230a6c21150fbbfbf886",
+      "python_rng_sha256": "69494f89673f5f5521a8bdff350e1c828fc0aefa1d49ce04b89c9f9471f435f3"
+    },
+    {
+      "scene_seed": 4300272,
+      "instruction": "Grab the handheld scanner with blue activation trigger, then pick up the rectangular green box for tea, and use the handheld scanner with blue activation trigger to scan the rectangular green box for tea.",
+      "torch_rng_sha256": "185062936492e6caa6ed382e5fbd05f16c634d30f6c519168baef086be6a88c9",
+      "cuda_rng_sha256": "04f9c7d2908f8c4e8b04ac641c35f8dff3e52991c7e48ba78a1eb19dcb97ae35",
+      "numpy_rng_sha256": "f81d5d221f158cb6f2bb94af9c9625277a6dee640b087da7d4499009794367a9",
+      "python_rng_sha256": "d5e6ca77d818afc94cff774c3aa089c1e05d62eefcabc6870157f87320f70154"
+    },
+    {
+      "scene_seed": 4300275,
+      "instruction": "Pick the barcode scanner, grab the compact tea box, and scan it with the barcode scanner.",
+      "torch_rng_sha256": "44b7dd8e096fd87700f91fc9bf7fb17bf2773e9134934f8f764bb9a8053dc5a8",
+      "cuda_rng_sha256": "676f24ee946311b72b3a3588976edd2cc0f219d7438c3a972bd77a48a52d1269",
+      "numpy_rng_sha256": "924df53a346d9cb8d225be97fd5e0feee69160b15765565f2f51e6876264176f",
+      "python_rng_sha256": "9cea491152ce78dcc5a73cbe9588a528186934b1704373c4af8778e35c222b55"
+    },
+    {
+      "scene_seed": 4300282,
+      "instruction": "Take the small scanner fits in hand, pick the cube tea box with shiny embossed patterns, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "41b5cc3f5440ac5291dbc1bf422425e49c914c078a33880994e2a6aef8cf7406",
+      "cuda_rng_sha256": "04f60a98b1f72f790b13585488b1d340dead0299ca73a87b70bd0e5f62c6316d",
+      "numpy_rng_sha256": "c6929222c1646c95680095fb02ab342960c457b7ad1d4005506d8bfdafed72e5",
+      "python_rng_sha256": "78f32ae545195545a0490e246da077fc672fc98e21b3946520d384522d270e24"
+    },
+    {
+      "scene_seed": 4300283,
+      "instruction": "Grab the small scanner fits in hand in one hand and the light beige cube in the other, then scan the light beige cube with the small scanner fits in hand.",
+      "torch_rng_sha256": "ca09ef655f7738a3b387997ea41f4c4d1832cb9d303c8bc21813fe51646566e9",
+      "cuda_rng_sha256": "5d1e1b305253c04a7232277f1f9a9a0727ad81c3bb24bad594c0ecc5deaabe0b",
+      "numpy_rng_sha256": "3b5b0916945b73326ce58e9310b3fea7453309960b240689d2dcf84b980bc557",
+      "python_rng_sha256": "e6e3e5ff9755708970dc9c08825471da63477a199f2e9d1e3f1e8c7ae4c43c0e"
+    },
+    {
+      "scene_seed": 4300291,
+      "instruction": "Grab the small scanner fits in hand, take the small tea-box, and scan the small tea-box using the small scanner fits in hand.",
+      "torch_rng_sha256": "3f2db63ef0caa53b14b09c65b1991d0fb7db8950d5e52984b2e3509c0e076c5a",
+      "cuda_rng_sha256": "b912817e22091bb6a2f88feff986dff24dde28b2deb64687d61b5056cb7ebd8f",
+      "numpy_rng_sha256": "674905ba2abc716117beec0981cf45a8e6357797caf2a0cea1569585a733630b",
+      "python_rng_sha256": "7336a3765d4cfbe8c411a90b91f26f67d046507e296a8d3f07a85af5dba7a517"
+    },
+    {
+      "scene_seed": 4300295,
+      "instruction": "Lift the black scanner with ergonomic handle in one hand and grab the beige box with golden decoration with the other, then scan it.",
+      "torch_rng_sha256": "e2db7804c72cd93c5fea21e5cd2469dcd61fea57eadad364b8fb54a1a305d50b",
+      "cuda_rng_sha256": "b62dd841740a8f2ef05ce5ac011d12cbecf4986e5975a31d7d9514e9081bc408",
+      "numpy_rng_sha256": "0df7745fc2bd69517ca0f7ffb90e849ce39d9b1681614df3fb92fbb77ba4f581",
+      "python_rng_sha256": "e43f7fa92c43a9e0a48ba81edf22d1f100dea66fa5dd085183ae00d49e18733e"
+    },
+    {
+      "scene_seed": 4300300,
+      "instruction": "Grab the scanner for barcode scanning, then pick up the beige box with golden decoration, and use the scanner for barcode scanning to scan the beige box with golden decoration.",
+      "torch_rng_sha256": "b6a205fb8a3d27cd725c8da3a0d4ffbce56565cc991adb22102528420bedfaa3",
+      "cuda_rng_sha256": "16ce44277b4d6e7eaa5b79e23c1fa0f2d9e35a109ed7dd9fe90847f1b4606a4e",
+      "numpy_rng_sha256": "be96a60917b5ed23667f4f57944cf7e178f60e6a330921e31b6df1d3d7694781",
+      "python_rng_sha256": "b3bd95bf472531e735630b1844bf519cbe2e03afbc69471f19bae0ca044e7c95"
+    },
+    {
+      "scene_seed": 4300303,
+      "instruction": "Grab the plastic yellow gun-shaped scanner, take the small tea-box, and scan the small tea-box using the plastic yellow gun-shaped scanner.",
+      "torch_rng_sha256": "c31029c65e18b560d9045f6526a72c741c122b4fc0b2c9a0fe711fa09b3511ee",
+      "cuda_rng_sha256": "fbf5596ae12e098afa783e9d386cf6bea66960bb04d8add776233b649054141a",
+      "numpy_rng_sha256": "a17cc45d84db464ab2e9764411dc1e44ffbbc8fdce0cb3b6818d1f8e9434f679",
+      "python_rng_sha256": "d79bc5655bfdf9394b719415ca7252a0c5dae2990d98e2967ea1bb356a7b2342"
+    },
+    {
+      "scene_seed": 4300307,
+      "instruction": "Pick the plastic yellow gun-shaped scanner, grab the cube tea box with shiny embossed patterns, and scan it with the plastic yellow gun-shaped scanner.",
+      "torch_rng_sha256": "3f4e659917b80c1e9d6839462dadd863b0568780d1afdaa5d7a65313ebe55eef",
+      "cuda_rng_sha256": "ac7f0091a6ffa0a6e881652b44ab003496c35b20992d4d74811ed206ee7967b1",
+      "numpy_rng_sha256": "17c3c62bf252396f5908146f3762738f489c260e32532bd1f5c280d732b34038",
+      "python_rng_sha256": "8110c2d2868ef144b8652b6069ff1d4da2903b1f8e6dd7d1a97cd76e7649289b"
+    },
+    {
+      "scene_seed": 4300318,
+      "instruction": "Pick up the handheld scanner, then pick the medium tea-box for gatherings, and scan the medium tea-box for gatherings using the handheld scanner.",
+      "torch_rng_sha256": "ca06cf8ad943263825def94d21c5c18429b0fbbefdd5008a31855ec2c2a1cfbe",
+      "cuda_rng_sha256": "f91d2ac7467fef2494405a51df230d884cb3c632a6e7a137dc52e3d1aec889d4",
+      "numpy_rng_sha256": "0aff1e4caf5ef9be6e3bccd98bcd372d411ef5d82294db0bd34defa4abb9afb7",
+      "python_rng_sha256": "f1bc0858b7a4cf35eefa9087dad726233738c0fe00b8b5913bcc2f40e1f0963b"
+    },
+    {
+      "scene_seed": 4300321,
+      "instruction": "Pick the scanner with black tip, grab the tea-box with small handle, and scan the tea-box with small handle with the scanner with black tip.",
+      "torch_rng_sha256": "4bba9453a616c539ba50333fb309169f0d5f62421a8c3d71304b5c94c3b3f27e",
+      "cuda_rng_sha256": "6f6b167c693824474ccdd8b6b3c369251f8b2ae9fad5f8b956dc2226ef1a24e2",
+      "numpy_rng_sha256": "a930c5af4b0846131a3517d64e10f044132db029002b601f6c26faba6570d1e9",
+      "python_rng_sha256": "09f0e8f02b5dba57b897fa2488d1f59e0479cdbfb8e07c0fd6561e196c1bbb11"
+    },
+    {
+      "scene_seed": 4300324,
+      "instruction": "Grab the handheld scanner with blue activation trigger in one hand and the compact tea box in the other, then scan the compact tea box with the handheld scanner with blue activation trigger.",
+      "torch_rng_sha256": "22287125f18cfbc08c8092508e217f962b4818653b32f7455e1ddaf8c5db7901",
+      "cuda_rng_sha256": "bbb4a56d3cf7a9d1c0d85e03c02d1dab4b2416393fa086be66943bd0804f94d6",
+      "numpy_rng_sha256": "7e5a1875bd7a55d779d0ccf709df803586082c022aed924cdd568d0e9ebda193",
+      "python_rng_sha256": "e0088b357184267f329df2863393c00aba64e554fc27ca1509ef475439c3234f"
+    },
+    {
+      "scene_seed": 4300325,
+      "instruction": "Grab the compact barcode scanner, take the rectangular green box for tea, and scan the rectangular green box for tea using the compact barcode scanner.",
+      "torch_rng_sha256": "b44ea1c17ceea0546765604b6f63df232318f1828ac383e91d065a499af09a1b",
+      "cuda_rng_sha256": "b632e33f1002b127c200253a9e243e370af2f623494dd6ed92d6ba3f7ab26150",
+      "numpy_rng_sha256": "64451c1d480731470a6f6bf7d887d3873dc0dde80d4e9a3b1b49f8dc3a320ab8",
+      "python_rng_sha256": "42adc0bb87d4d32bd2a508671d7eb6b4d0a7fbb7d464676a6406e0b28b8ae4cb"
+    },
+    {
+      "scene_seed": 4300326,
+      "instruction": "Grab the scanner for barcode scanning, then pick up the tea-box with small handle, and use the scanner for barcode scanning to scan the tea-box with small handle.",
+      "torch_rng_sha256": "897a2c0743983fbdcfd38f745009989bfe6b857f44425b0fef329222bbe75820",
+      "cuda_rng_sha256": "038bba87eb947f32c9b22015e4a2f42a058c9f7019027398a7fedd610ba8ec3b",
+      "numpy_rng_sha256": "49f4a28df4c1bef3cde646de7a28ba2dcd04e8a403b9687b7b28b17e8cc958e0",
+      "python_rng_sha256": "746c61e49247c5aff8e5f6f554364e165023e2771c25be321adb029f113fc944"
+    },
+    {
+      "scene_seed": 4300328,
+      "instruction": "Lift the barcode scanner in one hand and grab the tea box with green leaves with the other, then scan it.",
+      "torch_rng_sha256": "e8d2efa45fc4c35d7041a38dabfc10f61f74244fdfb43b1c1676c7e9cc4acdc8",
+      "cuda_rng_sha256": "1121ba58e39ab1f3932eeb2e8264e7f8bc61d9930b2bf55a40278161e9c09bd3",
+      "numpy_rng_sha256": "146f2fad560f834367545bd53a836f5e47199733296e59f7e45834ccfd9d1966",
+      "python_rng_sha256": "7cf9f316d87047d3a820460a141f69d41902fe96c7547632b203c15e3cefbc1d"
+    },
+    {
+      "scene_seed": 4300329,
+      "instruction": "Take the scanner for barcode scanning, pick the glossy tea-box, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "bbe6031beb63fb19d27cbdc7dccd7a367055763a69b87bac6364226c1c833fff",
+      "cuda_rng_sha256": "ecafda07873066baacb450cc0eb55e977f196270822898308b7aa7671e6de878",
+      "numpy_rng_sha256": "6783dc471e02a5e89885baaa7088728c69e927c8d97fda99423de97715e25996",
+      "python_rng_sha256": "f97ebc249a92a5001f9438742fddfdcfd5481e3ef3bc6028c64ebdc1cc802cb3"
+    },
+    {
+      "scene_seed": 4300342,
+      "instruction": "Take the handheld scanner with blue activation trigger, pick the rectangular green box for tea, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "05aaeaf3cb023289b0ac45c82aded4a220329bad3a7ea20c1a413c10929c6daf",
+      "cuda_rng_sha256": "67cd29a8c27057d46b51254840aed4400e780aaf344dff4c37d33cbce7f362e1",
+      "numpy_rng_sha256": "8c8b09744cafd14eed6c1ec1d1d3f7a981f89ed2cb1b20704077d88257f1c9d9",
+      "python_rng_sha256": "e241a54805a5027ab8efad5638012a56395e91876672319c331a27d6f06da484"
+    },
+    {
+      "scene_seed": 4300343,
+      "instruction": "Pick the plastic yellow gun-shaped scanner, grab the rectangular green box for tea, and scan it with the plastic yellow gun-shaped scanner.",
+      "torch_rng_sha256": "83afbca874354a2f5fd693d0097398c0051121504910801211eb75693b7fd4a7",
+      "cuda_rng_sha256": "1f0986b51ddbaf1b1d42ca75fbf0e77ff55bc049e1ccf5b91fc01613baf2d8c1",
+      "numpy_rng_sha256": "bfe791e367a2ac123989a260fa79a2dce157febb4496c7a8c155157fe56f1199",
+      "python_rng_sha256": "416bc9022635b5a5d52dfe6b04303192cb26108f4d82b680c0148605098d36ca"
+    },
+    {
+      "scene_seed": 4300352,
+      "instruction": "Pick the yellow and black scanner, grab the small tea-box, and scan the small tea-box with the yellow and black scanner.",
+      "torch_rng_sha256": "926893bc495c3fecdb615daab00d78e2eeb676ad82588bd092cb1564eec1fea1",
+      "cuda_rng_sha256": "06f40de8c8f7969be6613aa18a6ad8a6b671dfad8a6c2ab09848bfe1ca925253",
+      "numpy_rng_sha256": "441d073df96699be1c816adce16813cb18bfff6db2d83275be0bc7ebfeb6de63",
+      "python_rng_sha256": "40a1316ed80a496b3fec12c5a4fa90a8820a46905ebce048acd71ed4ef327a99"
+    },
+    {
+      "scene_seed": 4300353,
+      "instruction": "Grab the barcode scanner, take the turquoise and black tea-box, and scan the turquoise and black tea-box using the barcode scanner.",
+      "torch_rng_sha256": "68472260c8932b475b061879c7adfb268a099b16c8b0458928c6032d32595c59",
+      "cuda_rng_sha256": "e44e460a16cde5fcdc1e3878733f42249c8db451e54e4d84efc264b2a8b39255",
+      "numpy_rng_sha256": "5cbc6099da5ddbefe0924dd8e33a772ca8ebbad468f928d7469475e9db131b24",
+      "python_rng_sha256": "5029d046b7190d8982c69e5ad07eac1a7fc19e97bcf5bba7e0e0c420a4f9cf4e"
+    },
+    {
+      "scene_seed": 4300363,
+      "instruction": "Lift the black scanner with ergonomic handle in one hand and grab the glossy tea-box with the other, then scan it.",
+      "torch_rng_sha256": "a5592e284ac6c2e17cf577460952bf130ee2f948548e5a2b4b211e14766041d3",
+      "cuda_rng_sha256": "7964100c283412418c7c118cdfb3b927c6474922db5f1d7f2a74941762af1b87",
+      "numpy_rng_sha256": "f1b9dbbe5a9a6a3a2f037637f643f35a67ae1d598b151185da2c377d8a375c82",
+      "python_rng_sha256": "7dd0deef9e25cf33594e7a121bca3a555dfa8fd104cd81bcf8310ba8b4c18874"
+    },
+    {
+      "scene_seed": 4300368,
+      "instruction": "Take the scanner with wide top section, pick the turquoise and black tea-box, and use the scanner to perform the scan.",
+      "torch_rng_sha256": "9661aa8ea16da1efa54f614c82ca867925fb6bb8fe0d8cfa6992536d57aa0d30",
+      "cuda_rng_sha256": "ebc1fcc5cd27e1683d4aa53d2df18472f5f12a105e35236e78a4fda4f55f7b7b",
+      "numpy_rng_sha256": "1cfa06b98e3d00c0dae63e55db210ad48a486a82a519db96d802d2b6eef60253",
+      "python_rng_sha256": "7566cb3d3e5bac81e0390e18090ee77b63fe40c5516f9054a27d9628aa6ff661"
+    },
+    {
+      "scene_seed": 4300373,
+      "instruction": "Grab the yellow and black scanner in one hand and the small tea-box in the other, then scan the small tea-box with the yellow and black scanner.",
+      "torch_rng_sha256": "f2da90047c98933e4d763da44a64e659e8008328442c3c683e46e8d38f0ba391",
+      "cuda_rng_sha256": "79820925b35b99913cadf668e09e9e6c704111c88543ad105450c3c268cb99a1",
+      "numpy_rng_sha256": "49ab7c28022d28c1d1f922db25756664eb048c4df99fdea570c66e33702fb56e",
+      "python_rng_sha256": "a9c92b21a8188069261a2647f4d541f543b1021c96ba8c95cd1bd5cb6fabe08a"
+    },
+    {
+      "scene_seed": 4300381,
+      "instruction": "Lift the compact black barcode scanner in one hand and grab the tea box with green leaves with the other, then scan it.",
+      "torch_rng_sha256": "658d0d4d8651f212e54e7b11b0694391e9c358e3c2cc012c34eef87dbeca2cf8",
+      "cuda_rng_sha256": "373c5a60093e8092423e94b501959e3bf7eca1593b34fe9266ad6cc4ae7b4c72",
+      "numpy_rng_sha256": "d0eab41a62accb86f048c3f1623a3e03c094ee212bf8c827564c653aafd0e503",
+      "python_rng_sha256": "b296741fe29097d27548d70775ed57453033749929bd0667da962b6f5cd28afa"
+    },
+    {
+      "scene_seed": 4300384,
+      "instruction": "Lift the black scanner with ergonomic handle in one hand and grab the red tea-box with golden designs with the other, then scan it.",
+      "torch_rng_sha256": "b83aac2267f6c12beaa7ccbc19f91b17203a0ba2093cd8bbbefa084ea09a36ba",
+      "cuda_rng_sha256": "573d063875d34a9562345025ea7de901d2e43edf936d127c408f44ddcdac47d4",
+      "numpy_rng_sha256": "1bf6b49a5cfd15e12e35ceb7816fd0cf7fe2e88d1e31583a3ab9ee782463e317",
+      "python_rng_sha256": "ba029b43440bd70c9f0525527a31a7b49d88f0b60d4fe9eb20dba421778a12d9"
+    },
+    {
+      "scene_seed": 4300388,
+      "instruction": "Pick the black scanner with ergonomic handle, grab the tea box with green leaves, and scan it with the black scanner with ergonomic handle.",
+      "torch_rng_sha256": "5c41dfa6a41726a99788d6bdca26b31296aef8de9b34fe60c7e300799f8360aa",
+      "cuda_rng_sha256": "276c391f653f417639b54bbd438b4821cd7efa3ef7eed2e951e27fbdbd0e00ae",
+      "numpy_rng_sha256": "77ac49d8bf6f56957e1c2ef607b32aed221b812e46d39b4ef10b213c0d1192b4",
+      "python_rng_sha256": "0b3e9dab08cfd716fdec2afbed3619950cc6e830ff150cda445a2a755740f3a8"
+    },
+    {
+      "scene_seed": 4300389,
+      "instruction": "Pick up the compact barcode scanner, hold the small tea-box, and scan it with the compact barcode scanner",
+      "torch_rng_sha256": "75ad1d3c61115076a44b906046e2c8cb99fcd98f8625377e63e14a49ac184432",
+      "cuda_rng_sha256": "fcd25ab183e266e05afd8e544685248789dab51f681b85298131d40b061c34e6",
+      "numpy_rng_sha256": "3d86935c23575c89de4de9dfae1819b1b8fc8196e311ba342265491ae3d7a890",
+      "python_rng_sha256": "2f8250495813c2a852c8d109d835b9501f24af1347733390fd5026d8cf944360"
+    },
+    {
+      "scene_seed": 4300392,
+      "instruction": "Lift the yellow and black scanner in one hand and grab the glossy tea-box with the other, then scan it.",
+      "torch_rng_sha256": "3fe87d4a218b1784e72c7b780b99ffd175af0b9b7c55de89bcda49ffba446139",
+      "cuda_rng_sha256": "b4b37052eb35ec28454d46b42d268dd845c306d63958adb397acc5d0f91490a7",
+      "numpy_rng_sha256": "abdffd892ee26a8af1c03a9467ff95da4e5b0f280b4ce9322a3e224430e5db46",
+      "python_rng_sha256": "56898531e5ae5947e5b5b53e9bdae7ca5d49b7e1ec68bf77d59c76991d021ab8"
+    }
+  ]
+}

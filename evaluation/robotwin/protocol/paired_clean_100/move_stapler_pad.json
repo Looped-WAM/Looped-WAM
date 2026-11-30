@@ -1,0 +1,805 @@
+{
+  "task": "move_stapler_pad",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Place the white stapler with metal tray on the Cyan mat",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "a3448103937c3a17c659067fafd3b832321bb188fa08ae134323b66cb03825d9",
+      "python_rng_sha256": "999f23b7cef4677adaaa80780c1607b4f05f4b513a0e10870d678c35d4ad26a9"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Move the small stapler with simple design to the Gray colored mat",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "f76c48bcc0464f1cb93449b7d62db829abdea188dd883491a49385310baec55f",
+      "python_rng_sha256": "b6a94a2915ba58c9cf1d3cdfaea4f84b8128f182541659d5b40bfecfa84fb998"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Grab the black stapler and set it on Cyan mat",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "f0c240604b14149d6c922ca1ab05c5a63b9d46d5ae660e14cd0b42596f3b0a27",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the compact stapler and set it on Black mat",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "f3bee34aafc6d7f43e49ca2ea8f29ed5a170ddb99a14e72b97e4de690102360b",
+      "python_rng_sha256": "9def8c3d5d7d5fd338a196b9d3497b8c12db30415640252183506a279ce920e5"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Move the metal and plastic stapler to the Black colored mat",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "0ead8cf4c4e81641a98bdb30d31542375e8a3080973f3e602a2d2549c9d6ea17",
+      "python_rng_sha256": "9c2b6ed5fe96f20a249e343800245274fa6a95fc87326ae12355dceb8ebae1b4"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Use the left arm to move the blue stapler for holding papers to Gray mat.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "d7e901489409a584ec7217aef0ce817e3d425b9e7f7ba64856875d445386480d",
+      "python_rng_sha256": "042fa365fc3c2854b96231c9e0bf602c34d2b6a84fe35b44b58d50d06bf286bc"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Use the right arm to move the white stapler to Blue mat.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "19c0d46764d307b2f896bc4ba0ad40d11645f101c945231d7d8d7dfce8b38eb5",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Move the small hand-sized stapler to the Blue mat.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "69cbaecea113337897d4b055ba7280335b7e28c20cbf7986aa59a7171fc28254",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Move the plastic stapler to the Gray mat.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "beb486863dd3413eed609c26c3fe82f1c61e54f2f5994f95bbc607a46d1bdda0",
+      "python_rng_sha256": "95cac360a045feb25ea50a2cf46a1ac039e927968b063fcba1b023b434928794"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Place the paper stapler with curved handle on the Cyan mat",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "64562f67b590312cda5fdd631a19833c804e81b8848f30bd480969c6b7227087",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Place the plastic stapler on the Blue mat",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "bf8059ee54d5fa70bb392f628fe6469a64467615935a49e0a80da26e5ed5d6fe",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Place the small stapler with simple design on the Black colored mat.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "420d6b639c737762e61e8f187c95d3a14fb7983501fa2ad7e719fa6823eee97b",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Move the stapler with white loading section to the Yellow mat.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "c22e24eb81ca6afb6d5cab94e68d7eb698361101bfede5710596cb5a10f74fda",
+      "python_rng_sha256": "82d550040559ee118e057cc55420521ae2ba06e85c5af143c7d362c2886c6759"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Place the paper stapler with curved handle on the Green colored mat.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "d40363e5c4195ac306ef732bbe81c6380bc4820a4c1c2279fbcb0a25f5665148",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Place the compact stapler on the Green mat",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "df614eb2fa6b9543c08c9619f1712f5c1ac906cbb70de591a0fda9ac6d2d2edc",
+      "python_rng_sha256": "1fb863b84837cf6f3ca2d885f352d223027103fa6b63d12e1e36e95c4efd7d6b"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Use the left arm to move the small stapler with simple design to Black mat.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "c6331ebadfae0ae539d96dd10e1c4597729fd630f5d9abd18e587868731efc70",
+      "python_rng_sha256": "c476f253d4007f17796bede687cead3d343762ccaebad28f89a96a2d73778172"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the stapler with smooth plastic body and set it on Green mat",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "124a255d43a112036a12866c1c0454ef9eb03d036ed2e7b80992c04f1e8dd287",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Move the black stapler to the Green mat.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "c04aaab98f5125623fd635660ab118e0fd908451191c01b7ff7a298fe1775922",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the small hand-sized stapler and set it on Blue mat",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "3abf872c99b7938181b7fba7ad0523983d283114bb7fdbf48990b0d09d30b529",
+      "python_rng_sha256": "3e5417f51d342e538611553bdd8afbd6f96c3f9f1aedb45bee337088c2b224cb"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Place the red plastic stapler on the Gray mat",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "5acdcda079790736f3d48131bffd79cdddea727205db632a37321e51ba55e4de",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Use the right arm to move the small hand-sized stapler to Yellow mat",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "8002a4659549040a1f0108231d6c78b05ee5be8b6131a52bdfd064c338a319f0",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Grab the palm-sized black stapler and set it on Blue mat",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "4f78ad8e6eb14f81413206b2a95f1c0de3807e4c514843acdf28fe91b1b87981",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Move the blue stapler with smooth finish to the Gray colored mat",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "fe249e6ffbca8a096f6db8866e6030c0c9e58ffedd2bac615f54a9752ca08288",
+      "python_rng_sha256": "7cb420c9c254707cba6c818f2ce92684fa35480b6098a41c2cb7fa3653f21c45"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Place the red stapler with silver chamber on the Cyan colored mat.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "64ecd7cc22ec98ca3782ca39e49b12847a4b907cd71a295158adfea70ac7d2d4",
+      "python_rng_sha256": "703ceb06474c5fd094718c06f32ba7d011336e4dacca9cf26426826477d36ab9"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Place the white stapler with metal tray on the Yellow colored mat.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "d659161b629c05189560cf1f7cf8d25da1f4a70ac0eb1c4112f22fe32f5405f0",
+      "python_rng_sha256": "e9ad73a479e44f8fa16ce2a1c7485fe826dcd4b6bc0ed415c1256322b2f50462"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Move the compact stapler to the Cyan mat",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "6a04a50bcd538d20b97dd9eeede5668985952e01d6f8f8726fddf38e67073569",
+      "python_rng_sha256": "2aadd2ce4adff45894c6432ad5adb636e26cd019d5f8950ee706c392a24c7756"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Use the left arm to move the white stapler to Blue mat",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "8b68bfd37c3e64dd70428847a90a733e697ab39cfc14f3c7bfb2631b31b5f110",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Place the small stapler with simple design on the Cyan colored mat.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "3a2dd9c2d822d31662c05e2a767916add208d37d7a1290f2640ffdfd917c9394",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Use the left arm to move the paper stapler with curved handle to the Yellow mat",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "103831f7070438d63534276241457e03828cebbcc4bb54ca3b3573d65569229e",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Grab the small stapler with simple design and set it on Green mat",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "6f0d4cb8e3c83c7511724340f8acac516c96dd250832296bf04f5cc277ae7369",
+      "python_rng_sha256": "b6e3f9ef812f74fcd3f01ebca252ff8f294c21aafc8006e4c402dfaae4734e57"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Move the blue stapler for holding papers to the Blue mat.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "f104377cfbb091e31f1a9c7e0634e26a936b945b59a80873d7d8474681d0f280",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Grab the hand-size bright blue stapler and set it on Magenta mat",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "aa30be604297a32c5ff63babce7403f6afc8a3f3f322f44e7bec297a4153d8b0",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Use the right arm to move the metal and plastic stapler to Green mat.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "98d5c83a3522bdaa4939cb8699ff40f7e6267ca5c7f2b66099cc571023955331",
+      "python_rng_sha256": "aedd980cccaf31f67b22e13d098dfdb9de9a2bf980d722f36886e5893b1a93e5"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Move the red stapler with silver chamber to the Gray mat",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "171ea79017ca800f6d187a73e4833166adeb7ecde44cfdb13c0c44a23e9a3a9c",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Place the compact stapler on the Green mat",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "e2de3f6f3eb3ad91ba11036373b0619bdd38cbf9052a9262a28a0fb82c0f5db6",
+      "python_rng_sha256": "90dda8cc0e8aea4ac737c5ddc129bddb0ca78a29e8eeae8f9d2824275c255042"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Place the white stapler with metal tray on the Cyan colored mat.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "746c1cb51d3776c256e0656c583cdc4e42543d96842f71eb04a84fa6225f334d",
+      "python_rng_sha256": "96d3101eca09e3ebc383fcb83c813887a58b2ad01e51aa56ced20f8753bdff32"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Move the rectangular stapler with curved corners to the Cyan colored mat",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "4ea919907674b7210345b4ef8f043d04db74bf9ac0d6950e363e55dc739bb3fe",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Use the left arm to move the stapler with smooth plastic body to Blue mat",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "dd5f98c873fdcd0aa96683b52a94d276706046f9a99398d5a26e9431d4ac0f89",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Grab the blue and white stapler and set it on Black mat",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "0d4779d83a7137e5c9c13c8065668d514e90588bafe0ab289b6d7f38ca259e31",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Use the right arm to move the palm-sized black stapler to Gray mat.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "d0898f4bbad065882c15533169244ef03dca16195643d33a125be8734b28cb54",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Place the palm-sized black stapler on the Red colored mat.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "54bfdb533b274570916495123052e6f5ac2d5e51d40bbca8166ee6fe5ec74f68",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Place the black stapler on the Yellow mat",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "6e1b4d5298d2594ffdba5f36abf3c411f8d93fc7f77b9b0c580d2e7c698b65f4",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Place the black stapler on the Black colored mat.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "6663b53bad8cd09bb49d6591b9fb9b4e4e062c6ccfba57afb83be8a116273d35",
+      "python_rng_sha256": "9f8d5f39344506d0cb015323da3e6975cb4a22bf6c8b19f3b8ea1ac280efa2fd"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Place the red stapler with silver chamber on the Cyan colored mat.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "fd60a38639c1d6537ffff836975ae246b53a0c03ac1710b6a484121fe411b7b8",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Place the hand-size bright blue stapler on the Blue colored mat.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "b0ea9e496b43381d1da4d7332a34ad6407bba732495553fbae49d7bd6eb13a05",
+      "python_rng_sha256": "ff011cb01ae778162b9b77f6b19c9a6dfbf2abe65510d9ad81ffbfc8525219f5"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Move the metal and plastic stapler to the Magenta mat",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "9d53b41922bcc79202973a44276c1f8b158cbea82c528eab6be5da751bd9bcaf",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Use the right arm to move the small stapler with simple design to the Magenta mat",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "b18b0c21e6129d6983158369d4e07ba581d6d09453a4ad62a8545bde2e7c3bf9",
+      "python_rng_sha256": "38e5b1f43640f0abfa6dbb02ae0452827ead7116c13b6dc2249237b30a869213"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the white stapler with metal tray and set it on Magenta mat",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "a1eafafc14b52fadc603e108e608a389fedec969d122e513bbf38acfdff067f0",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Use the right arm to move the palm-sized black stapler to Red mat",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "bbfe81a8faee50e4b5ad9690c961df3ecf2460b49dcaf4ac96ea84d8913114c6",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Grab the metal and plastic stapler and set it on Blue mat",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "cd285dd8b460a584efe5122c82b63ae5dc154efb66b790c0662a9cebcfc4e081",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Use the left arm to move the paper stapler with curved handle to Cyan mat.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "1e64dc62c4494dc8ff6777a87a8e03b8c95c5a78bc7be60cf0de34577ce440c8",
+      "python_rng_sha256": "90e81d73b2a220a2a7ca7463b5647e785ab4d2a7882315b7591fb9ff854ac84e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Move the shiny red plastic stapler to the Cyan colored mat",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "49052e0f73cb3acdd7d8333f3f9895d0b335700c0a033f8fce49ed8b20cbeaca",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Use the left arm to move the stapler with white loading section to the Red mat",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "5d1a6cd8a37912e433c6753ec7424b0754bafd942a6e38c9f062085e87eea2ce",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Move the white stapler to the Red colored mat",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "061f97e5159e44198e141afc9535d4cdfc2bbd1e403b842c2c52477266b8efd4",
+      "python_rng_sha256": "93453c31bdced51d85ddc8f38f8cb4cb68d7740fae11a6f68a4ccdd94f3dfad1"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Use the right arm to move the compact stapler to Green mat",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "f8bb53a85ff1595cef163c58757d92a8a73c283a7aa13907a3c94c9632287011",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Use the right arm to move the shiny red plastic stapler to the Black mat",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "3573d3c4dda078f56c7371fd1cd9eb6edbdecb9b57b8705fdf3e5ac32872e04c",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Use the left arm to move the red plastic stapler to Gray mat.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "f7d477a395d2315ad28aec26da7f2da7e2fab6f9b6b577358b2e5f915da580a2",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Grab the paper stapler with curved handle and set it on Magenta mat",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "5154215e0da46e3ce9bafc198b4048890c0e7a6c627112e4841fbe83e404c89c",
+      "python_rng_sha256": "a1ee9ac1be90e146c14a95d77e0e782e8c4edb367b68797c87ef42c17d34d246"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Place the small stapler with simple design on the Green mat",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "cfd25f4805d8d13d4c85560a3aa5d459c493d0fb318f10e433f1e0616b096592",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Move the white stapler with metal tray to the Magenta mat",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "1d9a0be3e78a27c8aa45a3d613dde908f3db527ae24133da49b49546b8364868",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Place the metal and plastic stapler on the Cyan colored mat.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "53f8ecf74f7895ac881c66bbf2a22e26c8a23230ca92def79bc51438b85636a3",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Use the left arm to move the small stapler with simple design to Yellow mat",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "1426cadd118b3e9c9e7c47ba03f8d04e6ab5740b7e05e5bdd76accd47674379a",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Use the right arm to move the blue stapler for holding papers to the Green mat",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "c49755d2b8b9a2df06751dcbc8d5d9707d77b3922a6487bce8a80f470ad1bab2",
+      "python_rng_sha256": "04846142893e40699881dce60f6e7df37387a94733ff99a4cb2a067e69902c26"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Use the right arm to move the black stapler to Gray mat",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "da32e6f36824df959feca4088d04ebb322cdbfc239e69aa69764964053597e24",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the red stapler with silver chamber and set it on Red mat",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "abcbe0258eb3d5582df4111e129d879832988238b4f5cf9de9a447e42091a6db",
+      "python_rng_sha256": "641f101336ed62fcb90e2d5f33a7727fef71fbe8f1d3bee803603279c25c7d68"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Move the black stapler to the Black colored mat",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "da812e8c7f34b01c1942992dfba5956c65a8945f1afc954c6ee84109e150ef7e",
+      "python_rng_sha256": "724e23b9bb3abbcb04c84fffc2fd61d9085acdbe5f14dfa28e3020e0aff82a7f"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Move the hand-size bright blue stapler to the Yellow colored mat",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "076929a79138259d9544804f06de05cd093c3dff6dee23f4700708f676fdb0bc",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Move the rectangular stapler with curved corners to the Magenta mat",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "5b53fb9bfee8788e94c4dd269cc608e2288bac37b0bfcc82b86a734607cea277",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Use the left arm to move the blue stapler for holding papers to the Magenta mat",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "6c4c49f98ce83e1109e4353b81aebfe412f16dbde8693429703b267434b4f456",
+      "python_rng_sha256": "0c0621e78ccd9e98c32555300d03d499411db4a702af99c9180d397261a72245"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Place the plastic stapler on the Blue colored mat.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "661ab16ad9c26a9f0518d926542c0d9f17296e8ae19ecc4ef40c60888ffb4c1b",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Place the palm-sized black stapler on the Black colored mat.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "7a8eba45b4ae751934c876cf8765ec0fa03d0191e204eac0154561d3742fb9e7",
+      "python_rng_sha256": "6ac21f02050cc27442b257ce281f0ae2d59be60511ded9cac3a69963080adea3"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Grab the small stapler with simple design and set it on Gray mat",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "03d21409743e31f04a5d28f2dd0429befed9cdb092bfe3eacc02a905882f42fe",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Use the left arm to move the compact stapler to the Blue mat",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "b3fc4c6c9a18b651eb7515b4fcb7fc7f719b92526675101db37f588664b75a52",
+      "python_rng_sha256": "349d323490c26cb6ae486a4aa02ad72b1fe89035b833b30edde6943ebb6a0152"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Use the right arm to move the hand-size bright blue stapler to the Cyan mat",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "7661ff0466e656f9979cff6408852ae61782e0ba5f3f425ad57a5af3217a0c26",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Move the stapler with smooth plastic body to the Black mat",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "783d66e1516f8547280f865ca7e081e70f8bd3dc91a8c9cc9d8350eadfe82e7b",
+      "python_rng_sha256": "9b8d153a97efa535cb6bbaa2f4030c69aebabaf68d643fbdda91c169ea1e5db4"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Use the left arm to move the blue stapler for holding papers to Red mat",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "2665955a116a9859ff7c8bb4256ddb8a5c9512a1c39109bad7a8fa890f1cae8a",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Move the blue and white stapler to the Magenta mat.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "bbc3b885df91f295e344cde929534f365ae01bbea3a7eee2d0e8a641b5a7e29e",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Place the plastic stapler on the Black colored mat.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "126c4fca70b03936c66f3a24e604cba07a3bababebbf02d6285331ac56ab98d0",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Place the palm-sized black stapler on the Magenta colored mat.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "dedb48a403407961dc73cd2d44ba7a6733dec413c6ecaaf4b21a6a966131e33d",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Place the palm-sized black stapler on the Red colored mat.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "a973eb7c3baaacbd99099f93f20c759a5c00f5c54cac92a31085cfbf76585c1a",
+      "python_rng_sha256": "7662161755f6e355fd784a288bdce1a024890fc3c434e3d95672e5895eacbaad"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Use the right arm to move the rectangular stapler with curved corners to Magenta mat",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "ec8ca6391176aef3a44a63488ea241381b86ce7b14580751ff8f866314654e9c",
+      "python_rng_sha256": "2928df65d57aa92f3244b8dec0863be4919c853e35dd68dd1373e5dc3c236c51"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Grab the paper stapler with curved handle and set it on Cyan mat",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "6946d2f1557764ad4001248e0ec7596871c24f9f47f230d5f374ac7c59f8b58a",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Use the left arm to move the shiny red plastic stapler to Green mat",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "efe78ce69005cf6513416fb46595c8d7888704dd98c3808d7cbbecdfc73e5cb6",
+      "python_rng_sha256": "a1a2ca200ee45e6d96fb723dc01f8e5867fd108e6fef0780d20f8c81516b3f39"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Place the white stapler on the Green mat",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "e8f8266556af6c6e6536c3c925979a691d26046af16f8f25ec35c3196cb86da4",
+      "python_rng_sha256": "fc635adb1232fe7c812549423af66b7243c5cc948a6c08f9c52791e86adecdc0"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Use the left arm to move the stapler with white loading section to Magenta mat.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "0d7be0b83e29f8b09c317525bd4f958ae9b829a46b96049a4f99d72888a191b5",
+      "python_rng_sha256": "afd6af3986698b4884b31a5b85afacd2af4c61622198b119330ad72093d38a70"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Use the right arm to move the plastic stapler to Green mat.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "acac8f13174ab033248663f1fbc04343b126daa912d1fdac7aebd5f563c99eca",
+      "python_rng_sha256": "c0f3d1fd12ec1417cf428434ed4f83aa31aeced2ae75e9d446811d736719b55c"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Place the metal and plastic stapler on the Gray colored mat.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "484fb521607ca646c1a295c2fad26fc7824e0240ea740cc20d75f8dbeba6799f",
+      "python_rng_sha256": "955481ce98b894cc9e1ed06377a0b80702d48d30b0665f414fc2fcf933daeb62"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Use the right arm to move the stapler with silver metal top to the Black mat",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "e77ddcf92c93a27c27cd2cf86c623d95ce391b7eabf93e142ca2b12e129c06ab",
+      "python_rng_sha256": "e50c6ef0fc3ccb05b4d751b554500efe7d6f14751cd76f175493eea22b30879a"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Place the stapler with white loading section on the Magenta colored mat.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "f9c9c3d03287440a24580c8e8c84cc3bde4e54178a04883ca969a060a5c95634",
+      "python_rng_sha256": "dcfcbdf19bfec5133ca493f0342911e7e88776dc47204e1425415b12edc9c203"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Use the right arm to move the small hand-sized stapler to Magenta mat",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "a2ac7b4941fbedb7543aa5a079cec035b3464c9f2a38d33cdc1197ac411a5c5e",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Place the small stapler with simple design on the Green colored mat.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "6be3a371ffae96973223499ec129dbb34b6fda8470a986a900a136f008b544c0",
+      "python_rng_sha256": "06643c829fbf67d57a07b751ae2b069eec0a93542199602b2a6cc231a201195a"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Place the red plastic stapler on the Black colored mat.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "141a81ce712be0be8df001425a0ca646d5076c9f1f1f6192d2ee91be9d05c053",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Place the stapler with white loading section on the Magenta colored mat.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "65cb5c96b6b928eba84cffda5bcccd9c8311dbfa3fcdb7b2266373e6852048ac",
+      "python_rng_sha256": "8c19465fe00985d649d070e27b15da480d178e6fe0b771c0fcf706e313971396"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Use the right arm to move the small stapler with simple design to Gray mat",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "26b9836f81f0b179f824236f82afb253204c84e58799e6aa69dddfbd1d7b06f0",
+      "python_rng_sha256": "458d0e567e64b0df97562514d5ab8f21527825b973fe837244a3f84103bfb939"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Use the right arm to move the blue and white stapler to Red mat.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "7bb8d6b4f9291235a92f8c9b41fe224feeb188af3a1ecc7449cfbb20efbe18e3",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Use the right arm to move the white stapler to Gray mat.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "d4b151eddc79981b3d4bdfc4f599b975a2ff896fa55d2bfe9972b829fedc7d4b",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Use the left arm to move the compact stapler to Magenta mat.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "8d2d533f6e8b9398e34ea53084ed8644727e62fd907226db1669344bd408ea02",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Move the blue stapler with smooth finish to the Red mat",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "0f8ddb50db44efde43ffcd09055b2a012e2726b6b8882e6ff03525489d15931a",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Place the white stapler with metal tray on the Magenta mat",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "d5b489bc09ef0fa7b438ebc23f76641dcda44f6e8aac8268273ab7566dd8ea4d",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Grab the blue stapler with smooth finish and set it on Red mat",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "8db5fe972b2cb1503278155d02668f5859a367c165b60e808bec25dbe575e00a",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    }
+  ]
+}

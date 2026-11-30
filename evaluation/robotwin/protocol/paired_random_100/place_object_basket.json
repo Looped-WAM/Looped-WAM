@@ -1,0 +1,805 @@
+{
+  "task": "place_object_basket",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Use one arm to grab the toycar with rounded edges, place it in the basket with rounded edges.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "72bdc84e8d8d209ceeca6cdc21a6dc930b6749f88ac6bcdc1255f2c24460943a",
+      "python_rng_sha256": "0b6c0cb3cfdcc94342120f9d76677b2fb2256d35854fd7ba88a12d26523530c8"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Grab the plastic toycar with four spinning wheels, put it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "6107fbb4c2b1f0e29a575c30559169ca18c1f772da3a7b118a8b3094a3aa1648",
+      "python_rng_sha256": "c6c1a86581f2c3a92e06dad8bc4b689f8a8b048de4db25e96865f62c14312db4"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Use one arm to grab the blue toycar, place it in the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "fe6cb6c547f1dc2922c44f8d7290e43ba42133cbde313de02344e35fe55bfbde",
+      "python_rng_sha256": "b20638dbab7b4233adfda24b333115cfb3dcde7659e4854beadc39a40bec8ab0"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Pick up the toycar with rounded body, place it in the basket with rounded edges, move the basket with rounded edges.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "9c3a97fd2dc9a13bf458107311d42c0ee078a7d74b14a39cdcf1384825ca30a6",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Grab the tiny pink car with four wheels and put it in the basket with rounded edges.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "ff9c2bca878644d78564434a20108452e737c887c97d010b014fa94ea99b94f7",
+      "python_rng_sha256": "8f7fc22c1aa3a4ecf02d496020c38de91e805ede4acb4c9e5a45c5891ccb685e"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Pick up the toycar with rounded body, place it in the basket with rounded edges, move the basket with rounded edges.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "9c5e1b5758dd5bc9c5b928faba1df7d0d7adeed365fe785621ec7a016a4ef157",
+      "python_rng_sha256": "9eb2a4a3edb70b9832381504e3fd53b410e92d6d299e8cdddbe99a9b22aac3a7"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Grab the hard black box for card deck and put it into the oval basket with medium storage space.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "06d7e0223c1bed38761e64d34be0ae828bf28f67e0d2a110c9d5f0ed6f4ade3e",
+      "python_rng_sha256": "d51687158494672a6d5dfa050c67a2a617db4b2585998b2c61dabc421011e40d"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the rectangular playingcards pack and put it in the oval basket with medium storage space.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "94955cd492e4c43fef8f835aaf83ee89ad86c51b5d23c340c5fca50f3345c5af",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Use one arm to grab the rectangular playingcards case with patterns, place it in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "1a689bfebed5829e972c6e77f64a9e2effe43b6c59ad82910504d60eec5dd23e",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Grab the small box for playingcards and put it in the basket with rounded edges.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "f631d6d5bea1ef746adbadda670a0f3a981ef5f0cfb1a11de3cbc6c041840ad1",
+      "python_rng_sha256": "94b8229972aa3c2e6c47438f069fa07647db215a1636f2a11609f3ce11e9f0eb"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Grab the playable toycar with rolling wheels and place into the medium basket with smooth texture.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "2ae27a99c5b57b1fe1a18e25bed6798b9f13665e8d0decafea892472a35e9b87",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the plastic teal car with wheels, put it in the medium-sized basket with perforated texture, move the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "120bd9ffed7d1587ad7a93f51ae2f19d7e734ae66ee3a33639b4283422ca2799",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Grab the rectangular playingcards pack and put it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "1635e45e84262dd78a11f469e561edf6b2925ee99f687ac55c02760af591adb8",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the toycar with rounded edges and place into the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "7404f534a690e07e0afed5adbd20afbe63354e7a11d94222d6ceca610957cdf1",
+      "python_rng_sha256": "93fecbdb4f0a5f1a752811bf92edd55f1fb314a21d72b4f8eacb2d0bcbe9d047"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the rectangular red playingcards holder and put it in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "5e64a70e16299d9898da9e2076d58ddc06649a277fe94866c8656a28c94d1a6b",
+      "python_rng_sha256": "b13f9593e47853aaf81bb9f7a1cd0d68b25af9635499a3c9f5c53ac513633da4"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Grab the plastic toycar with four spinning wheels and put it into the basket with rounded edges.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "0e1bf72d38135b87c54312abeaa9b90505c481ef11773c392f06cb8add1c3fa9",
+      "python_rng_sha256": "af01fcd9f3b149361965fe04afedba44fccba8ab0ef2266af3f9a9bc8024ebb6"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Grab the rectangular red playingcards holder and place into the basket with rounded edges.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "955caa2ea7ee3d6fb52e3f18763fb146902be350e330317675b77d9781b6e23d",
+      "python_rng_sha256": "b5fad931fc1c4e6eae40c96595594df82949efb6064300d12aa30402fab5dbda"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the playable toycar with rolling wheels and place into the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "17f0b1a403a145ab88b7713cfc873747e8a0f205d2278655697fc0331377eeb2",
+      "python_rng_sha256": "1bb522b761c482dcdc12942e3c4648963cf8f6af837a45f5ad4a33e8580683fc"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Place the black box with smooth surface in the basket with rounded edges and move it.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "a151e51a0c857e90c74d3d1ef796bd3340f104842d2147203b6bc2bee7db861a",
+      "python_rng_sha256": "fe88eab023152c424e5a13211fb0f33e27269ccceac2daf70188ff8df465ae4b"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Grab the gray base toycar and place into the medium basket with smooth texture.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "4d6cfe8a9069c88fcc18062eec5d6fbc05eec0c52e4cb7ad28858124b7d87acb",
+      "python_rng_sha256": "54757509b92a867abd37c06b90eae844899a5e131142f7e61ae0284ec81d9a44"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Pick up the small box for playingcards and drop in the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "3d67077158033b9ea69e06039fba5c2ed482de2e14c1e5dc6509b3e13f69ca62",
+      "python_rng_sha256": "fb4bbbf040dd6b83d79c190650d82205a9b0d92a5338df243e64cfabbdc25625"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick up the blue toycar with yellow buttons, place it in the medium-sized basket with perforated texture, move the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "a4c17a91392ac6da6c28ad14839639079d53117a3e0d70253f7a3e39185d0d90",
+      "python_rng_sha256": "7398b6a5ee9ea7249a1bda972636dd91fbeac71ff65a065faca3faaab16b57f7"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Use one arm to grab the small box for playingcards, place it in the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "c3ee09f6eb154119b9ad6c3fbb83a18070fdca760417cdf3c663c50d0ba0b1d2",
+      "python_rng_sha256": "c046acf3e4fb06b9214fcb320ae89a88e5497eaad22ef064349cd00e7c29a3e7"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Move the plastic toycar to the oval basket with medium storage space, then shift the oval basket with medium storage space.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "1c5c4a3066bf3a3cc63cedfcad8da873bae242cc14338feb59e6151f437abe02",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Move the hard black box for card deck to the basket with rounded edges, then shift the basket with rounded edges.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "f9cae239877b55e7b234d86043df414000eaa3d672ef98c17ebc90e7b549c4f1",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Use one arm to grab the gold text on playing cards box, place it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "edc568249d2468ff8aa288da29ddabf51dcd8238985c30b7b83ab01e520a6044",
+      "python_rng_sha256": "456df895db4269cc150506ee544a6c5c5bb2b333c2c57c8d56336b859bffd995"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Grab the rectangular playingcards pack and put it into the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "08e882b2ef2bd8100f2932d39c75e769775806ab07b5e92e76b4b084ea6d7974",
+      "python_rng_sha256": "cb8fe55e96c423b5ecec13714a7dfae29aef755317e750e011dee813640ea546"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Grab the small packet of playingcards and place into the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "83f3a2df88e1a4e180ada9bdf1d3a122080a6e0595d81f59bd09270c81083400",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Pick up the small box for playingcards and drop in the oval basket with medium storage space.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "ca7088e99904bb81874641436ba0b746a447c4bea9249013076a57a1e6662f9a",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Pick up the gold text on playing cards box, place it in the medium-sized basket with perforated texture, move the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "fc29ae2b89c5e4838fcae133f02bd79ad40f7c2c00180e5d7704178113df891e",
+      "python_rng_sha256": "bbcbc10e0188cefc07696966f10a0741ef99c62300a93d3d8ab0c9bf6a94e2ea"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the blue toycar with yellow buttons and put it into the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "362c66a070d825b9f7eb921a144ffada26e65590e28c029fe97d7507eb37820a",
+      "python_rng_sha256": "a53b7e14294dac52968145cec3beb9fce4b9d3df13840392876a4c9ed74b556f"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Pick up the compact toycar with rotating wheels and drop in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "0a70d8c8ec4b0e298d3117eca4d56e2ca47e3e26d1cdf837c6be21771f3dc209",
+      "python_rng_sha256": "30a264e501ca0378f374278298f642c753785cb9fdd1a6222e9a233ec1b099de"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Pick up the bright green toycar, place it in the medium-sized basket with perforated texture, move the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "c80ff1f9daa835ade4db70c1d87923317b9c532579a4615083ff1949893c9567",
+      "python_rng_sha256": "9bdfc36e7cb344ffe2a5f529e65beacc582e8c4c5c603bf96401061a4462b3b7"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Use one arm to grab the small packet of playingcards, place it in the basket with rounded edges.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "ef2aa14953cc14079d9573caa9609e300cc60be2a44ff439d94bb6138f56cdb9",
+      "python_rng_sha256": "84dc67b5325d0dfc68c8f153e0c3aa98a4b36898c082a0b3c38e96ae000b5743"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the pink toycar with white bumper, put it in the oval basket with medium storage space, move the oval basket with medium storage space.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "0d0af172465501b878256009871b3f4eb34cc97bd582141dd6c66dad1a590cba",
+      "python_rng_sha256": "e85f8411060d35b47c11e5f1a87e5c61a50a527cb254dafdf3d784ccee749bbe"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Grab the rectangular playingcards case with patterns, put it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "d01aa7b05949930609a5f11023e2678e53aacc04198ace2d2e4bbe22e36491d0",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Use one arm to grab the plastic toycar, place it in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "35fc56dbeca18c88bd3fec30e08435c26e443b34fb83129ad39fbd55e55e68d4",
+      "python_rng_sha256": "8767d2c4fc87fc348dae17404aa3c172f2bf94e88074cd3de503163204bbdd7c"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Pick up the rectangular playingcards case with patterns, place it in the basket with rounded edges, move the basket with rounded edges.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "fdc614671381e7932f600c243681bac9990f0285dc5996515eaee25e6bed51a4",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Use one arm to grab the plastic toycar, place it in the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "0de1c88e57ca610a31b67986005016bc791e46f43dd2fd2bcf5dd22775a21854",
+      "python_rng_sha256": "94f1303b240627526787f28aa799e3ea351397408c98504b26054c615e63dce3"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Pick up the tiny pink car with four wheels, place it in the oval basket with medium storage space, move the oval basket with medium storage space.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "93e3f4809dff43ec04e4d25562fdeee18d5b369091b4abefd05b612f7fea0db0",
+      "python_rng_sha256": "ac96cc534bc0e515334c30c1f8804f29f237d1b00e3359774429f1f6c689f78c"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Place the hard black box for card deck in the medium-sized basket with perforated texture and move it.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "4d741b63661fe032d8adcb9ecb1161027c6662bbbc51c08b02ad1f9455d37713",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the rectangular playingcards pack, put it in the oval basket with medium storage space, move the oval basket with medium storage space.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "354cc039122a7e8e6231a3c2d34ae5ee81329425d6050bd8c49b694b6c982451",
+      "python_rng_sha256": "5ea5987aa9d6cd84d34471fed526e95a44786c07b86757ff8783fba496b6e7f7"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Place the rectangular playingcards case with patterns in the yellow rectangular basket with dual grips and move it.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "09e874502faad785ecddd9ad8978acc0b24b2bb94a50617927ea266185a4b5b1",
+      "python_rng_sha256": "f62ab4d3c0148056117b42b745c0b480e0e1958c2c084647b9e4bf9c20d17b87"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Grab the pink toycar with white bumper and put it into the oval basket with medium storage space.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "93807109ed9f23aaa5271120a8283ff5c901624b083353868d64b596d600ae7e",
+      "python_rng_sha256": "b301bb008a6e48ebd84cfcd458a1f1a8c0443577e253ab1c4f8cf516f46a8d13"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Pick up the pink toycar with white bumper and drop in the medium basket with smooth texture.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "1f6f65ab617ca79e94d884d490dc5d08e946fef37efae963d42f86d6d2fdf043",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Move the gold text on playing cards box to the medium-sized basket with perforated texture, then shift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "74640d75bc04861a81a74b9b5925da3debf6f81e1ff933f396c1ddd080a9997b",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the small box for playingcards, put it in the oval basket with medium storage space, move the oval basket with medium storage space.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "974ad6f83847e74ffa70fc7fae9e93b78dcf9626bccc68f4b98660269a2eae21",
+      "python_rng_sha256": "d2503c2a49e01475758239ec9a5f6c39c8a1571ac7c69b0f0c4f6bc31254ff97"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Grab the black box with smooth surface and place into the oval basket with medium storage space.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "db6feef0d5085c7d16f884c1b7f3ccacc3f61456daaa2d4f1e51ef5629df963b",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Place the plastic toycar in the basket with rounded edges and move it.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "a6b6b4ac81d440ec6cdf88106d6f609d7c23b905aeb6647f6d3768910ed07dde",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Pick up the rectangular red playingcards holder and drop in the oval basket with medium storage space.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "b554d02b3f04781ad2d9698876d7405ec84f2912080561ffc556cb77de5207c2",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Grab the gold text on playing cards box and put it into the basket with rounded edges.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "53550cc677e12699b55be1e9b7483df1a3ce3c21f0b30ffcc011fa91b4bf2b87",
+      "python_rng_sha256": "1af30298d4a22173efc30cd8c42a988aa7ba170414e032af5d72daac5126979a"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pick up the gold text on playing cards box, place it in the basket with rounded edges, move the basket with rounded edges.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "87faf574a84426d7a911fc2ab2ba8da4fdc41692eb107a3d8b57056dfbf305c3",
+      "python_rng_sha256": "05db9f408285d022b12a3f1597e20bd86c35956b34aa46a83e87e700a8b01a91"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Grab the rectangular playingcards pack, put it in the basket with rounded edges, move the basket with rounded edges.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "a337342080b3ced3f9d7cd76b9d18b40572611e1c97e47bc7410830919359e49",
+      "python_rng_sha256": "048933a4ce2b72a1688def05b2c2984497dd5199b157feb536044bc0ca56d6e6"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Grab the rectangular playingcards case with patterns and put it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "6731d79e5dd9de1ead0ba3111e90b934164d09c3baa69f7844c0bb4ab22654c6",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Place the plastic toycar with four spinning wheels in the yellow rectangular basket with dual grips and move it.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "700a79b6cc2fb5ad3a91f0c3ae9874a3ebfc739877546f20a7964e8cd2e09e88",
+      "python_rng_sha256": "4b48ae8b470187d970dfb58daed92775345f9f7570b7f01e3a5ac646d20a5877"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Grab the plastic toycar with four spinning wheels, put it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "36109e091c17734d01b60910ff305d6950f0b0c21d922d8c76e5c9f5e6718cd6",
+      "python_rng_sha256": "21222e2f12ea3167f023131b07e2fc29822b0472ddd4db8f0a79ff79203b068d"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Move the rectangular playingcards pack to the oval basket with medium storage space, then shift the oval basket with medium storage space.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "3c338e194ca254c02c0da979ed7eb0fdc5503474de9f3b54fe8e37c0b28d8fe2",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Grab the rectangular playingcards pack and put it into the basket with rounded edges.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "7ecd9720a13eaf582f2a8d08f7ca2e8b0a59a2d7da071b98a499e8f2fd5d95c6",
+      "python_rng_sha256": "22db61961e3373fbefdf3f669a3cac07c2acb21feee5105ec0fa61dca22833e8"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Place the rectangular playingcards pack in the medium basket with smooth texture and move it.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "8eca730454740904d4087e7adb97be610ae6dbf556a771239b7601341d40cf3f",
+      "python_rng_sha256": "689dc53074e46038a81c27d7e0638303586641f0518c716bf34734f6a09f0902"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Grab the blue toycar with yellow buttons and put it into the medium basket with smooth texture.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "35c3b67d3ceca94205b2ab96d9e90fe5adab2c52e42bcac7aeec7b8f771d4bfa",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Use one arm to grab the gray base toycar, place it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "aec8d6138bd5993676dddfc240f3a91d2caea7a5e71c4082b1610c59f424abe8",
+      "python_rng_sha256": "94e025a9d509238414d6ab261af8b90373c2701523b117c89bd60f4184a670a5"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Pick up the toycar with rounded edges, place it in the medium basket with smooth texture, move the medium basket with smooth texture.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "f76cc2a82aadaf80c1738f5c56277711a1fe537fd76ad749366dfa86f1bb6e8e",
+      "python_rng_sha256": "53da19bcbec1047ee101d86f93409fae709c383491e643ee3bc670d1af86063c"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Use one arm to grab the teal toycar, place it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "1773e360c727477a32f98ff1c245fcd9b4f23a999d092fc00ba6cd7946e3538c",
+      "python_rng_sha256": "79d27151029f9d2dacfb60ca81970fa373a454f3278e5d79ec3ec9babd2c26e2"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Grab the rectangular playingcards case with patterns, put it in the yellow rectangular basket with dual grips, move the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "b00f2c604d3bcf44f33ff7d0bba8a1a68adc67c3e46cf654fafa02124088368a",
+      "python_rng_sha256": "ae05f89d721cbadff5841443bd435a9bbbcc80cd4e3665a0900a1d7667f34530"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Move the plastic toycar to the oval basket with medium storage space, then shift the oval basket with medium storage space.",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "a4d128257d87807481c7a8244484efb48e8b784ac66f959223f5251a2c840163",
+      "python_rng_sha256": "d9250ddaf937997191210799ac3992f149dc46294848d6ec54fc34b958a8d1b4"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Grab the bright green toycar, put it in the yellow rectangular basket with dual grips, move the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "a887dd2dcdc1d9554ccc48d2962e8210cd7c7fc3115713201b125a50ecc6d468",
+      "python_rng_sha256": "6aaab4a725924fb10172f9f6a8bc03d5dc4eff9781fb00f7c636ed8ddd019bd3"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Grab the playingcards with red packaging and put it in the oval basket with medium storage space.",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "9dcb167d6122f0b7f5b15e745902da237382519b970ab24d2d16457e5679abf0",
+      "python_rng_sha256": "f94298a304ed870c33cab7ed027a8820d36d943ef8b821195d2a63cb129b77f5"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Pick up the teal toycar and drop in the medium basket with smooth texture.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "890d9fdc0e3ab12da3ed41d736883709403cea5f09da3092c867ca0e021e58e9",
+      "python_rng_sha256": "ea1a03d8d2904cc9ed3d060279513404ab395754f8011121c7e3bce3479bf8ec"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Pick up the rectangular red playingcards holder, place it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "7fc7ebd947242f584da40ba4baf320fbd45043dcddb3f62c074235c63c5b4f36",
+      "python_rng_sha256": "0343297ee1df3e17e7050756c29733c57ab4834a0f2ecba07cf3d18999ffe79a"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Grab the compact toycar with rotating wheels and put it into the basket with rounded edges.",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "7a03d6b67a7ae36d59352123cc53d4528a029015d664aaa1885d5e72a8816513",
+      "python_rng_sha256": "0b7599e3320911687b8c280d1b201469fea10322b20ef585665c63a75a7b3ece"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Grab the playable toycar with rolling wheels and place into the yellow basket with open slots.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "5cf5aefd88fe53659fb83054468b56ba0df11125cb255e014408b6c83a527a4f",
+      "python_rng_sha256": "03d1b77deb6ed1a10a3e7d2c07d620a8e420a5af3e2a255515ac745aa40aa0a2"
+    },
+    {
+      "scene_seed": 4300137,
+      "instruction": "Grab the small packet of playingcards, put it in the medium basket with smooth texture, move the medium basket with smooth texture.",
+      "torch_rng_sha256": "b8796f9d16ba9ee8262d0d84cd7bb81c489fe9a8ff67de77a0e1917fa802d6da",
+      "cuda_rng_sha256": "af3f7063802308f05fe5d3f8e482ef50c55a915c23258b3999786ae7c33badef",
+      "numpy_rng_sha256": "8d69f33c41df9b4b456eb56eb44085567ba19de49ff2ce19b663c23d8d089b71",
+      "python_rng_sha256": "111628974bdb45aa1c3b8773fdf2b48ff2b0b68f71a4b31d6fb73f72f295e2eb"
+    },
+    {
+      "scene_seed": 4300140,
+      "instruction": "Grab the rectangular playingcards case with patterns and put it in the basket with rounded edges.",
+      "torch_rng_sha256": "08e62c895a5228ed6235c0a0e513b95ba40315f236812abf0ddcab53ab64a0a9",
+      "cuda_rng_sha256": "dc983b701a18e6024849f363be7c2362fdf477daa2bc5dcaca5e6c5a7ec94176",
+      "numpy_rng_sha256": "1d37b147db0cb0976fff147c95d13cbd72db53b6f1d7c9fa2dcba6d8af938fc4",
+      "python_rng_sha256": "e8236d5e3ab17e3efa0d7bd01891bf8c4a4136537e9920c6a8e36f0f41a6bd14"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Grab the playingcards with red packaging and put it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "1889db412f0047920b3e692d883ae89691fbcbac03ce6571a2a4995caf00db6c",
+      "python_rng_sha256": "b6d371b1830567cde0a4ceabbcbfbe5eb34dc182da904e976b55d7939d2867ae"
+    },
+    {
+      "scene_seed": 4300143,
+      "instruction": "Move the plastic toycar to the medium basket with smooth texture, then shift the medium basket with smooth texture.",
+      "torch_rng_sha256": "5ec9621e19047af235d34a976eec492288b1bff77a4de78df29813dd94234dc5",
+      "cuda_rng_sha256": "42b78f37d506b508c2d2c8deaa5e085bed012e6dc151168cc3786157d4a6da4c",
+      "numpy_rng_sha256": "8237325bc564eeca33bc61f9fd24170e3690c5411fdc8e7202be6514ee8ec555",
+      "python_rng_sha256": "953b67d550813862ec6ed48d8b8ff609f027d65f7a76260efe1e2134fcdfdc36"
+    },
+    {
+      "scene_seed": 4300144,
+      "instruction": "Use one arm to grab the black box with smooth surface, place it in the basket with rounded edges.",
+      "torch_rng_sha256": "9a2a33255d1b66c67beea6513b027f47f46705cc24903915815cbb23626ef8e4",
+      "cuda_rng_sha256": "07df066dbad49eb1d1c5d87caf26b5e596bb85f508998a5090374ba977a45847",
+      "numpy_rng_sha256": "e2a843e79616d35202b507497b6df96062330664d372e7f3d92487f1ff39f19a",
+      "python_rng_sha256": "8ad2b88440589f2d117abeca4ea7bc6d0006bb28b33c6c0879b02c3ee9a82e11"
+    },
+    {
+      "scene_seed": 4300145,
+      "instruction": "Move the playable toycar with rolling wheels to the medium-sized basket with perforated texture, then shift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "b683e66766a9b5d4dea0d31730d6673534b8b5ec3d19136efd1198d03ebadbc7",
+      "cuda_rng_sha256": "fef39e2d88abfff6e14b4581cc68cc2ed94c87872b83aae49f9c1cb74fccbf5b",
+      "numpy_rng_sha256": "0aa0a016370a6765c040a7a93a3ee88d7a1cfc525c766f122ce0ad6fc6cb5e1e",
+      "python_rng_sha256": "df1485f58dfb468e8a3d0350455ce520cbee59ea1783aa8b29a2460ad8920639"
+    },
+    {
+      "scene_seed": 4300146,
+      "instruction": "Grab the toycar with rounded edges and put it in the oval basket with medium storage space.",
+      "torch_rng_sha256": "9029b573f59fdb7bb0eff3637836e57d82ab7671961ada6c575e51fa25e5343b",
+      "cuda_rng_sha256": "5e74c832057e7098935f77d59092c9bd50ac28e13615f0e0b81a08c4b650b6de",
+      "numpy_rng_sha256": "5907109593f491ea42eead26c93f957d486b4523f7934a84e3dd3949505dec64",
+      "python_rng_sha256": "e4a53caa204e35c4a80f0d2768e1acd4cfc1711b555e22321ed79f242dbd736d"
+    },
+    {
+      "scene_seed": 4300148,
+      "instruction": "Place the blue toycar in the yellow rectangular basket with dual grips and move it.",
+      "torch_rng_sha256": "c6e2e370b9e81d9e1f1c9955a89f3317d772bb80033c16e178f3d2ac6d48e007",
+      "cuda_rng_sha256": "744b180f6074ae53be1515a9762514a7924985233a04f65e095d8f5c1a28ee3d",
+      "numpy_rng_sha256": "749bb8825afe81323e660d862310efbc4b03e1b37d0bb75356afc52a3bf40030",
+      "python_rng_sha256": "8a01204aa8ab16d070dcadec78cbc98744ff9a972f0458a274b5da191b2fe4f0"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Move the toycar with rounded body to the yellow basket with open slots, then shift the yellow basket with open slots.",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "ef95a66508b4cfb6b2b787eef31d16b07ae74853b0b68097e879299b5135c333",
+      "python_rng_sha256": "7ff5b002d52e88475e072f175f44ee517f4677c1074397a0efebfbfec14b4c9b"
+    },
+    {
+      "scene_seed": 4300150,
+      "instruction": "Pick up the playingcards with red packaging and drop in the basket with rounded edges.",
+      "torch_rng_sha256": "94d6754195ce8eb8f4d70abe0b25b734004ae099ca28405446724b1fda828517",
+      "cuda_rng_sha256": "246b4c619ff8b572a14120a278a646b34049b11f3dfda8e37dabd673f3a784de",
+      "numpy_rng_sha256": "a5efaf5fcd5abeba1938ac7e21c6f9c2f8cc6defd5cfde89cdb6d46b93e0cca6",
+      "python_rng_sha256": "0161641c37bb55f69f165e3c7683da4fa938c4d11e99438ddc4e2efa74afef1b"
+    },
+    {
+      "scene_seed": 4300151,
+      "instruction": "Grab the blue toycar and place into the yellow basket with open slots.",
+      "torch_rng_sha256": "2e540270b4c2b393809c21f6383a154d376359ef0a01341852254a443d017ba4",
+      "cuda_rng_sha256": "5b35e0e29af8aa942e30509300f7c3d6833860d6c185e5f64c5aae857a4840f7",
+      "numpy_rng_sha256": "cebe226a6291579db6645161b0140b47e0604221193b53e9c380217d9553780c",
+      "python_rng_sha256": "246fd8c34e35e5a9f6683f11fc612b07cc190418d684291de04f6a01c7d61e6c"
+    },
+    {
+      "scene_seed": 4300154,
+      "instruction": "Grab the toycar with rounded body and place into the basket with rounded edges.",
+      "torch_rng_sha256": "80037ca12ed9b7d866016ada5a8af9f15e7d6fbe48a1ce63fdb8a8ecf1810318",
+      "cuda_rng_sha256": "9435b921fd44a9e63f23beb4cdcb9ffd43521bdc49138f7aef17facb02f9a334",
+      "numpy_rng_sha256": "be7a11bc0da5269dfeae89e3c324f8420066ebc945e8662165e3fe38f28fc42c",
+      "python_rng_sha256": "71f0169d843db96d36a2e5f5f690b0ac4ace41807a21852d343d6f8ae0150f24"
+    },
+    {
+      "scene_seed": 4300155,
+      "instruction": "Pick up the plastic toycar with four spinning wheels, place it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "9b9465f4f93b24f368d9bf3b5d92bffa1b1513ee72450ecfa5eba0a301f1b807",
+      "cuda_rng_sha256": "fdc8cfa3fae7379e21217997b236989c61239b9b411461597bf94ef9b8a3afb0",
+      "numpy_rng_sha256": "b62bcd70a66126ab8334c6322c02fc85e642619d3c8848b4931e18261360c4e1",
+      "python_rng_sha256": "906cfa28776617bb533245beb0fff2d19ba662a7e4e9b11d6a20ebde3022d906"
+    },
+    {
+      "scene_seed": 4300157,
+      "instruction": "Grab the rectangular red playingcards holder, put it in the yellow rectangular basket with dual grips, move the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "56f4d05a99060955f891b3db3cbae774c64f9d9f399b60e863ea1c5f56c9fd29",
+      "cuda_rng_sha256": "346a34a0e11d40c3862a23ccd96529ec10c0faf1b88bbf96ed858b2891af3d9f",
+      "numpy_rng_sha256": "5bfa79c9d859e73d7a13da014b5a3c0566e898d0063ec32e9fb3899bdba35c52",
+      "python_rng_sha256": "3d7983187a56d74cec3af969f7f370cf9af5a12ac758c96113dc1c44c97bc84f"
+    },
+    {
+      "scene_seed": 4300161,
+      "instruction": "Use one arm to grab the small packet of playingcards, place it in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "451d3bde33fe8922892f39895d6f9e6d4fdb1325f69975315fdc1511e750bbde",
+      "cuda_rng_sha256": "3e1bb84a7583a121305784551b7366ef11da5fed4546e07218a8fa94332bc85c",
+      "numpy_rng_sha256": "83e44f01eb4e5e9bab7453464816daeffcade561861c16289bb68b7edf828f9f",
+      "python_rng_sha256": "8c2845c431ded3d0c068b9f01f205cd8cb0ba88d0515e474d17b0e40c60977bc"
+    },
+    {
+      "scene_seed": 4300163,
+      "instruction": "Grab the small packet of playingcards, put it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "88581f8208e973468a22a4312f10958c3de591b5e662b53cabeaa7cf4c15eaf5",
+      "cuda_rng_sha256": "34737737137a6a891641881b189f41ae53d56005dea700ca70b5ea60ba2ba010",
+      "numpy_rng_sha256": "a79d47a813d387645b5a6b2a16012ba316d151bfaa603d91a20f5f9c1888b7e0",
+      "python_rng_sha256": "54d07ea38f1d1a7a6d3987c754de64f53727d43a223796ebe1eaa04951c3ae99"
+    },
+    {
+      "scene_seed": 4300168,
+      "instruction": "Pick up the toycar with orange wheels and drop in the oval basket with medium storage space.",
+      "torch_rng_sha256": "8fc4545d7906fbf7de0b562466f976a80dae774952f9a537e25be353dd0ec687",
+      "cuda_rng_sha256": "3a6e794842f5a2b5caae08d30db841b1a7f4eaff7f65409e2a02aee06e27345b",
+      "numpy_rng_sha256": "c4085741652c5255d128603c638461e3c0012c8beeed22ca52fce6004dc975a8",
+      "python_rng_sha256": "c7a3c1c19a95c39d66048514149db8d684c1f096e53aad66e29a02d12aa4cf99"
+    },
+    {
+      "scene_seed": 4300170,
+      "instruction": "Place the toycar with rounded edges in the medium-sized basket with perforated texture and move it.",
+      "torch_rng_sha256": "7c00874454c46af253bcc49a4a26b22d5c3a73ad1fa019178dfd5fc454ae89c0",
+      "cuda_rng_sha256": "ad11499474c6e447b6ea15e4cc97c3db7d01d4f2f61768bde8cd4c11a345ab51",
+      "numpy_rng_sha256": "26855c5639f062d5a2168e25627ee31fd2fceae2131ff6bd724ea386711c4507",
+      "python_rng_sha256": "37a27ae3de1d463d3ed22fc15b6622c70bac724cb8cd1f15dfb5e53dc8ad860f"
+    },
+    {
+      "scene_seed": 4300171,
+      "instruction": "Pick up the blue toycar and drop in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "c7ab150e1df58ef519aa832d88d1bae9a4f413a8e81dc17e61caf4f0fd912ff7",
+      "cuda_rng_sha256": "4096465a0d9526b1b4637fa4594f0103c63d1657bc43ea4c660efff52a53c85a",
+      "numpy_rng_sha256": "4e70afe6b4dadef25ef8ebffe1cc2e3c2bd496d4473b0aac3e64a99e03e9621f",
+      "python_rng_sha256": "b788d18522bacebabde22e38c8da7afe789908115a6d20362e3ded6cbc9326c3"
+    },
+    {
+      "scene_seed": 4300174,
+      "instruction": "Grab the gray base toycar and put it into the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "ace5602c8194ac4b54d27f1b1a97d6951f27c599a63c56efcb17ee1aeb38d1b2",
+      "cuda_rng_sha256": "9e98529db88fdbbc07c828b32f0678b24b90514557d1634e9e13bbc3305ce880",
+      "numpy_rng_sha256": "040f7103c9d7384695b3de6053c20eec9675ac7d2c97fc10a0e68abb18d6a3d8",
+      "python_rng_sha256": "0c90bcf34b5cffa211cab8ce761ed4ce05b9f95dc9d7db4dec1a2f083e4f2d7d"
+    },
+    {
+      "scene_seed": 4300175,
+      "instruction": "Use one arm to grab the gray base toycar, place it in the yellow basket with open slots.",
+      "torch_rng_sha256": "fa636e5b5b9ee5e36e10dead26434a3ceb2e461e331a81afa24b1a759d2b50ea",
+      "cuda_rng_sha256": "8cf057cae70ed9b15a810c871fb4933ed2990ccee1d0aee80de13f6881d32226",
+      "numpy_rng_sha256": "a63f0829bf9ce18dae614d490fd48c480337153f4b7a926b95bd184aec782892",
+      "python_rng_sha256": "54db497d80a8c4160a2b5efe435ef38acc64a484d5c0466d86adcdd526babbb4"
+    },
+    {
+      "scene_seed": 4300177,
+      "instruction": "Pick up the bright green toycar and drop in the yellow basket with open slots.",
+      "torch_rng_sha256": "1bf69713ea38bccd8847e5d921e3cd2eadbd2a04fd90482b65017674beba9603",
+      "cuda_rng_sha256": "6dca0f3182623ad4c81ef93427814e59cc31d9b920207e2fc288cf4e4a34b1b0",
+      "numpy_rng_sha256": "9c3a85ad136bfca641cce59551113d30ac22be02bdd95ae59b3c8a1f9bff0d37",
+      "python_rng_sha256": "68722c1be409047b9d0c0f89692bfc38750a86e81c323532138dc20af24abf8d"
+    },
+    {
+      "scene_seed": 4300179,
+      "instruction": "Use one arm to grab the compact toycar with rotating wheels, place it in the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "d8abfaefa61d2416622536a1cf95547f80616553efd8a05008c0b023fc9d5717",
+      "cuda_rng_sha256": "e14f4841179269f5e65bc97f3f1cd58f7fa480bd1d9e7a9b17b1b4c1dee3a238",
+      "numpy_rng_sha256": "459139df6805d5acca7df466ff38ad3e947a0bc18705f0c32a2f01e92a0e349a",
+      "python_rng_sha256": "e637876e93675d2f999305bc46bbb54383571e878b469c947b1e153e7acce47e"
+    },
+    {
+      "scene_seed": 4300184,
+      "instruction": "Use one arm to grab the small packet of playingcards, place it in the yellow basket with open slots.",
+      "torch_rng_sha256": "eae787e8f7c62d7276ec0cfa2f2f04c321db1814c49059a97ec71b6375216ed6",
+      "cuda_rng_sha256": "3e1493280be7e2a6bfaef58ffba9cd9025f4eddae40c6602cf5495f463a08f2b",
+      "numpy_rng_sha256": "21772a2cfce8a9f12bae4cea1ef93c183ab66d8b1c9f00831bc7b6e2248729b3",
+      "python_rng_sha256": "b329cbe27d15fcecb5332fdb3f3e78c3a12fce413cd8aae8c86aad74189b52a7"
+    },
+    {
+      "scene_seed": 4300185,
+      "instruction": "Pick up the rectangular red playingcards holder and drop in the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "c02073d17fab5827ec662531c8e10790384a4460e57fe9bf9994748bf54c7e30",
+      "cuda_rng_sha256": "cb02c5e98047825df20468dccb4bb5e6ea650ef57bdd5941e713ad744cf32cef",
+      "numpy_rng_sha256": "91b781634ef5c5402ca6b7a00f4c5b021a43e7a4aad1a79681be82701761c390",
+      "python_rng_sha256": "3e60bd1b9f9241eaf981cee19694ffe064353df6bc6e828e3e9868f79e626945"
+    },
+    {
+      "scene_seed": 4300186,
+      "instruction": "Grab the rectangular playingcards case with patterns and put it in the medium basket with smooth texture.",
+      "torch_rng_sha256": "648a39c4368d69709ae6475be18026a70f25ceeb2d9d37c9d6a4799e9f0ac4c2",
+      "cuda_rng_sha256": "aa82dfe27dcb68ded7d1bccccab4f423f0ea46e0ab6d9f821bac2ff833587b4e",
+      "numpy_rng_sha256": "271ec9b1dad0c000c14850eb01fb1d547775d05edd1e429d7ffbf97f1e1e82b5",
+      "python_rng_sha256": "d95214bc1d96781633dd089d10875b342225aa18e95398b4d3a1793cfac859c0"
+    },
+    {
+      "scene_seed": 4300187,
+      "instruction": "Grab the rectangular red playingcards holder, put it in the oval basket with medium storage space, move the oval basket with medium storage space.",
+      "torch_rng_sha256": "0bc4f9936849419e74461c759698248232a9a337566aa89409d9cc81526d7754",
+      "cuda_rng_sha256": "17ab63e7bf3f56e0f15033c57a0b390e55d8abead9382a456d1e1cde80f51a09",
+      "numpy_rng_sha256": "0594a73e806196f2eb56dbfda47bd72a197731e62ef83499b9446bdc7b88bf54",
+      "python_rng_sha256": "b271fd96d3f59ab74768168dee5066bedc3aed451cf5e511ca9f8756f3d2ab52"
+    },
+    {
+      "scene_seed": 4300190,
+      "instruction": "Use one arm to grab the rectangular red playingcards holder, place it in the basket with rounded edges.",
+      "torch_rng_sha256": "376dccd6b0c135ec3d121795e6da5f215a20aecedf03ab8e44494ac567f4633f",
+      "cuda_rng_sha256": "8a22fa310e711ff145942c69f5a26682b3f5723e75a8d29441eb67551e199842",
+      "numpy_rng_sha256": "2b5eb73f1e222c8d12048551864d10d1fa7af085f42faac5f9dd0bbcae7a314a",
+      "python_rng_sha256": "30c38559e1062c5c483fccee92227adb489e8c04c52faae7f246cb7432d5a276"
+    },
+    {
+      "scene_seed": 4300192,
+      "instruction": "Grab the toycar with rounded body, put it in the yellow basket with open slots, move the yellow basket with open slots.",
+      "torch_rng_sha256": "b874d48a62f9f515ad0e18ed202e2f9e5c3b915d584f079ae79766908fc834b1",
+      "cuda_rng_sha256": "b5bbe6d8d72ed384d9ba5ba9ac46e29d91590f36843d476063c782d238a430c2",
+      "numpy_rng_sha256": "7699dbf71f2998482109180448c93d44ca42cc98dfa29d03ba243b3c7b089070",
+      "python_rng_sha256": "0f5fe10ea2f4aee55c63c2653a51556dd61e7eef0ba5a23619ccd8eb6b7b61f9"
+    }
+  ]
+}

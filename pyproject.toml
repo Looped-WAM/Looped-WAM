@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "looped-wam"
+version = "0.1.0"
+description = "Official Looped-WAM implementation for two-stage training, adaptive inference, and benchmark evaluation"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+  "einops>=0.8,<0.9",
+  "pyyaml>=6,<7",
+  "safetensors>=0.5,<1",
+  "torch==2.7.1",
+]
+
+[project.optional-dependencies]
+distributed = ["deepspeed==0.18.5", "ninja>=1.11"]
+inference = [
+  "huggingface-hub>=0.29,<1",
+  "numpy==1.26.4",
+  "pillow>=10,<13",
+  "rich>=13,<15",
+  "scipy==1.15.3",
+  "sentencepiece>=0.2,<0.3",
+  "torchvision==0.22.1",
+  "transformers==4.49.0",
+]
+lerobot = ["av==15.1.0", "pyarrow>=18,<25"]
+oracle = ["av==15.1.0", "pyarrow>=18,<25"]
+libero-plus = [
+  "bddl==1.0.1",
+  "cloudpickle>=2,<4",
+  "easydict>=1.9,<2",
+  "gym==0.26.2",
+  "h5py>=3.10,<4",
+  "imageio>=2.37,<3",
+  "imageio-ffmpeg>=0.6,<1",
+  "matplotlib>=3.5,<4",
+  "mujoco==3.3.2",
+  "opencv-python-headless==4.11.0.86",
+  "robosuite==1.4.0",
+  "scikit-image==0.25.2",
+  "setuptools>=68,<81",
+  "termcolor>=2.5,<4",
+  "wand>=0.6,<1",
+]
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'", "sys_platform == 'darwin' and platform_machine == 'arm64'"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cu128", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.package-data]
+looped_wam = ["resources/*.json"]
+looped_wam_training = ["resources/*.json"]
+looped_wam_gate = ["resources/*.yaml"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["looped_wam", "looped_wam.*", "looped_wam_training*", "looped_wam_gate*"]

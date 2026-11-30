@@ -1,0 +1,805 @@
+{
+  "task": "put_bottles_dustbin",
+  "episodes": [
+    {
+      "scene_seed": 4300002,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the medium black bottle, placing each into the curved rectangular trash can.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "4242b67eeef4b7c101344ce8a719c929cbc24f682da68449985399e8a140875c",
+      "python_rng_sha256": "6e85e386d5aa9f1ed981afc11e6794658b7798aee490191530d1a695f99264cc"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Move the plastic bottle with two distinct parts, the bottle with ridges, and the medium black bottle into the curved rectangular trash can on the left of the table.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "f1f8cedba9c863365806992accad8fcbc227aae56b190cf547b53211927ecfbd",
+      "python_rng_sha256": "4802acfaae39ca5351967def22406b0ab11d7a007aa0aa3c6288f5cbdc49ce25"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, drop it into the smooth surface dustbin, then repeat for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "fce93ad443f3cae6757d2a7b2c69c4cd0ed834f562e68ccc8ac38db052527d4b",
+      "python_rng_sha256": "64f528c3e3fedbb0210f1db7a2dc26891a0edec00256ec5c50dbd717b496c2f2"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Pick the yellow bottle with elongated cylinder body, drop it into the simple black garbage bin, repeat for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "aa1ab489acea9015055d8bf1a685db40cce2ad370b49b0d1f17627fe11138b57",
+      "python_rng_sha256": "50a5f5236c24940f20b797cc5ec01fe3d59d5c9a9a04099859ac5f05e6a97051"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the medium black bottle and drop them into the curved rectangular trash can.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "6fa2abe8f40d96ca5d0bb3e0ab3c4a9d27b6f5a960e2492b0f7fae5a2af74bdd",
+      "python_rng_sha256": "0ff4f6b8252ff205ead9a4ca0ec9f30c2b4f010671dcab9292d9efb73a01fa4a"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and toss it into the simple black garbage bin; repeat for the bottle with ridges and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "af0db7dcb2edc398a98be75e6bfbfaa6abd4099ef498787d25829cc2ab663f73",
+      "python_rng_sha256": "4fa4592156e69249896c52e8d83ec96aae31449c2edcf845441464a18f04bf15"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Grab the yellow plastic bottle and place it in the simple black garbage bin, then do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "84f3ebbf19062b53af467b7455b37215797759e995bc3875ff29bc2037069bd9",
+      "python_rng_sha256": "9b2ac02bb8d8fd5ce9a04795bf1ba7021742571962cddbdca10caf75f7eff5a2"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Grab the yellow plastic bottle and place it in the curved rectangular trash can, then do the same for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "a3b285cbdd79779d37de3c9b3bb2e8142db26ed4028be196ca3f89c8436aa5e8",
+      "python_rng_sha256": "7e1fd4ef539f59797b8adb00f937901160d05d4af5f854d39808dff865dd903d"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Move the yellow plastic bottle, the bottle with blue highlights, and the medium black bottle into the smooth surface dustbin on the left of the table.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "20ee572f904cd8144465425e97dcdbe762f0291103e92417cd803557745daa92",
+      "python_rng_sha256": "aad147bc7e0dda3ebfaa093f71208a0f6c9b4147ce93ce5ba37d85be5da1a8a8"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Pick the yellow bottle with elongated cylinder body, drop it into the simple black garbage bin, repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "d25aba4bb2704cb6a53a74e0a59decc34c4a306da2d23d69c33e1e6482b0b845",
+      "python_rng_sha256": "e9e18434eae100deac628b324472a406bbe819b60616f5ec0bd80fa25bbc63d2"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, drop it into the simple black garbage bin, then repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "3e889f6c17dc4d2600df207c76c8aa8a92f79b3c0b6753ac3d49c5d298360636",
+      "python_rng_sha256": "aa0bc45cc9844d50bcd13318686e09ae173372a8a5e7c55a17a2453c3f5d74d6"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "708299c66a4edebc6c516e457b870ba1f5f5ee892acff946c06ffbb01c3982b8",
+      "python_rng_sha256": "cb724fac295b8d861108a165459060843a443646d1627de0d2edde6629d216db"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, drop it into the simple black garbage bin, then repeat for the bottle with blue highlights and the medium black bottle.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "0c7dcb97f073121baf4dce0b1ff3725aa332be7a230d1001447b9f893042ec6b",
+      "python_rng_sha256": "957069ba98af4e2bfcaa1462a3757e26dfc90c714b7658e684dbcd82bc6c58b6"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the plastic bottle, and the plastic bottle with ridges near bottom, placing each into the smooth surface dustbin.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "b1d4151384e24f3edd5ddeff49fa1f77227214700196c3f8bbea906dd14384ae",
+      "python_rng_sha256": "169ec9e065e814d0b784cb44efee0f2cc7af8d1b09e83746fecf6b01c7b8adcd"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Pick up the yellow plastic bottle, the bottle with blue highlights, and the medium black bottle one by one and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "e51aec1331496e506903bcfbd0d60ddc6365b169db49181ac062fe06b3b9b9ec",
+      "python_rng_sha256": "886da8d9b9693100460f4783673ffedc2b10a4943a860584cc5a9f25d70f2db7"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Pick up the plastic bottle with two distinct parts, drop it into the smooth surface dustbin, then repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "0c405e761a52fe2864f110cb43e63d3237698bfb650d2c2e377864c0ce4e6891",
+      "python_rng_sha256": "5cab972331a6684efce2f2c2f830c08c9dd771bf587e0aa492db8a6cb350965c"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Pick the plastic bottle with two distinct parts, drop it into the simple black garbage bin, repeat for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "4d050b156bd815fec049aeb6c9cc0b7127aa01419dde06420c393a4b5c53c625",
+      "python_rng_sha256": "93cff407485017a0a8de4eb3adbbada67f92c98ac41d5d455ddc8a7e22deeca1"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick up the plastic bottle with two distinct parts and toss it into the curved rectangular trash can; repeat for the bottle with ridges and the bottle with red screw cap.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "1270cda5d76a30f0fcaf5bf3a8318100e56f2bd2d6cb1ad8f818ccaafed7690f",
+      "python_rng_sha256": "13cd78955eac9bb6b17bf72723a5498f88628af45101d683b9506ed7ff701563"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Pick up the plastic bottle with two distinct parts and toss it into the simple black garbage bin; repeat for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "0f5cb94e6f5918c036a11fb4527b7d9e8b3ecf374163087a78c497e759b084a0",
+      "python_rng_sha256": "1d47801e25b4d5cadeda9ed5ca8add5fca7684218c2c3ba16217d1f762fa2b40"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the medium black bottle and drop them into the simple black garbage bin.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "d79f91c79732dd13416171eb02cd7a0ad0a14d33b4d7eb7f5b20c5c70dda2794",
+      "python_rng_sha256": "6617d63af1295a27d83c3f6e837534af2f8ecdfa33c93c62660426c735def13c"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and drop it into the curved rectangular trash can, do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "70cfe10a27106432cf953f7671b864bfabbe197265fdd9a69095564c32f36b6d",
+      "python_rng_sha256": "af22da785522704a68aee475b956fb0c4202f495ce86fa1f254f20deecc1552f"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Move the yellow bottle with elongated cylinder body, the plastic bottle, and the plastic bottle with ridges near bottom into the curved rectangular trash can on the left of the table.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "0706bf092c4ad4aecc241cf56509f1270042c08851258065fe905d841a1e298c",
+      "python_rng_sha256": "ed0e2ab3b59ac8ce5a3d75dc30597db973e7bb9708dabd8f83aec352e44f0cb5"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap and drop them into the simple black garbage bin.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "ee246dcba52081a6aa459fac3bd22e6acda55a9d1b4ca38b1630e7a24de2734b",
+      "python_rng_sha256": "d6dd7653ce9d0ca60fff754b4c0cf6185d5c3a092296b3967a257f29efffeafb"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "6c40e2754edd5e9808b8e0f45163d9fceaaab927d29a885c60fe3db300568897",
+      "python_rng_sha256": "51e73cc431a5b6b565a0495cde6a15f702072314413c1f6db06d8e3bda53af0e"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick up the plastic bottle with two distinct parts and toss it into the curved rectangular trash can; repeat for the plastic bottle and the medium black bottle.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "26495b0e89b170a9e2ea183efb6256c483d15676071c53e0f1add499fa8a12ae",
+      "python_rng_sha256": "66007bae8762d1fa8bc03c8e0f8af70454d2559f319089b2191d5aef1f5809ad"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, drop it into the smooth surface dustbin, then repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "0df65720eef25aa520ff718d1945d57985a93f837ad8f6216ea0f71e76dcda7b",
+      "python_rng_sha256": "47b49be5fc89c7f9e8822589a44cb3d621a51a9a2ad058c33d58421d6c413073"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Pick up the yellow plastic bottle, the plastic bottle, and the bottle with red screw cap one by one and drop them into the simple black garbage bin.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "ea9a45ff97be68ca880cecef83bc62e0113afb79b4f920f5023775fa74361a7b",
+      "python_rng_sha256": "f6b9df4c65cef06d79d771a1a47876322007d6dbeadf127e8fdc6dcf4449ff34"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick the yellow plastic bottle, drop it into the smooth surface dustbin, repeat for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "460339d62d5f40cb487e70db6f830b2cfea36c53d7605a850b45e24d36bc0bdc",
+      "python_rng_sha256": "98dd835d18cacb5d62238bbf9dc0a21df87cd2225b3f4a011dd1169ced1e5031"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Use arms to grab the yellow plastic bottle, the bottle with blue highlights, and the plastic bottle with ridges near bottom, placing each into the smooth surface dustbin.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "09c60d203a975dbd043c6bd0794ae18449bc876e18a06b411c87b77f21b69b38",
+      "python_rng_sha256": "850e71d463a5319da87d6f556b5fd6f7717fe92631d25f1b5ead6cb39da34d58"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Pick the yellow plastic bottle, drop it into the smooth surface dustbin, repeat for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "a8a21b524c0ccb7c29ac42397e05f5288b6211adf2658f7df916cf950cedd24e",
+      "python_rng_sha256": "043e24f2570f7455e9544e4a050727c08c013f0a6c847c1add6e2c49098e0848"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Use arms to grab the plastic bottle with two distinct parts, the bottle with ridges, and the bottle with red screw cap, placing each into the curved rectangular trash can.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "99aa4807b9bba9fa8a25a64686ccef5b6cf23915a27f8ac25775ae98a0a2238b",
+      "python_rng_sha256": "7b653c0478772fe895adccb1caa596acc57bab45af49f87b3ac01f19daf919e9"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Pick up the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, then repeat for the bottle with ridges and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "7090716833f4a25b756b1887dd3fdeea9bee450921e0ef278dc87bb4bea7fb9c",
+      "python_rng_sha256": "f38f2e187b966e7b03a6976d4a328e4e1dc69a1ce20bee772c113662dd91c31c"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with ridges, and the bottle with red screw cap, placing each into the curved rectangular trash can.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "f8923fb58e46a6425c63f74ac75399f433bebb7f5e280b1f9387061a71d7f1fe",
+      "python_rng_sha256": "3e351eab77201e409614c0e5c7f4bb3ff3ae862bada60c67e9d16cbad2e2e979"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Move the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap into the simple black garbage bin on the left of the table.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "936e92ad323d4e6c8022812fc1d43dba4a8c4a60452229e99965c574c59c2659",
+      "python_rng_sha256": "fa22a4b291f72aed8d939daa7979b05bcc5d5be10c705abbb66d32b30a0510a3"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Pick the yellow bottle with elongated cylinder body, drop it into the curved rectangular trash can, repeat for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "a35ce5f8b7f81d9a0c0a60ee3a6d7a5828b28312c111725f420178a1c06aa62f",
+      "python_rng_sha256": "a8305c20530a438f433655ff711608d145a2622d83f8df7e53e846dcabe18d96"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Grab the yellow bottle with elongated cylinder body and place it in the smooth surface dustbin, then do the same for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "07fbf15454fc6c8ca4fedd2e31b2b60527909d3eb3072d62a11707d08279fe1d",
+      "python_rng_sha256": "b8fb347b1baa624fc1358595a4d2fd7af435747191f7b0ab7569acb14ae7c139"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Take each bottle the yellow bottle with elongated cylinder body, the bottle with blue highlights, the bottle with red screw cap one by one and place them in the simple black garbage bin.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "2398336b34d16b0606f9da752a38436b43f921089329448ddf6a6467e36f1808",
+      "python_rng_sha256": "3d00356d34cf5c5ffb1312a80f0251193abae16692ace6ce4b74e463a3733713"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Pick up the plastic bottle with two distinct parts and drop it into the smooth surface dustbin, do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "b5d152175952ccd975bd62eaf68b1447ac360a98b4d57dc255ab71be282147cb",
+      "python_rng_sha256": "14e3571218f0670ac43f44eb23fa5d86d5a1edadc3cc66e2838c54eb308303a4"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Take each bottle the yellow bottle with elongated cylinder body, the plastic bottle, the medium black bottle one by one and place them in the curved rectangular trash can.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "a1601d703b83bbcf445297004e7ae493547c9cfdbfb483383ceb881d29c98e5c",
+      "python_rng_sha256": "5ea35fdf5cce6b0fd43d90b1b787585ce9f45cf2d601a9ff52460fc3e14e544f"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "b71aa83e1d3014e9220bc231044385a939010dba2faa207e81cbbcfd556dc75b",
+      "python_rng_sha256": "77014095014e9dfb5a9b738395ba07bdf756e98df2fc617a714c04c01a9d2bf2"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Move the yellow plastic bottle, the bottle with blue highlights, and the bottle with red screw cap into the smooth surface dustbin on the left of the table.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "1bfe721050fe88ee1f0c36e7d425ac6c1f584d481804812bd0e36b7ac9ba50bc",
+      "python_rng_sha256": "b71cb0a3318e599db62511985f493d2102e7e57d1c8673763acfcc80eaba0c90"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, the plastic bottle, and the plastic bottle with ridges near bottom one by one and drop them into the curved rectangular trash can.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "a81e103d263c1e6ced5e8e3d6295ce04aec698b1794410015ddd643e0be7d14e",
+      "python_rng_sha256": "de181674e45f69cc11504c72e2881f4a86c1ee88d6ab6a0d8104a03a2c3b0fd2"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the plastic bottle with ridges near bottom one by one and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "5c14936fa4199f06345185c49c23564127fdc920f7c966d0464b8cddd1dc273b",
+      "python_rng_sha256": "8c7cff414737498c69e05c043e880357bad250984996f4bf7f5ba2778095dfd5"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Grab the yellow plastic bottle and place it in the curved rectangular trash can, then do the same for the bottle with ridges and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "93cc9654608aac8fd663ac304032cd4c8302260e6c42e6dd92010b207a1d9bc7",
+      "python_rng_sha256": "b001f0d10d26be2826b7e87ed5c77f412cdbae05d40068097544867d85b181a7"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Grab the plastic bottle with two distinct parts and place it in the smooth surface dustbin, then do the same for the plastic bottle and the medium black bottle.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "87a2112a9bf5327f1cc3dd342ccda378bfcd0472e39bb45996b0d0ceea78915a",
+      "python_rng_sha256": "fa47d4b51f09ca52eead4ab965baab3cebf50a7d8fd965fb3d3a769cdbd841e6"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Pick the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "9dfb45ea57c4401eec30a39559cf99a875aadb55e2e1e032834f590190a3ad1b",
+      "python_rng_sha256": "e2e42172ecb7349a43f7a9d36267660a7d03299986c3092cd26bdb01e5eae058"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and drop it into the simple black garbage bin, do the same for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "24a6f43f3d278250f40bfcf3dd29ade3800f2153fc051c38356fa23074b363ef",
+      "python_rng_sha256": "56817f2ea8df751ac0085a03ad6daf1e3366e1c419840b260f56a9323f7d9155"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Move the yellow plastic bottle, the bottle with ridges, and the medium black bottle into the smooth surface dustbin on the left of the table.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "e84ba07d0753a2c5dec5505937c45b2517c53a539ea680008755acf91decbb98",
+      "python_rng_sha256": "8c9edc96e739c6ac731eddcc3a0418a3567d849be0ea50a695fafe4360fdb546"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and drop it into the curved rectangular trash can, do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "90aa5ecc49264f19b59d24a55d29dcd5199c1c1cf14a241f52faba3b7aeb76ac",
+      "python_rng_sha256": "6064e5ca2bbd5d382898ae89c9f0cdc720a03aeeeac6fe7bd7aa4140d91b2c10"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Pick the yellow plastic bottle, drop it into the curved rectangular trash can, repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "5ac638969151ec6c04031db052920f67c7da5ca91b83bed7d9d8ee89d8714b8d",
+      "python_rng_sha256": "4b5403a66fee545b1462f216731b4c7260bd20323f8ec2994ae22902cd09f5b7"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "3b7bd00e412d038827e8b4bd03156dc9a1074036195d8310a8f68917d1976656",
+      "python_rng_sha256": "9a470ac5375f998bd8fedb058d4513f17793de5d7e81fa38c85996219ce1d638"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Pick up the yellow plastic bottle and drop it into the simple black garbage bin, do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "586ac49e895812d58ed9a62408da36e64b0428e6b8aa0397e262b0d98a98f020",
+      "python_rng_sha256": "7cfb73957e2d70c89a1e937a96755ced1b0ed95514183804b9f050c0f888ce05"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Pick up the yellow plastic bottle, drop it into the smooth surface dustbin, then repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "250df89098c3869fec7304aa2e955e5a50a766f3fdc57e7287e22da347f35cd1",
+      "python_rng_sha256": "67914f2d1e72b3f18802594cd3840c961be314657d26bb20dd6c27189518db5f"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and drop it into the curved rectangular trash can, do the same for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "da99b8cee8bb7abeb4762ef04f6bf00b767cf5954b18ad3b4cd4469ca6bbdc2b",
+      "python_rng_sha256": "75ed79da068effc4d9280ff88faa9c0bb26e66107b2bef974c61d576ffcaaf7d"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Move the plastic bottle with two distinct parts, the bottle with ridges, and the medium black bottle into the curved rectangular trash can on the left of the table.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "40baff164235500eb61a3a43fb5b99d34e4dda1ed4b1bebbbd888f90ba76a6ec",
+      "python_rng_sha256": "9b3f2cf2b4607e1d17828d997ef26a6562f14bfbd860dde57dfbc635e707b429"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the yellow bottle with elongated cylinder body and place it in the simple black garbage bin, then do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "db678adc0a0224d1dc3c0729b448123713cb1e06443e275ecb9e88f440d09461",
+      "python_rng_sha256": "4d697f8dbe789672a0474ae839efcbc1451652cabf43bcfa7f34b683ce310391"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Move the plastic bottle with two distinct parts, the bottle with blue highlights, and the bottle with red screw cap into the simple black garbage bin on the left of the table.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "c75bc26b5591d100ae5a6c389c78cc8cb3d5baf92fa0dc20d1b45c8af1b33c58",
+      "python_rng_sha256": "6384a6484e0646c5edf86820db7aeb083b89502053ebc097f46fe12b48dc6510"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Take each bottle the yellow plastic bottle, the plastic bottle, the medium black bottle one by one and place them in the curved rectangular trash can.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "496df69e652234fdfcbfdbe5c1eb7ff6659bb3a17b19a57b19e9df34c948b0eb",
+      "python_rng_sha256": "5131d8db49f8b7516839b86c20de19bb9ea1f9758bb756b790900a0b54b30727"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Move the yellow plastic bottle, the bottle with blue highlights, and the plastic bottle with ridges near bottom into the smooth surface dustbin on the left of the table.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "4a68bfb148c4c7567256ec3ac2224428b1800f2b9b871187f7c4ceadadfb652c",
+      "python_rng_sha256": "c594dcb529aa84499df0b2eb01f917f1d133afd5b2e02067dfe11cf12910bdbb"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and toss it into the simple black garbage bin; repeat for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "84f47a6a7ccb99efb868814bb8054ae5b6a99965f75ccab807fff9e8a17639fe",
+      "python_rng_sha256": "3d7dc35833547c56d7ff73ae3ed3f3fedfc7121692414feb6d764bdb5bf036e6"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Grab the plastic bottle with two distinct parts and place it in the curved rectangular trash can, then do the same for the bottle with ridges and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "915064f279198948eb7ab082b405fbd6c0aeabbce282f20520bb45991bff349d",
+      "python_rng_sha256": "3eb371a831ab525a6ca0ba4b2b7105b796a26ac0283e60c4c208c1f8423fd864"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Grab the yellow bottle with elongated cylinder body and place it in the curved rectangular trash can, then do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "95d73b85ef5253c1ff6bcc060c852efc2148078d669d5ebe2577f403226b31d6",
+      "python_rng_sha256": "47dc143fe6b29dcc86a2c8dc498c7988578147476988cda69e49fcb814c3140c"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Grab the yellow plastic bottle and place it in the simple black garbage bin, then do the same for the bottle with blue highlights and the medium black bottle.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "71512af2ad4135995d4b75a5f892bf29cda9173e22f066ecadc7deb7b78b2540",
+      "python_rng_sha256": "a8be2be15b56aeb5ddc927ca0080bd0485cad19888eca7e769efd00b26548609"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Grab the yellow bottle with elongated cylinder body and place it in the simple black garbage bin, then do the same for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "e7c661f4831e4fb9ceb196f0dbf44de895128f588d8ee9bb1f9cdfbc43cf6747",
+      "python_rng_sha256": "0505d5461425b346bfde693a52d85aa35420e04e8b3bc01b27967400ec14dd58"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Use arms to grab the plastic bottle with two distinct parts, the plastic bottle, and the bottle with red screw cap, placing each into the curved rectangular trash can.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "a99a3db091615f7fceabaf1f02c0fb5c6edd02b92afa9fd9d69a076345127b9e",
+      "python_rng_sha256": "6bf59dbd36ed3fbbd328ae3864eda6aabf46f73d132e1a451b1c6f39cf0e66d6"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pick the yellow bottle with elongated cylinder body, drop it into the curved rectangular trash can, repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "76f7454f8bc018a97b15fca017656c675b81252bf76c3292474aa6e0f89f18bc",
+      "python_rng_sha256": "6d851e3234c4b91c0df266f091557881dbe5996713774a90c5e867bdbec5b050"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and drop it into the curved rectangular trash can, do the same for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "ca9fc5f51dd26dc6b6f17ea49a9feff58b2599412bdb8294a7c6c46e94983184",
+      "python_rng_sha256": "e9042b7866b31dbe326b254d26269388c1e3febee719b329150497ffd7d08fdb"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Use arms to grab the yellow plastic bottle, the bottle with blue highlights, and the medium black bottle and drop them into the curved rectangular trash can.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "8f3c79e8452378a6d4047366120a302fbf0024191d55786fa0baf32a93fccadc",
+      "python_rng_sha256": "f7154510ecef09f45803053914fd974399d7c5d6735136d24f68b248ced1cad1"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Pick up the plastic bottle with two distinct parts and drop it into the smooth surface dustbin, do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "20e5ada329aad62cf3a55f722116a3e998f8b87bcefc07e70148496c8af84fdd",
+      "python_rng_sha256": "a94c857ef9ebd05e48ec516293a27bf932308006d182385e587aad91f9dd23ab"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Pick the yellow plastic bottle, drop it into the simple black garbage bin, repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "9000f03e700805385c42e0376df627556a0c1a21ee3eb261b08c477085bf5f59",
+      "python_rng_sha256": "437bf36700da255ac2296bbb48aa1e22c6775a3aef8a5a2ff91205fe3686d7b9"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Pick up the plastic bottle with two distinct parts and drop it into the curved rectangular trash can, do the same for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "245f30f436f499159354fdbc200ed6da16fcab07bad73033a2786e891c219e47",
+      "python_rng_sha256": "e91b22ab683fd44c7b0c4b23931d4bd0ea318d6b819acd2d229061345939b2e6"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Pick the yellow bottle with elongated cylinder body, drop it into the curved rectangular trash can, repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "d7f21aebce5de78b49f5da6249b0917d20db306ac6f73f4fcae225402a8fa2cd",
+      "python_rng_sha256": "c1fdd3adb2040db8f02554bde63562de4f9edd5785dc121ef024b5f5021d04e2"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body and toss it into the simple black garbage bin; repeat for the bottle with blue highlights and the bottle with red screw cap.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "5586547cf789f6627c891b38471fcef1a96cef47371e15adc7180602b3c49942",
+      "python_rng_sha256": "32b9eabac4b73e57f8c93276944cc23345c6c6f8f3848cdbd7f81210b5219835"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Pick up the plastic bottle with two distinct parts and drop it into the simple black garbage bin, do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "af5bfbec91087e8428bf0a9bfb44683e5ea68879f5b702e61c38f79bba973f05",
+      "python_rng_sha256": "98b0ca52afba42d58eb97fee13a69bd184c06225bcf6475a8bb4027dc90bad90"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Move the plastic bottle with two distinct parts, the bottle with ridges, and the medium black bottle into the curved rectangular trash can on the left of the table.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "03d60ca98aafd805b6546d5581cedb2ef4ed02932e62c98dd889b62423826dfa",
+      "python_rng_sha256": "c65a8142c4ded537ddabbdbbff1b69136650755350347e090b99fdcd08ed7cd0"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the simple black garbage bin; repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "5e1ba5e43cd8855fd5b0330de3a57a8f2869bbc651afc748d4f9ae03cd56417d",
+      "python_rng_sha256": "38b1796cd52f7054302e8082518172fbc91b0d3c3ccfada2f9d2d62bee00b52a"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Move the plastic bottle with two distinct parts, the bottle with blue highlights, and the plastic bottle with ridges near bottom into the simple black garbage bin on the left of the table.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "eb2749f6304224c8d4aaeae7946f5cb873316fcdb4f497aa530f80738d468074",
+      "python_rng_sha256": "2c0856f74d7f16e10c9fc924772c6ed558d3eea16c0c051fb53128d9d13e1ec0"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Pick the yellow plastic bottle, drop it into the curved rectangular trash can, repeat for the bottle with blue highlights and the medium black bottle.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "5c09a7d3da5cc6a33439639ee24c45f45a77bbf3aee8f490eaa5c3a24dc5a1eb",
+      "python_rng_sha256": "1793b00825e0d3692db3a639e82d2f1deef2aac4015044ae68e117b466b55843"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Take each bottle the plastic bottle with two distinct parts, the bottle with blue highlights, the bottle with red screw cap one by one and place them in the curved rectangular trash can.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "24ae718df78eb0b0fbadaace790d670237d473aed4942590bd6a942c099e747c",
+      "python_rng_sha256": "9a1a01a349990277c31142723ea7a826e5309ea5d887feab057d192b75a12973"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, the bottle with ridges, and the bottle with red screw cap one by one and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "a7b0499cbc3e27e27ea3a68c77062f6a033e198acba639f9d7b92390e86a6a19",
+      "python_rng_sha256": "796bfc7a6ce7ebf417ff25e42f7b3179c3ce485a2b771b42699de8521004b0f5"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Pick up the yellow plastic bottle, the plastic bottle, and the plastic bottle with ridges near bottom one by one and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "7fc703d2a8e5b48a7dbff47026d5f05979d0eb57d23e0858cef4061d7dd6f780",
+      "python_rng_sha256": "33c284f800e1f331bbaedadec98ec5fdfecb12073d63e8f403f5d215ad16f24b"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Grab the plastic bottle with two distinct parts and place it in the curved rectangular trash can, then do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "08437c0698077f26f4a4e0a3fc147b0b2eed8771e5f4c20d7a3579f026b437cd",
+      "python_rng_sha256": "85bd04de610ad559e7a270390409dd3f52411144ffdd419a9719faffcd112d4e"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Pick up the yellow plastic bottle and drop it into the smooth surface dustbin, do the same for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "b056928f125a467657304c4092cf7e1febc95849cd21532a290eec1bd39289bf",
+      "python_rng_sha256": "a73a9964bf97169d7c572f27efb0c93359b54f0ffaba06c14b48277ba4200e2d"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Take each bottle the yellow plastic bottle, the plastic bottle, the plastic bottle with ridges near bottom one by one and place them in the simple black garbage bin.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "bd9b375401ef4be468a209b900d0fefee431ed0302dfc22b22e81943d535925c",
+      "python_rng_sha256": "acb9694228ab38c8f33ecbcc04f45dac6422b77db9573fc63996763485449395"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the smooth surface dustbin; repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "08a28fe08803dfec8e7dcc5b784038a2cdf7f859d0718532b2fa9bb0795e0830",
+      "python_rng_sha256": "253b095f5209c686c215a890d3de41819447f635ca1b6f32ac5f7633f4997cfe"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, drop it into the curved rectangular trash can, then repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "86ea8342aa648323651e9bef25badf9460d9356e4f231ebb6c38b91c81f90126",
+      "python_rng_sha256": "4b3fc2dc00cdcf3c950d80baf09109d16317d43ce417afc684c50856f4e2187b"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the curved rectangular trash can; repeat for the bottle with blue highlights and the medium black bottle.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "cc35d98aabb151185a3312baff18a0370025190501db099661a08fb50eefaeb4",
+      "python_rng_sha256": "81fc8ea40a84fd62462f4aba4a8c600e300a2534096d5d610010f2ca764d6860"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Pick the yellow bottle with elongated cylinder body, drop it into the simple black garbage bin, repeat for the plastic bottle and the bottle with red screw cap.",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "89cfea46416a179c5181961b7c6a4509fc8f365b5757f9c3a824208bca2f770f",
+      "python_rng_sha256": "7448d87d753b5cfcfdeb0265ec1ac54df95b798c2270fc70365d1fcaa4448c93"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Pick the yellow plastic bottle, drop it into the curved rectangular trash can, repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "52aaef902a08ef438f4df481aab2384144de4b3aa7e8cd15c42aa6cc3e77604c",
+      "python_rng_sha256": "b8dbfc886e6096415cf4b0d4cca9f84da874a7070c77ac24a3ea0cf825ef0019"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Pick up the plastic bottle with two distinct parts, the bottle with ridges, and the plastic bottle with ridges near bottom one by one and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "479995a9458b211d34e92515f8d6ad4ba01020748fa298d80988999e1a4ee622",
+      "python_rng_sha256": "e851bb9aab1e2f526eb420ef251c0c941c1bdd15585e3eb899f16b2b8b253193"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Pick up the yellow bottle with elongated cylinder body, the bottle with ridges, and the medium black bottle one by one and drop them into the smooth surface dustbin.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "88c855a2fcef92f1431437db3b1c061125ad4923ca7a05474b0df8845f3fed95",
+      "python_rng_sha256": "604b0626609c0f5e7a4477e021b3f4221a9010b92db68881bc544a47654bb792"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Take each bottle the plastic bottle with two distinct parts, the plastic bottle, the medium black bottle one by one and place them in the curved rectangular trash can.",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "2d4597c6ebc2e1224f18a59bda88268efbfdf4472e36dc1af74bb544b9385ecd",
+      "python_rng_sha256": "4b1766d20e2c0d46406d279bb5498116b73ac8dc2a97c5232e13afe6e531796e"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Pick up the plastic bottle with two distinct parts and drop it into the curved rectangular trash can, do the same for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "49261ed18e57aaf148efcae27bb288888b33b4d92647a5f86edf079e0ac30ca5",
+      "python_rng_sha256": "db3c2ccb7dc56dc71302c9d1539cb0c7790072cc8f0a6884c69ff7cb8a7e6203"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Pick up the yellow plastic bottle, drop it into the simple black garbage bin, then repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "e56d0fed1c71080449930be0b9d62b1f41a19b4e8e26934caad525d75e40d9d0",
+      "python_rng_sha256": "edc992a9e76306b1a115495ca2b1fdb40796389a5df313ad86024e38c9ae6970"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the curved rectangular trash can; repeat for the bottle with ridges and the medium black bottle.",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "ee8787864a946e4e7ca422ea0dcf6ed554b47eb3fe82cb5c7dbb017027e0d762",
+      "python_rng_sha256": "aa7edf67754dad6de117a813d0ae190e47ad2428ba75dbe614c220f533c8064b"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Pick up the plastic bottle with two distinct parts, drop it into the curved rectangular trash can, then repeat for the bottle with ridges and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "e0edfae86bd11c0bd9f5404613f46d28749d96e80d616e596ed37fae10a46433",
+      "python_rng_sha256": "ef8f797f52e2642b128486d842fa8884f63e9f23a32f77b70fd1a0222cd51362"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the smooth surface dustbin; repeat for the plastic bottle and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "adb1b13c9a712a27fef4557463d60a07c05550c11a68c5143896c47550badba7",
+      "python_rng_sha256": "58cedf9f784d96e16bf8914a94a01a3e5d5ac70053475e8256304a42934ff220"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Use arms to grab the yellow plastic bottle, the bottle with ridges, and the medium black bottle and drop them into the simple black garbage bin.",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "2d1241aea7f8218f08160b85037381bfb3c276d3eb74bab73bbdae2e437b73a2",
+      "python_rng_sha256": "fec11e7fe2ab3c321670523bccd8babbe71f20436c599baa07170c524e064b96"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Take each bottle the plastic bottle with two distinct parts, the plastic bottle, the medium black bottle one by one and place them in the simple black garbage bin.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "bca0eefb1290c946d065e458890c7de2b9bf1de546ffac7166e8eb6eef038d26",
+      "python_rng_sha256": "78ed9b45e51e9bb6c603f1bf92660792f686e604db0cf89c03fde8c638fd6932"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Pick up the yellow plastic bottle and toss it into the curved rectangular trash can; repeat for the bottle with ridges and the plastic bottle with ridges near bottom.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "0cdf35c089c7b7ca9c3a8969e05bbc27cc77ad636672a3c4d857ad12427a4149",
+      "python_rng_sha256": "c2dd5b88be6f73042bf46a5566cd6265aa5cf55be0daa3cc6b747aff12e56ff1"
+    }
+  ]
+}

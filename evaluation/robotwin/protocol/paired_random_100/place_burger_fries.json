@@ -1,0 +1,805 @@
+{
+  "task": "place_burger_fries",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Pick up the hamburg with white and orange and the Golden fries in red carton box, then place on the medium-sized tray with rounded corners.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "33e83a94cad9673d7c1c6b794564b73054ccac245a969284dc67a75740cc3259",
+      "python_rng_sha256": "3083f44268b3ca27d2abd25bb0d4164aa7eee30012f54d6ae640c285b946bf88"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Pick up the hamburg with light brown top and the Crispy potato fries with red box and place them on the tray for carrying items.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "0e0e493045f084dd444c1295a09cc32418f1ac1a745a31d94cb182930e2f7dd9",
+      "python_rng_sha256": "60e9ba704b72a3bf623eae916fbcca371a2cc59c9bc9b13a96546d46d320f47c"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Pick up the stackable hamburg box and the Crispy potato fries with red box together, then drop on the green tray",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "a01d049efd0817157a12aef18e646711260a7210404df4fc365ee13ff66373e6",
+      "python_rng_sha256": "91525f3cf02205aca2f532965ee253d3714fe09456693312a85bfb77f7fdc2dc"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Use both arms to grab the golden brown hamburg and the golden fries in red holder and set them on the smooth green tray.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "b6d21f7da6ff8fb433fd8cd75093a7285f0723b55bbda2160614f9c3d8ccec3f",
+      "python_rng_sha256": "1554f1b697304cd433152654889b40343b473bbba75dfacd03e545fb96bad75c"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the hamburg with white sides and the hand-sized fries container, then set them on the green tray",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "df3630f85c53ec2e04d338b998b3b13d64871f9cd901819e755830a6952d51df",
+      "python_rng_sha256": "dd052e089bd7b026eb776ad31cb68434d2e44058e997019d5fd161f6a324d097"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Pick up the hamburg with light brown top and the Golden fries in red carton box, then place on the medium flat tray.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "8bc87ca897f1edbdb40671b58de3bbf1b283668bcbbd97e8961fbc9249210227",
+      "python_rng_sha256": "2a9e4a6e81c7dbed3a8a8ac17a3d8066a1b21dfeedc813477eee27e18e82d1b0"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Place the hamburg with white sides and the Golden fries in red carton box onto the medium flat tray.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "f071db72db8295fb2c8eaabda0e5a4eebb49cb4f40969cdfc23f1aa1f1cf3e10",
+      "python_rng_sha256": "b7a56d485e22ea61911392b5f878732fa2f85911b09eedc296d5001f5de5d72e"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Pick up the hamburg with uneven white surface and the Red carton box fries crispy golden, then place on the rectangular beige tray.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "40cbffd498ece5e240d0092ce5d754f583191ee2cd979400b389f616ef48a014",
+      "python_rng_sha256": "60bab06bfe7048a6a1619d87d4efd105c85b08864ed8d366ad3be1bc9adc1d6b"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Place the hamburg with curved surfaces and the Red carton box fries crispy golden onto the smooth green tray.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "54c4049a9a537a22f137ee9aa77f6f07bf4f076b9b364939fd693ce916dcd661",
+      "python_rng_sha256": "8f94efda43c2b509954f679bc887fd2e3c6081325e050ee935013578482e538d"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Pick the stackable hamburg box and the Golden fries in red carton box, place them on the rectangular beige tray.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "3b4be58513bdbcd65f9e08d2a57f341f0953dd58c0e00a4f2efa9c04fd71e428",
+      "python_rng_sha256": "b9e4f738f53463c3cabe229506aea0d9995f34a8082707229b8838f6b9f861c3"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Place the golden brown hamburg and the Red carton box fries crispy golden onto the medium green tray for carrying.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "8aba95c97736f6802209a9a037afa1527a8f347ca97f15ee3815d38defc7eb05",
+      "python_rng_sha256": "da4d90cb62702f653152359ca6ea40f52754faaca249f8251e8d875945930a23"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Pick the hamburg with light brown top and the hand-sized fries container, place them on the flat brown serving tray.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "5ed1505dcdf9fa0fc6740aabb52d0b07d0dd7790f9a7afd63a2e41430b0b7467",
+      "python_rng_sha256": "5a0a5141b73220d6d112ab815300d8160246a4ba69a32d116dd50142487d1993"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the palm-sized hamburg and the Red carton box fries crispy golden, then set them on the medium flat tray",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "5dc5c3060c9ce089c815626102826fbe5076f03ff3598cdd7ad4638b1a0b4db3",
+      "python_rng_sha256": "698de580f9dfe42e14da48aaa9329be352222781afa8075297ec0d5b799b4bf6"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the stackable hamburg box and the Red carton box fries crispy golden together, setting them on the beige tray with soft edges.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "96e48c265617f0965b1d391299577f6d93d37ec570677e649f1dc5d5d84e821a",
+      "python_rng_sha256": "2d4edbfe5a08d23e223a8d8631df6ab3aee981bc8230f37346adb7c7d466ebb4"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Pick up the hamburg with curved surfaces and the golden crispy fries inside red box together, then drop on the flat brown serving tray",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "8ba5d67461d0888c37d6ed776c81393735a482d54a5eff963eba0a184cd70ef5",
+      "python_rng_sha256": "fd3adb7b4d7f567ee4abbbd754c1438a3a767113e22826c12cd613149c397e57"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Pick the small rectangular hamburg and the Golden fries in red carton box, then place them on the smooth green tray.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "a4308dc18df7815f982e2512c1982cb6adf4c1cbba703c65200622eadba76b0e",
+      "python_rng_sha256": "2b81e533986cf054bd948fe38d3b8ea83c88906a0f5dd500613430fa191a37f5"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Pick the palm-sized hamburg and the golden crispy fries inside red box, then place them on the green tray.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "7daa3970c89b0c9beaab0b9626dd14a0ea2b6be8d783722822bed93b58208a7e",
+      "python_rng_sha256": "9ab95d41a66499bbce10ae10b51af81ebeb357c4321a988cb1378781834ea70a"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Grab the hamburg with white and orange and the golden fries in red holder, then set them on the tray for carrying items",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "76473e37fb69b1ec34034c7095193d40d4951dbb2e2251e79cc969538a7197a5",
+      "python_rng_sha256": "8fd441e2d8ed322486d76a8e9f139a14ba395b7eb9a692376636b7769e742f83"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick the hamburg with white sides and the Golden fries in red carton box, then place them on the medium-sized tray with rounded corners.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "dcda39ab38dc0d3b4f5c27c725d9a6238df3346884708757e5382997b35dfa2e",
+      "python_rng_sha256": "0eebfe670a5d32a4c70bd5e8bd7ffab33800a99a4ccbe0ad0291e85ac64ab0b9"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the hamburg with white sides and the golden fries in red holder together, setting them on the smooth green tray.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "f94f73d29111c6d95b07732fddbf8eff7ed8a5ff072cd6fc950651d33491b4f8",
+      "python_rng_sha256": "1b68f1a1b2bdef1ce814be6b58478abada30128ca59b8c8f13b61924c7d8e058"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Pick up the rounded rectangular hamburg wrap and the Crispy potato fries with red box and place them on the smooth green tray.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "f21ea0b27b723d7850e3a803dbe9d510725d67c988a28507271643c414fdcb7f",
+      "python_rng_sha256": "c6e3468765eb6f5740c8266a3e21b270ae19203c5d66db9e910334a3a6ab0a2f"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Pick up the rectangular cardboard box for hamburg and the golden fries in red holder and place them on the flat brown serving tray.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "0ce57677d3a6ee45685b5bf70d22eb05a5f49b7e78c572c6b70da863b89a44b1",
+      "python_rng_sha256": "33269c8527794ba2ea121f9c53ab4781a64d2fe33ca52a70c2d7957fee0f2315"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Use both arms to place the hamburg with white sides and the golden crispy fries inside red box on the rectangular beige tray.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "bca3d89c852c5532dd2aab999e61515d12da265e11644fa0b38a9df030fc99b8",
+      "python_rng_sha256": "4312d22f865030a2b1d6bb9fc80ab6af39a36fdb4c6c7a45f357a9b67b4915f0"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Use both arms to grab the cardboard hamburg container and the Crispy potato fries with red box and set them on the rectangular beige tray.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "e4e2432d1c2aaa8b17df776c209e6161013209dd8893198aa06257a3ce21346c",
+      "python_rng_sha256": "b26908f1f181e1823b8900a16ab4f739f8cf58bd0f87d24d646293ec5f8c83d2"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Grab the small yellow-marked hamburg wrapper and the Red carton box fries crispy golden together, setting them on the tray for carrying items.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "10ccf3b7743f6827f5cc798896a99a74f5b0af0195b7e73545978b58ada67a8d",
+      "python_rng_sha256": "62ed2fccdf3431fc34a0e6735fa534df2c034d8ad196020c9cbee68b8ad1df42"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick the golden brown food within wrapper and the hand-sized fries container, then place them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "3eb03580dfc7e082d918c069d77e16911b4c9912c511e81c43070d60f0d94069",
+      "python_rng_sha256": "0a652372549422f3196fdcc8eb77439ddca79969545ef07463f7b78af3bc4822"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Pick the small rectangular hamburg and the Crispy potato fries with red box, place them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "41141892082f26d9440d30dfaeab6e5edbaf0680e831325de07412babc46c623",
+      "python_rng_sha256": "89ae14c6eefa70060b014c359f50e9f65b45f436fab58f72b03ad63e436a037d"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick the stackable hamburg box and the Golden fries in red carton box, place them on the medium flat tray.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "e9e84c172c39c7c59d0b6175e92f1ae31778572faae0d1098bc9ae3c23ab5aa2",
+      "python_rng_sha256": "89b49fb9ab1984fdc8e6bb14e3e0b0cce363f101012b8b181496116700c6b456"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Pick up the cardboard hamburg container and the Red carton box fries crispy golden, then place on the flat brown serving tray.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "38ae1ae94ef907fbcd3fd9702ebbce00498adab6e641d6f3af806d6d74b5afe4",
+      "python_rng_sha256": "0c158d4f879712cb42f5354be11cc24a66df9464eddb6c5eb871db65a5c4b24a"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Pick the compact hamburg box and the hand-sized fries container, then place them on the rectangular tray with rounded edges.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "86ddfb8450f9d1c4de70025b4badda38615a69cd8e1c414c76ceab3ce2edd16d",
+      "python_rng_sha256": "7bb30017a4f552ee621a4423491d4c8a1b63afcc34f2590b737b501bdb555ad7"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Pick the stackable hamburg box and the hand-sized fries container, place them on the medium green tray for carrying.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "5d9c70b4b814b0b442488e63de0352d9c7bbd917c46f48ae062a9526c92c8efc",
+      "python_rng_sha256": "9eb8537af6ce410479d27401aade00e330a6447e3f14970481afcce2cb1ee0c9"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Pick the rectangular cardboard box for hamburg and the golden fries in red holder, place them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "6ca8d8d53c2bb14598736f9c8f094d6d8b2666a42169f4ea04a4b6e081eba302",
+      "python_rng_sha256": "89df08d54e82e810640f0ca213e89e6be0bbfd48df046cd451c7be305b780698"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Pick up the hamburg with uneven white surface and the Crispy potato fries with red box, then place on the rectangular tray with rounded edges.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "0a1b6fa1394d4b5a4e5e17fb0e3047e31027d6d6f23d0d0984ed3dd92f46183c",
+      "python_rng_sha256": "be0d031a54cc847fb90f9feaa874456dbe60fa429d3b690d5074e5dd32061e5f"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Use both arms to place the compact hamburg box and the Golden fries in red carton box on the beige tray with soft edges.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "4b33ebbad88c5faf2955586b4807ff9028bb2ac940368bf4e7a3fc3c616b9c91",
+      "python_rng_sha256": "6d3a78a889050ed2077246b359a5d0768b5946b9059c79d98898b1e592b28972"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Use both arms to place the golden brown food within wrapper and the Crispy potato fries with red box on the tray for carrying items.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "32896319f949fec75c926d51766d5f463ae481465ce197a653984f2a30190a7a",
+      "python_rng_sha256": "881453609dd778fbf2fbea7a0b0a36deaf5477def664ff74beae55e42687228d"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Pick the hamburg with light brown top and the golden crispy fries inside red box, then place them on the rectangular tray with rounded edges.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "330d6a533d049a9b3165a2d8a91ad05e17fbe3907c05ca95e3a221009b2d8be1",
+      "python_rng_sha256": "c1a516e9515e80347c118b9a6034c63f84c9d9cac3883c7b3ab96b0446b7bd56"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Place the hamburg with curved surfaces and the Golden fries in red carton box onto the medium beige plastic tray.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "6e4f75a705de02ba9166a915f3cecb9de62d03e1f41af8a1590fa9d15b499ed2",
+      "python_rng_sha256": "574a7a129ecec56930443d65d11dc5f68bf9070f28adeeadcafc2cf8d6871c90"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use both arms to place the golden brown hamburg and the golden crispy fries inside red box on the medium flat tray.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "fccae8bd58c2c5d113f5e96fd384f784abf978562a58291a6d372ef4e8368cc9",
+      "python_rng_sha256": "5333e32eb542dbebc81b76d37d45f665ea96692d351a497527281516d7c88098"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Place the stackable hamburg box and the golden crispy fries inside red box onto the green tray.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "0da8b759b60c88f63d297f8021efeece4227cdf6fd65b6b7e9d85844d90d96f7",
+      "python_rng_sha256": "d05e9f157d3ba862319b5dcb0ac3a992729aa4b5a784f0722eace6f737644b10"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Pick up the hamburg with white sides and the Golden fries in red carton box, then place on the tray for carrying items.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "36ada2280d0a6d31fff13ec08ffb51ff891db002ab04c3223fd7015e4f02b29e",
+      "python_rng_sha256": "9af58c04f41f3e06d9b1ae8a66b99c8b41fb36ad06965461f409e553662a79da"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Use both arms to grab the compact hamburg box and the golden crispy fries inside red box and set them on the medium flat tray.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "6703b705ea6e71e29a4681cf1a8abc9339f892dde70993826a8ec3f370474869",
+      "python_rng_sha256": "8c497f917968bb7593ff97fbb636a555e3340a9f78347bfc5b5bea9967fa0711"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Pick the hamburg pack with printed details and the golden crispy fries inside red box, then place them on the beige tray with soft edges.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "64c0d9a5c4bfdae45b921a25feebf2bedda4cc330b3c5a1f2aed66c5c06b4912",
+      "python_rng_sha256": "5c3853ec1e0adf533a7b4285ce4296e860239412d239deed741b550b7ea248da"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Pick up the golden brown food within wrapper and the golden fries in red holder, then place on the smooth green tray.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "a94f640d5402275eb7ee15b37fb0b95af784588efdb9b3e1c35226e352af642a",
+      "python_rng_sha256": "f7d6efee7f7ccdd2fc5e78b5c1a4cbdda30a70ff6dba622d0270105bd7e2dbe2"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Pick up the hamburg with uneven white surface and the Crispy potato fries with red box and place them on the smooth green tray.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "57d1b4e450f63739ed9d2c1244be53c6089d44486868793694cd49ed67774e66",
+      "python_rng_sha256": "ae23bf063a32d49b66581153728bcf17daf75e435283e044e67458837623f8c2"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Grab the palm-sized hamburg and the Red carton box fries crispy golden, then set them on the smooth green tray",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "e2b942f176552dfcd81fa9c8100a75d22820332c6862d2af522ac66c9e09cbd9",
+      "python_rng_sha256": "4c06f8a5a71514c4cfd61c7b2932c68d3546ce358eeb24e31101c0b31f227dc2"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Place the palm-sized hamburg and the golden crispy fries inside red box onto the medium flat tray.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "a5a59dcb003dca73bb2fcf8b583e43d9bd015b36439997babee5063791fbece0",
+      "python_rng_sha256": "77cf7e48367e4e5c4b0d85cc5f13024473c652463d218d489e6784edf3993ca2"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Pick up the stackable hamburg box and the golden fries in red holder and place them on the tray for carrying items.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "4e0c7f3dca883f682f58c954b4db92d207402c09fc7183d7f29c5a9def126149",
+      "python_rng_sha256": "c0e70ff601617e9344e80f2662d62b12dc454a0599e85fcdb714225be5291a23"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Use both arms to grab the small rectangular hamburg and the Red carton box fries crispy golden and set them on the beige tray with soft edges.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "c58ee7a3776b0836bef001da442c3662843761adea821ecb8785a018450d5c7f",
+      "python_rng_sha256": "9644e901e3b5b6dda356e777cad3da324951052111cc11824e7be8ddf6444c98"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Pick up the golden brown food within wrapper and the hand-sized fries container, then place on the green tray.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "2aeb32346fb0fb0aee1582956121141ab0b69b01b0edeb6a0090d74d0ae929b5",
+      "python_rng_sha256": "0c976f590fc8747fb759484a73d44278e6b527fcec008dec8c7d0e929cd5b9af"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Use both arms to grab the cardboard hamburg container and the golden fries in red holder and set them on the rectangular tray with rounded edges.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "6fbcebc40ad7e2902535382f8f9a51d2f202fd5e70377ab5945d8924d6ba049c",
+      "python_rng_sha256": "d7e6fdf19a08d8a07fdc9ceab43e9e58f88c343f370c8b897eaea8d1d1d61beb"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Place the rectangular cardboard box for hamburg and the golden crispy fries inside red box onto the medium beige plastic tray.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "471f82823d96ec477a00b6d362e2e285a93d98f17962cef341639d2a32a37ddc",
+      "python_rng_sha256": "a2ecef72576dddddcdaceef0331dfcd4af509c067172162742c15fbab70a08c5"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Pick the golden brown food within wrapper and the Golden fries in red carton box, place them on the green tray.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "2c7f87e30f6a51905efecbf4a765ce74ceac9e5169c4c83eca968ab0cb3a72fb",
+      "python_rng_sha256": "f5976ba2387090d45cd86b8a94240ea1fddd6a60a19799fa98defa4568297ec9"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the palm-sized hamburg and the golden crispy fries inside red box together, setting them on the rectangular beige tray.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "e439aec09e343d2337e2dd84badc9f65e7621f07e667496c614c3d5594d68417",
+      "python_rng_sha256": "0eca41a57a1bf0dc0c2c5292dcce1e4f089fa5f77a3a9d199df9b3c66c748838"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Pick up the compact hamburg box and the Crispy potato fries with red box and place them on the flat brown serving tray.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "2f286a3193bc68b01cdf808e06316331e2d04c4f58ee5e9ed18fd6dad0bd075a",
+      "python_rng_sha256": "73e2af4a34e55309f4fb9a16fade712c67114d1a98e3f32c62bb4ed7fd17f890"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Use both arms to place the hamburg with light brown top and the Golden fries in red carton box on the smooth green tray.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "9fb128d88d850865e12e7104af1718ad5d89bf31d927f957ebea5e64e08256d0",
+      "python_rng_sha256": "97043e41d950f86e6b77090ef2ea887ee19a6a0dc3e60f46ebf053f9cc48a8ce"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Place the rounded rectangular hamburg wrap and the Crispy potato fries with red box onto the medium-sized tray with rounded corners.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "031f66e77861dcf0cc6b1ee7e422876cc35070c0aa6268a2d4e4a8be74c0193e",
+      "python_rng_sha256": "595cb1ccd75c0666f3cb8bffed4f27b7f76bdee67d25cddeec79d5fb3e608886"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Use both arms to place the rectangular cardboard box for hamburg and the hand-sized fries container on the medium-sized tray with rounded corners.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "2f09e1980ae351433129874736cd51cd213ae03b39eb6b6814b27d4f984d6dc4",
+      "python_rng_sha256": "220a810c34828b2fec809c37357e810f2c95dce0a753ffa7f93cc4314aeea6df"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Use both arms to place the hamburg pack with printed details and the golden fries in red holder on the smooth green tray.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "5a8d0f5faa7e5fcf52810f9c0676ffdd6dd0d09df3f240ed1cb3288fbee96944",
+      "python_rng_sha256": "c025a043bddd66646852c9fc95ed631f61b82077f67486215de468ba9b640c3d"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Pick up the hamburg with white sides and the golden crispy fries inside red box together, then drop on the medium green tray for carrying",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "5f756bf821cfbd927835572b33c6afaa4a9ebffa6e182de4828075b0553da311",
+      "python_rng_sha256": "56bfdd42713a0141239c80d3b00fa261bd06dbba4aef73c8794de6931ced80f8"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Grab the hamburg with uneven white surface and the Red carton box fries crispy golden, then set them on the green tray",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "ff036e0cb007a9cb82639576e24e5fe5825ddbc002173de9a92be248996697bf",
+      "python_rng_sha256": "188fc1c9dde7168a42a6b65bae354bef4f004e0d4c6d0e8f3eb4e6c62e539a37"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Use both arms to place the small rectangular hamburg and the hand-sized fries container on the medium flat tray.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "12fd5596330e8742accb8d01c5ec2dc297dbd0e11666ecb7ab0fb81d75cc2130",
+      "python_rng_sha256": "71f9606351c70e2197064e9c90ad82916a0f7690d16dc2c4690291e3acf1779c"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Pick the small rectangular hamburg and the hand-sized fries container, then place them on the tray for carrying items.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "f75a9eae918123dccacfd3afb3235885c61cc20d1e88801386345ff465658036",
+      "python_rng_sha256": "48be9d1d0e2bb6b77523372d12c1e81fd35a699a42b508275f704aeb359eef88"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Pick the palm-sized hamburg and the golden fries in red holder, place them on the green tray.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "7d03b8f6a97f4fb5f92454b80690110d134c0dba03146a7e20023d042d2a6e00",
+      "python_rng_sha256": "a4370a7ef260e3bac64da9520f7d0a7e74812b6655e8d5af22f0ff09199d84fe"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Pick the cardboard hamburg container and the hand-sized fries container, place them on the medium-sized tray with rounded corners.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "0e376bc5d87cddaa58a17ffb062edb5d4263585bbf0aa2c9fd418bbbfe283b21",
+      "python_rng_sha256": "6d69548417bdb3709e326eb2ee802e65f0030bf5f4a6913459b58537324729f7"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Use both arms to grab the hamburg pack with printed details and the golden fries in red holder and set them on the rectangular tray with rounded edges.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "6432c4a415d54d017b459b55d021f6a76b03d1d137c4c6310bea54293d6cb5b9",
+      "python_rng_sha256": "e6861ab57f708b06de6a341ddc3e3d9ea64a6dee5507a6bf6afb6203df7eb0f4"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Pick up the hamburg pack with printed details and the golden crispy fries inside red box and place them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "a124998eee832a3dae4ec573a0729c34fd261c72b98c7354f49edc0b454f10ae",
+      "python_rng_sha256": "7fb215b18a374e3a24eeaaa0bc11b4d32a2fd037f1d2682f0c8791ccd8d0fcfb"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Place the hamburg with light brown top and the Golden fries in red carton box onto the flat brown serving tray.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "61cd16da5c35cb4e29813af764030d8534ed8e89af54c24e71fee34a55fb7667",
+      "python_rng_sha256": "f902ef5cf79ad7f5839c0d95d2751b81e75ddd660078eda9e84a51704a0fc344"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Pick up the golden brown hamburg and the Crispy potato fries with red box and place them on the medium green tray for carrying.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "fff84921ccccb102a9038bb4b4357ab2b02e0e2d6a32fc2df936d8f6f9777d53",
+      "python_rng_sha256": "48b63288d2ef4d252456d6e750401b8a5dfcb0a6e284dc9df7bfd1914caea306"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Grab the golden brown hamburg and the Golden fries in red carton box, then set them on the flat brown serving tray",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "74259b1fa293766322c0a51b080bd478b249bbf019dc630f10b4821c4d4023e3",
+      "python_rng_sha256": "6c591567c31abe9198b31c918ba2bc38499f6f4cfcd8e3777f767f3961c6e68d"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Pick up the hamburg with white sides and the Golden fries in red carton box, then place on the flat brown serving tray.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "2dae639f982fc8a63cb9175bbbbeaa13675d7cf47b9de8392eb6e3bf2b0d069f",
+      "python_rng_sha256": "0248e75357d957db250ba8f8490f67a2e4faa4d308fe8a4b1be5d597a1e6fd03"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Place the hamburg with light brown top and the golden crispy fries inside red box onto the beige tray with soft edges.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "2b8d9fd73af012ea7e92068caeb559f639f7b405635452b1398a8a1fe2c62215",
+      "python_rng_sha256": "fa952864f974a27af353767c730e6cfd296dc451671ee751217b91b5a27ce8a5"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Use both arms to grab the small rectangular hamburg and the Crispy potato fries with red box and set them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "531d54a85d7cb562a81f8ce8413adb573df4712fd312670ff0b0ea8a791e0a8d",
+      "python_rng_sha256": "f380e30c07a5718104357ad0adc3a63677aa483f7b83357922a9ebb741b9e085"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Place the hamburg with uneven white surface and the golden fries in red holder onto the medium beige plastic tray.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "348349f65f9e7c17e742c3e9704603a6dc724658f4db9f5c321b3c326f048e84",
+      "python_rng_sha256": "2895220b847c04cb54679749718d55e06415a5a0906399cc6e278fd640a92032"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Pick the hamburg with light brown top and the golden crispy fries inside red box, then place them on the tray for carrying items.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "32219bbd7e221ecc482f770b43a4ca8f6e41970ead52ad78b2380e4de03c8c03",
+      "python_rng_sha256": "c21dd0a66312d0e6512831a8dcd998db8ebd90f0393c39229662f5ff72cd1b30"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Grab the hamburg with uneven white surface and the Crispy potato fries with red box together, setting them on the medium beige plastic tray.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "7c756eb3e454b263b610f5cb752bfeacbe29dcf4d8485dbd5a87f0161859f91b",
+      "python_rng_sha256": "d265729e305eb8009ff177062f65e82ece4e564b9aff97a1a8202f6258fe7628"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pick the golden brown hamburg and the hand-sized fries container, place them on the rectangular beige tray.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "5d055f9a4725088e79ace90e1927cd79a43bfb637ab27ad4a10c8a3656c51ca9",
+      "python_rng_sha256": "1e6b3e789d770793028f8ca939f562de02fd0518fa393006ed9bcad7f9d7178b"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Pick the hamburg with white and orange and the Red carton box fries crispy golden, then place them on the green tray.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "a846a8e777b4e8d17d04940b78b72d2dad6f089e88a4f2a9f7dc4a6b32de3850",
+      "python_rng_sha256": "eafa657d8cfac6f624815cc127aa199428d5cbc98cdbc8c7bf3ec0286cfb23a1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick the hamburg with light brown top and the golden fries in red holder, place them on the tray for carrying items.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "c227552d881b4f54a03ac9f7acf90553ed29dc2dc3da0087f626f25837272cef",
+      "python_rng_sha256": "14e8e280d011af9210d826d18fb937c3ed89b62c4a8cc99c184befad8a9f51af"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Use both arms to grab the golden brown hamburg and the Golden fries in red carton box and set them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "eb10e7e1f0195ac92d3e7ef3c648b8017bd229684584971ff45ce256c6a4507f",
+      "python_rng_sha256": "5c134b64abb5943bde3965e292eef2303405492b82b28cf5a668cd7d53e12073"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Pick up the small yellow-marked hamburg wrapper and the hand-sized fries container together, then drop on the rectangular beige tray",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "518761b5d6df6c5b447353bd0a0c665ed8b816b061ce66ed382a685a8d4753bd",
+      "python_rng_sha256": "fc84589cce4f700b88a40a136f464f0226c6b9a459ee217b50ebaac62095b6c7"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Pick the hamburg with white sides and the hand-sized fries container, place them on the medium flat tray.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "a0a4ba4862015733e64384e3c900e6afa8fcf4af245161644061f78338c4a472",
+      "python_rng_sha256": "6acd607308a8728fc627be0a77b14b015ea48a6d64116820ae11f3ef6d257cb0"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Pick the rounded rectangular hamburg wrap and the golden crispy fries inside red box, place them on the rectangular beige tray.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "8f3f87bf6d509530f4c76ae378aa1594faace46afa75437703ee7eeccdcb9517",
+      "python_rng_sha256": "14342c6c2d250ea5220920a15ecabbc42e6dd68553df259cffad0c23c862df88"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Pick up the stackable hamburg box and the Red carton box fries crispy golden together, then drop on the beige tray with soft edges",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "decfde6b7ccd015c282fd03e90634eaa59c9791d8d1e64eb4219c581c7d1aea7",
+      "python_rng_sha256": "b540f65c2a76c00b5709fad95d5ba9aad0ed1cc76eeeb0e07fa79571049fcd93"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Pick up the cardboard hamburg container and the Golden fries in red carton box and place them on the rectangular bright orange serving tray.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "294dee164c161f4e27f0a36f5681b57228072f117978f47b0f0265a49536a2a9",
+      "python_rng_sha256": "ac661c85863e73bbf02993746825deed2cbb21896b0acfbf1e90f82d2134256f"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Pick the small rectangular hamburg and the hand-sized fries container, place them on the medium beige plastic tray.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "2442bb6fc4f0f16841523fadd210ba87ed12f6c1855afc4e347e180a91ad7614",
+      "python_rng_sha256": "c8292885f32ec9b1c123f305f5bc091eef27d0d9bfc56e97e37a449de8a36605"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Place the rounded rectangular hamburg wrap and the golden crispy fries inside red box onto the green tray.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "fbe3acc51b9f6e678bd98eebd35e690cab026f18772312aa86eadf159980f93e",
+      "python_rng_sha256": "e0975d16550b5c5dd9fa78d7cdcab6642236fa070f606477282be844ad525300"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Pick up the golden brown hamburg and the Crispy potato fries with red box, then place on the smooth green tray.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "132b53d9cbbf7221bc5e60268c1cefe7d6d1ff5418e24445175cb771a9f48f29",
+      "python_rng_sha256": "52df94fdf6053d65d12249788c6b483327c8850effef2986e7afd7f0187eb404"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Pick up the small yellow-marked hamburg wrapper and the Crispy potato fries with red box together, then drop on the medium flat tray",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "0ce708b442715f6fd4024e40131ecfa00c29f33a6836c01fcb36a9ed4917b4b2",
+      "python_rng_sha256": "0b8e21536ef8bfc742bb66abb5b68db8bed767aed6f6d402224da262a02f3ebb"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Grab the rectangular cardboard box for hamburg and the golden fries in red holder together, setting them on the medium flat tray.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "35d29b2424619543af7294b37beae3445aea847a5a01d68e82d2deb723114436",
+      "python_rng_sha256": "f74cb2e6d3b5d363839f27a50185fd65da12e1981c1256533183ebe84159473b"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Pick up the cardboard hamburg container and the Golden fries in red carton box and place them on the smooth green tray.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "79394cc7c1df24958bc97dd28e23ed2e769f7c1ef9b47448b737c158ec63eb9e",
+      "python_rng_sha256": "f433235ccf1f1b88dd4128c9f279b31831265f5d8f0948cb0dc6213d8c036813"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the hamburg with light brown top and the Red carton box fries crispy golden together, setting them on the tray for carrying items.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "524f1f09b45bce14af67d80e31b9e7892af98a2042f61561815b3639449c25f6",
+      "python_rng_sha256": "fe5d025ed0e9e738d51935a464c861daa2b7c12c958fc4c1afd83a1fa6b2062c"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Use both arms to place the hamburg with light brown top and the Golden fries in red carton box on the medium flat tray.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "2699f135da09dcd03fe3b40bf7b39625af549c03318544c836e1a2039d969910",
+      "python_rng_sha256": "c8998ea5f9f5f7adff2c5e490721ea453e136070677a65478f75c647d6dfd38c"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Pick up the golden brown hamburg and the golden crispy fries inside red box, then place on the tray for carrying items.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "517f8fbd0f9e31d8ca4a04e656923623f2721b35e5a0a0c3a9e4c7648b1c9ae2",
+      "python_rng_sha256": "1457698c238b3609776035d7b2ef0f776ad6f5db9ad69484ada88785d9ed0ef2"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Use both arms to grab the palm-sized hamburg and the Golden fries in red carton box and set them on the green tray.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "3716d7ca04374c9d85c15a9fb8e10d444dff5ab5a999bb282a246f61e09942a1",
+      "python_rng_sha256": "b3d75dadad86825def8e55fa2a84625a80b47d5a409a0104c2adc95d0f252bd0"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Pick the golden brown food within wrapper and the golden crispy fries inside red box, then place them on the tray for carrying items.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "cfa1b94c2fdde6aa66acddfbf15b5ba611336becdf7d64f3b5abc37ff824206e",
+      "python_rng_sha256": "b20ba34eaba62d836efb4138a916cc0c225c8b79c94bf043fd997ab1e0d07954"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Pick the stackable hamburg box and the golden fries in red holder, place them on the green tray.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "f5ce557cbcd7fd497e3c8f1fce02f651491743f7cdf9549b34e6fefa61b02dc5",
+      "python_rng_sha256": "a17092beed8f1b7fe00affd917e9782d5b6450bef8e7e9b571622b7d6af0800b"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Place the rounded rectangular hamburg wrap and the Golden fries in red carton box onto the smooth green tray.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "530c6fdc2a4433c2fe8cd3d6080e096fa24bf40477d6096c143926361adfc2f6",
+      "python_rng_sha256": "bac44a99b3ef219b740536c511869ac2494ca85bf0a003f9b63b87a86b034b2f"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Use both arms to place the golden brown hamburg and the golden fries in red holder on the medium beige plastic tray.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "869981ae999b74b09df3b5af6b3ccaaffd2e98ef3194fc502e1153a20161559f",
+      "python_rng_sha256": "e99318814251dca0f68b9654aac73f7cc7fb1d9d8c5e6dec89ca08524f9c90f6"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Pick up the golden brown food within wrapper and the Crispy potato fries with red box, then place on the medium beige plastic tray.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "46086161ae3d8b9470c5aaa7fdd643e6fff219f22ab57d4d73926c7cd6fa79b0",
+      "python_rng_sha256": "0bd13ee78876abf01616b16f53d04e7e0f9759360c6421c621f0b76e4e922427"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Use both arms to grab the hamburg with soft texture and the golden crispy fries inside red box and set them on the medium flat tray.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "d7bbb592ec6c9e86985aa7832c12ed00f35b70ddaf692ce4f4a8f9d5f864c898",
+      "python_rng_sha256": "c014ca2df695d65707ff590db373444bb0a9a63c8f88eae94a3086279b353050"
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+  "task": "beat_block_hammer",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Grab the silver hammer head and claw and beat the block",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "5fa58be104b87dc179fdaedc7796781f7852b9a40685957a4e0dd4d89eb4b51e",
+      "python_rng_sha256": "999f23b7cef4677adaaa80780c1607b4f05f4b513a0e10870d678c35d4ad26a9"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Grab the hammer with black handle and beat the block",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "d159216215c56dd0df0519770597a50cf3a9c5ab3b6eb3b3783624f347295223",
+      "python_rng_sha256": "b6a94a2915ba58c9cf1d3cdfaea4f84b8128f182541659d5b40bfecfa84fb998"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Pick the hammer with black handle up and hit the block",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "61346734ae54f19009f5abe7ea3c62b1eb6e7f80433215fd2602f717b1a001a9",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the silver hammer head and claw and beat the block",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "4f53c55344955a38f1df22a045d0a656eaab9aad7a9d3bfcf3ecb980ae52fbdf",
+      "python_rng_sha256": "9c2b6ed5fe96f20a249e343800245274fa6a95fc87326ae12355dceb8ebae1b4"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Use the left arm to grab the silver hammer head and claw, beat the block.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "0a92052b2b642f317e900d4744b4821088c079c3a477e8771442e4b864941e0c",
+      "python_rng_sha256": "042fa365fc3c2854b96231c9e0bf602c34d2b6a84fe35b44b58d50d06bf286bc"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Grab the hammer with black handle and hit the block.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "c518bd5968a2ee8fa6d45f565c384fe8716aa9307f0ffef10e8995bc3e760375",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "fa0c103e6b60b262ba0c103b39b2ed971b0390420cbd15671a456a6bee7f99f3",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "93b9a696e21208829d6022e87eaff9c75dfb29da56e9ba1aedc6ca54089b9708",
+      "python_rng_sha256": "95cac360a045feb25ea50a2cf46a1ac039e927968b063fcba1b023b434928794"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the silver hammer head and claw and hit the block",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "bc9351d1df51fa76f973db25f38ab86a9c7d5e4adb3d8280897e40fe3313d748",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Grab the silver hammer head and claw and hit the block",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "b6e95b1ee230826380398d9e22283ce6e989775e2fb49b2e1d14eadda5d60283",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Use the left arm to grab the silver hammer head and claw then beat block",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "487062e97c469c5c217a61477bc52769dc4881cdc79130386bcb4bed7128f116",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "b1b20607bb083b9d933e331342d176255f41ec004200d53f64a57cbb717169cc",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Grab the hammer with claw and smooth head and strike the block",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "edbdfd6a75f271df7bb3a939effe8c545bd7834705b098bd7a818d02f500a4bf",
+      "python_rng_sha256": "c476f253d4007f17796bede687cead3d343762ccaebad28f89a96a2d73778172"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Use the hammer with claw and smooth head to strike the block",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "29338fb4a09f517cdea477fc75ae3978eb3e694a83b35f08e92345665bf9c7c4",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the silver hammer head and claw and beat the block.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "3e7cf124b029a31755bfb2e0eb0d760a4c262c793015a74af1d935d3ff8d2832",
+      "python_rng_sha256": "3e5417f51d342e538611553bdd8afbd6f96c3f9f1aedb45bee337088c2b224cb"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Grab the hammer with claw and smooth head and beat the block.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "3436cc5db4ab14ccfa2ac3152338a1210fc3d017f2d3cbbcf7e8cc5348429d3e",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the hammer with black handle and beat the block.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "9ba991758c3ca0f1dd9c13f1339e7428eca89bc847c9829d87b8e9bb56935147",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Use the right arm to pick up the hammer with black handle.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "d272d7b1075d6e2520a9b7bdb9ca4b162e9bcde857c3886f41d503e3e38bc6ec",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the hammer with black handle and beat the block.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "7660a16227fa6f95afc96d4b2f5326d94e3712974f4ad797067520de9b064b9d",
+      "python_rng_sha256": "7cb420c9c254707cba6c818f2ce92684fa35480b6098a41c2cb7fa3653f21c45"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the hammer with black handle and beat the block",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "ec68bb5d45c1d4c2f5d88e8af2994bb6666e41123bed5c3037d258e2f4364a06",
+      "python_rng_sha256": "703ceb06474c5fd094718c06f32ba7d011336e4dacca9cf26426826477d36ab9"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Use the hammer with claw and smooth head to strike the block",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "86974bb0d85ff377e35158894706c225f97a4f87a06ec50cf3a6ecb728c29f09",
+      "python_rng_sha256": "e9ad73a479e44f8fa16ce2a1c7485fe826dcd4b6bc0ed415c1256322b2f50462"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Grab the hammer with black handle and beat the block.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "500385f0e6a5c1c96da1236773fdf638abc2d2c43ca6467ca03367ec8d41444b",
+      "python_rng_sha256": "c489cabba90fe8595847221c79c63a4350a410342d3c98fea5028b6bf9e030f3"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Grab the hammer with black handle and beat the block.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "67e8d39c01d729ea3fa13f5a3b1e35a9f9c4d2ad0a6cd9d0bac505026e74ef48",
+      "python_rng_sha256": "2aadd2ce4adff45894c6432ad5adb636e26cd019d5f8950ee706c392a24c7756"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Use the left arm to grab the hammer with black handle, beat the block.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "774e23b86fe1d7315f21966e9a39c2554d8214dcc0f7a004c3fb188600315767",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "576ae581e73fd340d371d3dfd67f3fbbd7e7cd78c05216c1799c31935726d24a",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Pick the hammer with black handle up and hit the block",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "05a320e4bd24e9e189b7563109f2b5531ba8679b9ac440737d27aada5ecba942",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "10fce5ef868611a48836f07a0c5c9065243fb9fcaed69114416199298b335f74",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the silver hammer head and claw and strike the block",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "1f8eb5fe8e8452a1a049edb2215e0264ad74ccafb2fa7fd976873dbd8b30dcc8",
+      "python_rng_sha256": "aedd980cccaf31f67b22e13d098dfdb9de9a2bf980d722f36886e5893b1a93e5"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Use the right arm to grab the hammer with black handle then beat block",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "11e411c4f5abbf7aadc14852bb43f1fab953a9c691911b2a88a59e1fb42ecd97",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick the silver hammer head and claw up and hit the block",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "efb8cb9f5b7ca396b6b10a6b229b4a32b1aa4c6da05a5cc85391304db480cf04",
+      "python_rng_sha256": "90dda8cc0e8aea4ac737c5ddc129bddb0ca78a29e8eeae8f9d2824275c255042"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Grab the silver hammer head and claw and hit the block",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "0df65720eef25aa520ff718d1945d57985a93f837ad8f6216ea0f71e76dcda7b",
+      "python_rng_sha256": "96d3101eca09e3ebc383fcb83c813887a58b2ad01e51aa56ced20f8753bdff32"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "615b84c9dfb7f27d942944dfc37a2019af1fe3b9a25e302334e85d32e7259c17",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Grab the hammer with claw and smooth head and beat the block.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "dd3b592999e37c471c5f017e52f820d7f4adc32532ac0c7aa721dc3de1f1b8aa",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Grab the hammer with black handle and strike the block",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "ecf0d127a3c9c8909a0de6727029b7be9a40758f0a48dbb684c5961f41dd3286",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "a8a036b1fe6b1998d9325632df1f8ae23a254c7832237b7e117eeb91fad8763e",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "6c3b6b8e2764281a06e46fc6592f2f3f816f4c8b5458352981265dce8ea26eba",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Grab the hammer with black handle and hit the block.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "f0d70973b9e2f556fbe64173d7d98ce444cb2b00341861d9c3fd805381c0a433",
+      "python_rng_sha256": "9f8d5f39344506d0cb015323da3e6975cb4a22bf6c8b19f3b8ea1ac280efa2fd"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Use the left arm to grab the hammer with black handle, beat the block.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "6581757352c805cf0aed29ac4db38a23d900b78edaa5b03d99a2e90fd565249e",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Use the left arm to grab the hammer with claw and smooth head then beat block",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "b5a2c6d98ce5f0c02d2034a66dbb9025641a3bc143c26f396cc3f6b1ae060b4a",
+      "python_rng_sha256": "ff011cb01ae778162b9b77f6b19c9a6dfbf2abe65510d9ad81ffbfc8525219f5"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Grab the hammer with black handle and hit the block.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "602af8e862f7d16e4d220790e82fdd3b0cb3782e20e46f7636f5e9175e87a6bf",
+      "python_rng_sha256": "38e5b1f43640f0abfa6dbb02ae0452827ead7116c13b6dc2249237b30a869213"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the silver hammer head and claw and beat the block.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "0007aaf896f1725d7959380a75855adb7bc55b690163f05de994be4c36a507ab",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Pick the silver hammer head and claw up and hit the block",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "6e8ba079d32b677b7dd14af38d0562b23eb5ad2077052db1a6445939c5a805c1",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Use the left arm to grab the hammer with black handle, beat the block.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "ed10efe936c07aebcf13106127734189fe31ef8014d091ae2fdf7984d9b5be14",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Grab the silver hammer head and claw and hit the block",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "8286ba740d13429ef710198dff2ac7f1877516d3adaae93a89c4f8a2179b914f",
+      "python_rng_sha256": "90e81d73b2a220a2a7ca7463b5647e785ab4d2a7882315b7591fb9ff854ac84e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Use the right arm to grab the hammer with claw and smooth head, beat the block.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "4d0575258eb4c239cedb4cd354e252e2a2d73285dc2874208d701c4c5388d074",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Grab the hammer with claw and smooth head and strike the block",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "28ea404a99d63891aa17ae985479d3c9f355b064716db1badd4d0566fd85b38d",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Use the hammer with black handle to strike the block",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "75f6e971a6b1303f17c8f4dceae37d1d4d211d4b95557bc5cadb5ebb145de14b",
+      "python_rng_sha256": "93453c31bdced51d85ddc8f38f8cb4cb68d7740fae11a6f68a4ccdd94f3dfad1"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Use the right arm to grab the hammer with black handle, beat the block.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "0612700054ad515b48ddd4108d2f6ac30c96baf5c4538f3b9c8baacbec22e009",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Grab the hammer with black handle and hit the block",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "83a30479b944c058ddb750e0c77ee085e1a35d57812adebb2b44956b56586157",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Use the silver hammer head and claw to strike the block",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "685c51bcec79c6685f4b3d79932916eccd254d8fe9506647a021363b58620d63",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Use the left arm to grab the silver hammer head and claw then beat block",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "5238a39ec683a966389fa108a167efacbf87eeea6508297cdd70f2c103bdb225",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the silver hammer head and claw to strike the block",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "39b907fa5f33a49db6ca938d62edb3a639ecbb545a697dfc00f097cf549ffb16",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Grab the silver hammer head and claw and hit the block.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "142a70bad5e9cb2f727cdb19eaf48f8e3d0751a368d304ecccc82d903d305b65",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Use the right arm to grab the silver hammer head and claw then beat block",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "9463eb9d060ab0b21628bbc2e06e056a6b2b3341caf8eca5c8677ead1d1d1677",
+      "python_rng_sha256": "04846142893e40699881dce60f6e7df37387a94733ff99a4cb2a067e69902c26"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Pick the silver hammer head and claw up and hit the block",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "d0e6a62878e4a187627d970a67fe35f0fce636c295413c861a120df03720e2f3",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Use the hammer with claw and smooth head to strike the block",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "17fd85219d4c05312c701d53d18e7a4990b0c0d11a901a6b79557f786c439c3e",
+      "python_rng_sha256": "641f101336ed62fcb90e2d5f33a7727fef71fbe8f1d3bee803603279c25c7d68"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "a66a7c69b640cb91d2c01717822c77f2d5102c398c598ca153e7ee3df17c2a95",
+      "python_rng_sha256": "724e23b9bb3abbcb04c84fffc2fd61d9085acdbe5f14dfa28e3020e0aff82a7f"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "e47ca898355ef03c6acd56112eb37cad8f9fc61c791bf640dcc3969966f8bb21",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "c539bd91f6563c6dda1c9bfbc7bb1a130a0b43925dc658837cd49ded8c5e6df9",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Use the right arm to pick up the silver hammer head and claw.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "43cbbe61d308861c494745a44c4605f02e6889bea3388889c59b03430f922fd1",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Pick the silver hammer head and claw up and hit the block",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "62ca294036dbf76e66472cab7d40da2f7c4f79f7344735c80d965deac56c9b61",
+      "python_rng_sha256": "6ac21f02050cc27442b257ce281f0ae2d59be60511ded9cac3a69963080adea3"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "0b5a248267d7ca03e3565ae8029faeaefa32960d3875d5acaf1dfab20796c589",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Grab the hammer with claw and smooth head and beat the block",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "af6b169d75913760460e30ecad6b63a5812b888db25eb67bd3605291dd476bed",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Grab the silver hammer head and claw and hit the block",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "1d4d2fc718765e323e9438b872202040fab62872f5a6bd456b019771261762c6",
+      "python_rng_sha256": "9b8d153a97efa535cb6bbaa2f4030c69aebabaf68d643fbdda91c169ea1e5db4"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Grab the hammer with black handle and strike the block",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "69de3103a1e4866134e38363e851fa16de46edbac0839dc806e3a583f0e32705",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the silver hammer head and claw and strike the block",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "66be2f816b3a2e3386feb2fe4e56ea009f766558fb6ec3e131c311a2a9df5aec",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Use the left arm to pick up the hammer with claw and smooth head.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "86d5d22d28019ab28bb8a181637e338256abfd36f82beb40639e99768719a539",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the hammer with black handle and hit the block",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "364659aefe0d00d5618500679780242e7374c34a9388b67edfa4e2d763365e95",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Grab the hammer with claw and smooth head and beat the block",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "88cbaa843cfef09fe100e765e70c3f518ba8d2c6a86f2d775bbcc43bf872e1af",
+      "python_rng_sha256": "7662161755f6e355fd784a288bdce1a024890fc3c434e3d95672e5895eacbaad"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "3c1ba3065df38ca360fc211cb6f83db86ce5bb108517432624c162f5390cf387",
+      "python_rng_sha256": "2928df65d57aa92f3244b8dec0863be4919c853e35dd68dd1373e5dc3c236c51"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Use the right arm to grab the hammer with black handle then beat block",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "b7e53bb57bb5337e452fb96922ef88305770e039c727d69719188e1e01e058c3",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "e4ca401354d755d163bd071793ba52234de609b4421d6302e16acd450dc5b19b",
+      "python_rng_sha256": "fc635adb1232fe7c812549423af66b7243c5cc948a6c08f9c52791e86adecdc0"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Pick the hammer with black handle up and hit the block",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "989b6f7bf742ea24c1ebce23b5c211a7b634c5eba28a2f025c4e4179547ff8b7",
+      "python_rng_sha256": "afd6af3986698b4884b31a5b85afacd2af4c61622198b119330ad72093d38a70"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "3a3544f3f0dd74a1463aa0a23bf84f8e13dd0fc7a1363f94434f8c4a74035c63",
+      "python_rng_sha256": "c0f3d1fd12ec1417cf428434ed4f83aa31aeced2ae75e9d446811d736719b55c"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Grab the silver hammer head and claw and hit the block.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "5ba88cf93235f595312e7c2e5024c968a1850bcf871df0bdce6c27a9e7f23e8d",
+      "python_rng_sha256": "955481ce98b894cc9e1ed06377a0b80702d48d30b0665f414fc2fcf933daeb62"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "c209bb77f5f30a26e9dc51331850f3d44a94a30e3979feae6673d3a22be2e559",
+      "python_rng_sha256": "dcfcbdf19bfec5133ca493f0342911e7e88776dc47204e1425415b12edc9c203"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "31fac836f92bb7d14db0697a3986431eb9d29f23024278526c15c54b4190412c",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "e4ef923ba21c69857db340f2132aea108518b712ee95de1ef112ceac9dbee858",
+      "python_rng_sha256": "8c19465fe00985d649d070e27b15da480d178e6fe0b771c0fcf706e313971396"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Grab the hammer with black handle and beat the block.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "832dd58c469a03b0f7d1f9acbde1fdc34770ec299d06e58af20bafe8850fc918",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Use the right arm to grab the hammer with black handle, beat the block.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "0848142bf0c7923dd86797639ad3af7f95aab8d0cda0b3b59be9338e11269631",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Use the silver hammer head and claw to strike the block",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "f13210dd776649666aa2ee62cb31a2eccbb232491609603ac999a72aca8303f2",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Grab the silver hammer head and claw and beat the block",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "c7bcb3f19fec5e7e3167a3f9ac3552c74bfac20337c3238f7be8a2f91fd8d99a",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Grab the hammer with claw and smooth head and beat the block",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "8fa98856a2790cd4366be274e13e81dd26abafadddd175d5777abb9dcd1c819e",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Use the right arm to grab the hammer with claw and smooth head, beat the block.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "a772d32c31ab70d7515ef4d166dc96a5ee4602b921a83decf3b3327af609575e",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Grab the hammer with claw and smooth head and beat the block.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "843094c09a0cfd0afef7652dd1af68b85fbf262551e7bf26dbb1facc6e55fdf5",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Grab the hammer with claw and smooth head and strike the block",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "c4e939d46d4d44a7d18587dc550482e72550c6717da12f369c00e907aff5eeaa",
+      "python_rng_sha256": "3213adfba615c638e08f30022765397a1fa0f161cf5f2b91c0d75f8e0679e2b3"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Use the right arm to grab the hammer with black handle then beat block",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "4919fa3c5bdf803b2f378aaf9342a57cec875652aabb83c73e1e6559ba66e0c4",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Pick the silver hammer head and claw up and hit the block",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "e00b987a659887bef841aa34938abfcfa060da855c8596603d8b8c2598b2c7b7",
+      "python_rng_sha256": "3ed2aed823132ddaef29204e5afdcb8052ca487d89e96e78637dcb4af9fef797"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Use the left arm to grab the hammer with claw and smooth head, beat the block.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "c20ac023abc5d8b8253c88f963220205db3099c4eef5d2eff70ca3d8f6a1a292",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the hammer with black handle and beat the block",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "556baa6ceea0c4524c1ec95264ad18b28b1da2a78157964eb52ddefb2ebd21db",
+      "python_rng_sha256": "cadb020f85292a86d948a156d6fc172da0b49f2890a9bf4f459f4a0d23fc8600"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "282595e48b4caf4ed60f457bae5ffc4663b67970b01a216da17f6a9e4d1efea8",
+      "python_rng_sha256": "19f38d265968959ddcfd99c54aa998a2215151fef0272d8bf569a05a959f9d9a"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Grab the hammer with black handle and strike the block",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "73414b6dd07d7154f433ec34a8bab77f487431d31731b1671866a4e3d80c0c7c",
+      "python_rng_sha256": "057f8bbe35d49c2357fce7b635cf713fcc5899af4a80875f63bc99a50e04fa5f"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Grab the hammer with claw and smooth head and hit the block.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "cebd2a8360fbcdce7dd75e8b5e0eabe0acdbe982115c3e32a0d6896d878cb5e0",
+      "python_rng_sha256": "bdda8952cd6f1cc1d33e8cecc6ea9980439e66c8d894a5d2092e8fafae094894"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Grab the silver hammer head and claw and hit the block.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "70c4cef644e4e19dfef44e92aa25e642da67a2c9489f6e7d263248001eedb057",
+      "python_rng_sha256": "921fa1a0c6cea6223381df99865f64e06fcd5194e6870998778709a0a7188f14"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Use the silver hammer head and claw to strike the block",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "bd4c9ac220a9133c85f77180ff3a45b5ccc469156030d5a9e5f0ed2273fb0977",
+      "python_rng_sha256": "58e7a0980858547604d84d223831d29363cf449a58f651ab17b9f99507587542"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Grab the hammer with black handle and beat the block.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "978db58efe661cfb2cbbf99f8cb9ef7dca1ca912a1333617ab8bfb9090dd169f",
+      "python_rng_sha256": "b97835f964eddba47caf3d6c14ad383d788bf5c6867cbdf8cd7749870acc0710"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Pick the hammer with claw and smooth head up and hit the block",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "a36c1817d0fa6cdceca94932021f2df1b7e2e1e2c63313d93bd4b3294430fb4c",
+      "python_rng_sha256": "4e7a970413cecc1046d625d3e59be9db7d14574835261a8c110d35d7999661ea"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Use the right arm to grab the silver hammer head and claw, beat the block.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "1cd2413c860a2800c3c5d6e0bcef31a88851f1426c58008fbeef4a62be0b4137",
+      "python_rng_sha256": "9f4472316f3e3887c203a65b18c966b23928452441047b30132caf552c20ca89"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Use the right arm to grab the hammer with claw and smooth head, beat the block.",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "6fdf5b2cf2232f63ac69ad192a4816c19ae600e5de1dc9dbbb75b45fa0a7e42d",
+      "python_rng_sha256": "8e1f05e52a40760cb14f555ce4afa6915e1b5550f56419fc94d527eca34b27aa"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Use the left arm to grab the silver hammer head and claw then beat block",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "ead6427f8a2de558f03bdbd25659025c6d80c1ee16327536e5741ee87c168ef4",
+      "python_rng_sha256": "6818715f0cf6d22ace281170e0aadf68286acd86b124f9671d8cc87035114c06"
+    }
+  ]
+}

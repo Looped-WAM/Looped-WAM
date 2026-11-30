@@ -1,0 +1,29 @@
+conda_env: ''
+policy_name: loopwam_policy_gate
+task_name: adjust_bottle
+task_config: demo_clean
+seed: 42
+instruction_type: unseen
+episode_num: 100
+multi_episode_num: 100
+gpu_ids:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+common:
+  num_video_frames: 8
+  video_height: 384
+  video_width: 320
+loops: 4
+nfe: 10
+text_device: cpu
+custom_inference_model: loopwam
+gate_mode: adaptive
+gate_path: kvcache
+gate_threshold: 0.5
+video_loops: 4

@@ -1,0 +1,805 @@
+{
+  "task": "stack_bowls_two",
+  "episodes": [
+    {
+      "scene_seed": 4300002,
+      "instruction": "Take the light blue bowl with darkened rim, set it down, and stack the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "feaa4f597c0131e1faa4e5a7c9db326cae6c4833c55f52b810716ec68eb7bc41",
+      "python_rng_sha256": "c6c1a86581f2c3a92e06dad8bc4b689f8a8b048de4db25e96865f62c14312db4"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Stack the light blue bowl with darkened rim on top of the small smooth brown-rimmed bowl.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "bbc10e5a0740de253856490d594c26bc3a03463ae3c9573824e7040e6cd0322a",
+      "python_rng_sha256": "b20638dbab7b4233adfda24b333115cfb3dcde7659e4854beadc39a40bec8ab0"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Stack the light blue bowl with darkened rim directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "b4fc5e71a844c553266b68a965192173e925ecf0c00a78516fd7c7c367f7d295",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Stack the smooth bowl with glossy finish directly over the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "754c7a30e2038b19f7c2c4926350b0598e30bc0595db0862ade9a3385fc46874",
+      "python_rng_sha256": "93067ee2a28aabdf632ce5588cfe9b6d240a59ac5a617859acffbcf06681ee3b"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Take the light blue bowl with darkened rim, set it down, and stack the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "a7a963a8d051296603d36547fe78e13753a567f061f13cc2e144aa3a7191ce5a",
+      "python_rng_sha256": "28505badcc3bee5d4c5257c03b55e18243e2e41a7a77b7b3f9e38219a1ada009"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the light blue bowl with darkened rim to stack them.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "c0c559ad67a9cd6cd54f173e48b3accd4c0992f5158bcf7d0277a79ac1e4575b",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Place the small smooth brown-rimmed bowl onto the smooth bowl with glossy finish to form a stack.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "797891d19bcdea9882cc27209266254d0c78c9e927ebd8459d1e29c582d61abb",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Place the smooth bowl with glossy finish onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "7e5a5190383005e6cb1ddceb897c3cb672cd8f6532be8dd268e5a1397b5620ca",
+      "python_rng_sha256": "d51687158494672a6d5dfa050c67a2a617db4b2585998b2c61dabc421011e40d"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Place the smooth bowl with glossy finish onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "42c91bf9e368148472b754389b26837633207c5afb3390b5917861c78a707505",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the smooth bowl with glossy finish and stack the smooth bowl with glossy finish on it.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "6cfd06c90dc015c5dfc56ccd7c3be00b62d72b6ca0cf69d43ae1a1ff38d7d38b",
+      "python_rng_sha256": "96ce3f1d02954074a727523090af2319021534159de33b506cc62999a279095a"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "a99026a754badc6db0bee918fccedf42253fe4ebc02c30bc54687dcadbaecbb7",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Take the smooth bowl with glossy finish, set it down, and stack the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "2ba8c4c4bf2eead3c00c4bad51d9d23f7e65a655a3fb2ee0aad0082c905e2a9e",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Stack the smooth bowl with glossy finish directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "57244b41c15faa1310dda44f31ee2f74f1eb3836ba0a696ad8c15dc02fbeab3a",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Place the small smooth brown-rimmed bowl down, then put the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "889db080213d90fe4ea0d37055d4f3c1a64c7018f73101073ea0e1378d85c49e",
+      "python_rng_sha256": "93fecbdb4f0a5f1a752811bf92edd55f1fb314a21d72b4f8eacb2d0bcbe9d047"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Place the light blue bowl with darkened rim carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "5b6b67ee5e7e911ec8654cf26854f5aa35a882950339bee9667168b84e2655ce",
+      "python_rng_sha256": "b13f9593e47853aaf81bb9f7a1cd0d68b25af9635499a3c9f5c53ac513633da4"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Grab the light blue bowl with darkened rim and stack the small smooth brown-rimmed bowl on it.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "add9418475f4ad7e54d6dfd70086f5d987d47e88223de0c8e97371a07317ac23",
+      "python_rng_sha256": "af01fcd9f3b149361965fe04afedba44fccba8ab0ef2266af3f9a9bc8024ebb6"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Place the light blue bowl with darkened rim onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "aa0ba372693bc4bc1b1cb18f2508c432cb40f6016065ac12f9ca0df4fe73a674",
+      "python_rng_sha256": "b5fad931fc1c4e6eae40c96595594df82949efb6064300d12aa30402fab5dbda"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the smooth bowl with glossy finish, then set the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "d315c7d899a59f4484081cf5994ac2d501c8f0e16dbc2f531d8c0939c5d85f4e",
+      "python_rng_sha256": "1bb522b761c482dcdc12942e3c4648963cf8f6af837a45f5ad4a33e8580683fc"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Place the light blue bowl with darkened rim carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "81858a1a953578ac0a54ea4587bdc6648873498149f171ebe362c053d1e0be1c",
+      "python_rng_sha256": "fe88eab023152c424e5a13211fb0f33e27269ccceac2daf70188ff8df465ae4b"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the light blue bowl with darkened rim and stack the small smooth brown-rimmed bowl on it.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "eef98980f48da672f8c6c3869cd0a32a1c7b1de1487e6c80deba91eefbbc38b9",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Stack the smooth bowl with glossy finish directly over the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "76d6be57e3ab9aa340c1ab5e4bf14562d99ab08db959886421c0fce5ae530013",
+      "python_rng_sha256": "54757509b92a867abd37c06b90eae844899a5e131142f7e61ae0284ec81d9a44"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "a9695cd50377e5f2297119f553808393fb856ffe9ba9eb2792e313f1721ec9a8",
+      "python_rng_sha256": "fb4bbbf040dd6b83d79c190650d82205a9b0d92a5338df243e64cfabbdc25625"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "0943bd89f4b7fa3626bd7c6483161af8b0ea823242c8974058478fe587d29f95",
+      "python_rng_sha256": "c046acf3e4fb06b9214fcb320ae89a88e5497eaad22ef064349cd00e7c29a3e7"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Grab the smooth bowl with glossy finish and stack the smooth bowl with glossy finish on it.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "e54ad07790a61db64ac6ba00522cb53a6271c80472ecac554f3d70ca9c8b97a9",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Place the light blue bowl with darkened rim down, then put the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "2ede9fb578735810a271a3a3f3305d4e061c9258b2e5c054bcc645678157d496",
+      "python_rng_sha256": "37b7f5ac9df95d2163477a908c12042151c4e438348aaf2f5b26b477336e21eb"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick up the small smooth brown-rimmed bowl and stack the small smooth brown-rimmed bowl above.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "8d139cd6a3d07f281ccb620edd7e8b16774319e191125670ae052492a5be813d",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Place the smooth bowl with glossy finish carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "7b8937f224daa5fef4ed7e9b0382dd0031ea34d3727ebc765f93ede9af00534b",
+      "python_rng_sha256": "cb8fe55e96c423b5ecec13714a7dfae29aef755317e750e011dee813640ea546"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Stack the light blue bowl with darkened rim on top of the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "f44b6755b865ac0621a9ee4758d620292dce55ea481e85129e6ad128e977dd16",
+      "python_rng_sha256": "3fc465f896a331e757e8506a8147769e0914ac9f3ddf695f2052433803618044"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Stack the small smooth brown-rimmed bowl directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "643c18120e518bf519a60d2c97a633cfa7b0ffcd9e250043f657d3c8b5fdba79",
+      "python_rng_sha256": "0cb3e4270326a59f23eed984ebaad0e0da2d9009acf93c9b6d9c1f509809dff8"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Stack the light blue bowl with darkened rim on top of the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "db7ce5af94258ff980c5946e023fb6f06d525e80f8657b8deb6783c642809f80",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Place the smooth bowl with glossy finish onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "a7c9e3b0a19eb446b97ce0508ca0bfacb18057b33b766d0e23e86dd41bcf1b21",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Place the smooth bowl with glossy finish down, then put the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "7c9f87c77c3e84c84616f08ab1040ee1778a025722e3421e33258241ad9175f9",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Pick up the small smooth brown-rimmed bowl and stack the small smooth brown-rimmed bowl above.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "5b6200494f465a27cc3ec1c06346663c974b41d4f2e7ff8b32e20ed9670f247d",
+      "python_rng_sha256": "d9ef5f7c647414dd3fbc33652d6622a144ce33ebf3d4f4f7ea8cf06e588971ef"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Take the smooth bowl with glossy finish, set it down, and stack the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "c92825529700af8a74ec0a0bf404e173224761613998bfac6fb2cdcacadc90da",
+      "python_rng_sha256": "0425ce2d4599fa28265becb4e9f402a8fb44ecb22350be195338dd65c1196053"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Grab the light blue bowl with darkened rim, then set the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "54e1b773097e5b59597ae3c378c0432f6fe6a384e16eea97df86b1374f943fd0",
+      "python_rng_sha256": "30a264e501ca0378f374278298f642c753785cb9fdd1a6222e9a233ec1b099de"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Grab the small smooth brown-rimmed bowl and stack the smooth bowl with glossy finish on it.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "2a45461e36b9308bc4ef8045b05ef3a13869bd3376c81046f11a5828e47cf6e2",
+      "python_rng_sha256": "9bdfc36e7cb344ffe2a5f529e65beacc582e8c4c5c603bf96401061a4462b3b7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Take the small smooth brown-rimmed bowl, set it down, and stack the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "302da48fb6cd8c5134451c62271a3a87a7b7271f010a7db661249c3fcb57c27c",
+      "python_rng_sha256": "f15c8fc72fc48cf013e1f47f684245b27949554c282d96afc1c807ebfae51e72"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Pick up the smooth bowl with glossy finish and stack the small smooth brown-rimmed bowl above.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "1c42146f25e8126d3b3de81f81ae9ff33445d6ed21de25977036402a311370e0",
+      "python_rng_sha256": "5839a571cf16503c7a28e8dc6933ddc02d97abb91c4753ee5d850fb11e107bb2"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Place the smooth bowl with glossy finish onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "c9c122b2852f09f1b1ba86bee2996dff6ae186fd7d05290a87bb75063044e09d",
+      "python_rng_sha256": "e524a0efe90d027cd69df37ea9f692ecbc20d82770a6095582d17e4c9811f514"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Place the light blue bowl with darkened rim down, then put the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "c711de81fe7974ecfa7eaa99c17c1f2f861cd21bc00b98710e23a4cdecfa8cb8",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "e1da67f2316a50c5007c35adac3ce222b3f234e236ac8c3b0e09545a0d039c10",
+      "python_rng_sha256": "e779e3c08cc777f8e0673280c5547279b141e1fab313c0abe826c189f6b88031"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Grab the light blue bowl with darkened rim, then set the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "c4144fc7140ffcef71a2cd5d4f86c6fa8295694c0f5ef0c9fb562cd7dabb0c0a",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Grab the small smooth brown-rimmed bowl and stack the smooth bowl with glossy finish on it.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "feb7e5bf263b18561e18e659a6d08c5c89322b9a6a9c93f43e24ac32efa7b553",
+      "python_rng_sha256": "94f1303b240627526787f28aa799e3ea351397408c98504b26054c615e63dce3"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Place the light blue bowl with darkened rim carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "7b87caeae5cd86b55aedb54ebb10b7ff5985cbc618da98d34b3985f9b2427de7",
+      "python_rng_sha256": "7efc7d6d5106168c25fc1bf157be272c3bfeb6e61865c075819da9d46839863d"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Stack the smooth bowl with glossy finish directly over the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "d7988d6e7c8c829a6fba863a32922831622dc4c541ae253c6da29a301ee68adc",
+      "python_rng_sha256": "4b72e668741b31fa9405dc64f7c4e79734bd6a3ba452d9958fa648d248f349aa"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the smooth bowl with glossy finish, then set the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "afb49841f0d545b5a224e6e9879233456b2f4195080b927926485557837aab66",
+      "python_rng_sha256": "5ea5987aa9d6cd84d34471fed526e95a44786c07b86757ff8783fba496b6e7f7"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Grab the small smooth brown-rimmed bowl and stack the smooth bowl with glossy finish on it.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "d1dbaa9699cea5e1cf5c11e16b0bda30dde4645ca235ae6792502daf824c4813",
+      "python_rng_sha256": "da52efcba524dbed4087f233aa9e0f3b55c5decde86ce35ab4154ad6b780fb59"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Take the smooth bowl with glossy finish, set it down, and stack the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "9af53d0d51cc52bf3379d9596919d19a1ee710dd60b8651eb2a8a2cedda2401b",
+      "python_rng_sha256": "5b54dc008d66e1fa7cfda7b31f240d8a0839490945b069d32837beee1a42e71e"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Grab the smooth bowl with glossy finish, then set the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "b9d953274b257350b898b01451b76ac707381f877903c4e6c3e594ff00fd50de",
+      "python_rng_sha256": "1d1ea1ae46934057ff7394a82213a9854d6155aa874cb866087e8e73f73e5d47"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Stack the smooth bowl with glossy finish on top of the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "ff0485b2b8d21d6b9d7cbb169e59732ea8f485262d01f2e51163842cf7c27bed",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the small smooth brown-rimmed bowl and stack the light blue bowl with darkened rim on it.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "2cbd254e9df73888c03e34df518f9f8786d30426e1e338d45c4350ea8ec20c88",
+      "python_rng_sha256": "275e0b74ecdd7c72bce9a6652285837bf511b628261cd645aefeea162a23bee2"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Place the light blue bowl with darkened rim onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "bd5efbdc61513bf45ee58c349e97921f5ad60d51b1f3e1a4f9ad5de2845c5733",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "855a5c12f08c7d3f583061e68e8977ddf27afab63304df9bc5c891fd8968e207",
+      "python_rng_sha256": "d2503c2a49e01475758239ec9a5f6c39c8a1571ac7c69b0f0c4f6bc31254ff97"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Pick up the small smooth brown-rimmed bowl and stack the light blue bowl with darkened rim above.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "d3f3cd4e268a0b87090e1d97429e6ea2f6c2e1cfbc272a8d57444a7210e4c938",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Grab the smooth bowl with glossy finish, then set the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "81a0ad24d2cbbc04d022492d3f2c52b0a3fcff35359194dbec419466aeb3af3a",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Place the smooth bowl with glossy finish down, then put the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "ef86662d00a5f18690cbf1f64b3204ae95e83af60925faacae8f1ce65e5b3347",
+      "python_rng_sha256": "ecdea0a065d5dac964ce3914caeff8a3de3012e9712cdbf2021bb816806fe79b"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Stack the light blue bowl with darkened rim directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "894046d22370a3e89067ff10e8268edbb89ef5d24784f9c579245a69d5af2a79",
+      "python_rng_sha256": "d01b1ae10950ac5cb306ad30863875fa3902f547311ae7c0b2dbf1181fb00d96"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Place the smooth bowl with glossy finish onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "bee4e3ea2b233411d9c75e1f6ef5e354cd82ccb1e826108d81c5cd02177a9371",
+      "python_rng_sha256": "e02af358a4bdcd935a71e38406a1c139b38a2e921e61988cc406b08f83c6f2cd"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "691f28f8a5ffba558938e72cf9af2f86811560b27718af1fbbbf05d6e2c12ad3",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Take the smooth bowl with glossy finish, set it down, and stack the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "9991c25815d709152d7e9475d886c6a8c8c5eae1fc80e163274648ce8de313d7",
+      "python_rng_sha256": "4729938a77ab6a710ca609cfd7c60828eb977e3f12092049fcbf8933be94c2d9"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Take the small smooth brown-rimmed bowl, set it down, and stack the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "0f18b1eb9f91108fe3ea206f06ebafeefb3a0a4c55f4be1781122edc0951a11b",
+      "python_rng_sha256": "c88d173d34b3bf0ab6cd498c5c7beaf878f760edcf53dbb14c59c0cb88543fb9"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Stack the light blue bowl with darkened rim on top of the small smooth brown-rimmed bowl.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "58b4d070311e0cc16172116aabc10f69cc901b4903ee6239c2213f6711f95f29",
+      "python_rng_sha256": "8a64cb191f98a1a2aabe64e72be181af6f67b3dbca0b7a10e4acfde031028086"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Grab the light blue bowl with darkened rim and stack the light blue bowl with darkened rim on it.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "805a5c2ab448484c2cc3c269d9a4992b46097457238b587dc7378fa0cd01312f",
+      "python_rng_sha256": "05db9f408285d022b12a3f1597e20bd86c35956b34aa46a83e87e700a8b01a91"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "1f6be6a9a471828f8b59806ff80a17e3bf0fea55fc782bf9e54bee7e8eb2eb4b",
+      "python_rng_sha256": "8650a361f0ca3bbcd779b624c7c506f1f4cf11277fe49ae3e4e3d2e6b1f25afc"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "6c0f7226e200896278a75d00864ad8b13e2625916b4f1a79e0c6ff671299d4ec",
+      "python_rng_sha256": "4b48ae8b470187d970dfb58daed92775345f9f7570b7f01e3a5ac646d20a5877"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the light blue bowl with darkened rim to stack them.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "ffc8eb37e80f3d4ec843cfde2bf058500df4de8b9112638e79a9638f36b57b31",
+      "python_rng_sha256": "03b97b47fbd9c6f02cc79d9d3d4b055c1b462db2007b13bf34b0f50403d03fc4"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the light blue bowl with darkened rim to stack them.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "35510835220a96cd5db08f3f1696e0ffe00c57ae95a40e2ca2456bf128be92fb",
+      "python_rng_sha256": "21222e2f12ea3167f023131b07e2fc29822b0472ddd4db8f0a79ff79203b068d"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Take the light blue bowl with darkened rim, set it down, and stack the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "12d0db12a4422d67a4f0f53d71fb8d1a95fda8d075e0af0953060f52d38931df",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Grab the small smooth brown-rimmed bowl and stack the light blue bowl with darkened rim on it.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "953389bc1ef7d5437794138d790f4fe3a3de8822ad778f16530772aa34432f7d",
+      "python_rng_sha256": "e997c79bc2a252f7f2ea2468619612ad37fc5d9ac51c6f79ce29cafbfd22da14"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the smooth bowl with glossy finish to stack them.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "083e61d3f656a5668e997afc344aeed800d9cf0649dacc27b1bbd0199438285f",
+      "python_rng_sha256": "689dc53074e46038a81c27d7e0638303586641f0518c716bf34734f6a09f0902"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the light blue bowl with darkened rim and stack the smooth bowl with glossy finish on it.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "462e599512ff801c8aa2f84b2952833f69d1b302633132d213deaad71f097c2a",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Pick up the smooth bowl with glossy finish and stack the light blue bowl with darkened rim above.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "d00656e0a9e602cdd0e0a7bcf28cea4ee00ac4636d2c7aa1727711fd1809230e",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Stack the light blue bowl with darkened rim directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "d6012604997b20a4318dff485071bca0b025e471cad45c9833e835b2311a408f",
+      "python_rng_sha256": "94e025a9d509238414d6ab261af8b90373c2701523b117c89bd60f4184a670a5"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Place the smooth bowl with glossy finish onto the small smooth brown-rimmed bowl to form a stack.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "2acb32efa08e32f02bbcf8055eb04a99b52ae5887ed97052cccf4e499cfd3fe5",
+      "python_rng_sha256": "cf34c18d25ec82f0843a9727b8e5aa34b390aed6c5f68815abe06c592b0aa691"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Place the small smooth brown-rimmed bowl onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "0505dd8594f13c49227629fe4f9194c72b3d62f95ea32d706702f5ef655b98aa",
+      "python_rng_sha256": "9f39b7050ccac6c7d41740ef6b6f5a5fcafe52a4d317d20ba95521e9b8ae64e4"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the smooth bowl with glossy finish on top.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "cac4e84c654343a34532bcb792cb0c37ad1b9925e684c4449477fd80f00a3847",
+      "python_rng_sha256": "683d667cab60e2508912487426dd2163bfceb4a29a0d45d56dccaf4dccb90e64"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Grab the smooth bowl with glossy finish and stack the small smooth brown-rimmed bowl on it.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "b24fe31f4a4d511b911e0a87eb3c15b430ea8f41ffffe8cb0a67d33503cb1f3b",
+      "python_rng_sha256": "4e142cf530427f60f40063a2680debf908fb800cc9f9d45c3f1b927b4bed3035"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Stack the smooth bowl with glossy finish directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "02c0327d9f04350fa22fbe6c28e9c6cf22ccc8e8228294732eae919e4e025006",
+      "python_rng_sha256": "ae05f89d721cbadff5841443bd435a9bbbcc80cd4e3665a0900a1d7667f34530"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Place the light blue bowl with darkened rim carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "533f93d3a15cf6a6e42cecd86bd866ce97116963e811951d4a7dcf1b641dfc48",
+      "python_rng_sha256": "98c48d2151fcb695138fff15a119b3cee06db6b6541f7cdfd3e2cb6ac6d9a447"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the small smooth brown-rimmed bowl.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "4e62119b763a740b6ff9d5dff330e74c1321d668efebf388b7e65fdbaf500374",
+      "python_rng_sha256": "d145e5010466556b2a70b823f99054bcd3e177439a8d5f463443be1679893f87"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Pick up the light blue bowl with darkened rim and stack the smooth bowl with glossy finish above.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "c3e4a70319eead8c3132bea6674408d4b2a9e81522f9f737b25724d18eda96c4",
+      "python_rng_sha256": "6aaab4a725924fb10172f9f6a8bc03d5dc4eff9781fb00f7c636ed8ddd019bd3"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "5b962d222abfff9380484f8bad2698fcb64b70d89d4a1c357d4fe1485321bb0b",
+      "python_rng_sha256": "f94298a304ed870c33cab7ed027a8820d36d943ef8b821195d2a63cb129b77f5"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Take the small smooth brown-rimmed bowl, set it down, and stack the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "f604c320b81c7361e2aa5872b42c7f0cec12c33db51074e89b92112cd8100b3a",
+      "python_rng_sha256": "ea1a03d8d2904cc9ed3d060279513404ab395754f8011121c7e3bce3479bf8ec"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Pick up the smooth bowl with glossy finish and stack the light blue bowl with darkened rim above.",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "ea17a9237cfc9d48db629f7a382a7b347d8d5206df671073ba2b7f5db4cde991",
+      "python_rng_sha256": "0343297ee1df3e17e7050756c29733c57ab4834a0f2ecba07cf3d18999ffe79a"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Place the small smooth brown-rimmed bowl carefully over the small smooth brown-rimmed bowl to stack them.",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "25a63ab1eb62e49ccb4b3a6eaa7139e475fd44611e88cd8ea42d7fb4b816b534",
+      "python_rng_sha256": "9658e25ee08831596538a48a5396584921593328fc6e45f20db2a76f9808fd30"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "726ccb2f48be47e7fe31f3e9ba0e253bbd9e13f20925396b98941095fc33eb79",
+      "python_rng_sha256": "0b7599e3320911687b8c280d1b201469fea10322b20ef585665c63a75a7b3ece"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the light blue bowl with darkened rim.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "e15ad1cb9393a55ffb99c4219b4618923059f8b5bdb46e1467c965d972b2f972",
+      "python_rng_sha256": "4c03deb4ea07431e1ff0d611314d5c9fadcb8bf4bcbc7da466f7da23f97a1f6e"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Place the light blue bowl with darkened rim onto the light blue bowl with darkened rim to form a stack.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "de9e8c9e1883d80161885d8fb0afffa084966920f6b673d632a0791b3b942494",
+      "python_rng_sha256": "45aeb6616c9c7ac4be7f4c0a5534adf719c566e7c3d18a0e0aae4787e5dd0bf1"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Pick up the light blue bowl with darkened rim and stack the light blue bowl with darkened rim above.",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "2a8a29ebf55f2c989a142966526d5cfbdd84d3a7bf74312a826fbe33dde45fad",
+      "python_rng_sha256": "c8d1d302b5226d326695a87caa58c03dfc4453eed92b3e969bc2c65b49a90146"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Grab the light blue bowl with darkened rim and stack the small smooth brown-rimmed bowl on it.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "0d1fb70d37dee2bfde4e10b800e634e9d92feea08e2db2fc3ef1aa8bbac28d6e",
+      "python_rng_sha256": "03d1b77deb6ed1a10a3e7d2c07d620a8e420a5af3e2a255515ac745aa40aa0a2"
+    },
+    {
+      "scene_seed": 4300137,
+      "instruction": "Place the light blue bowl with darkened rim onto the smooth bowl with glossy finish to form a stack.",
+      "torch_rng_sha256": "b8796f9d16ba9ee8262d0d84cd7bb81c489fe9a8ff67de77a0e1917fa802d6da",
+      "cuda_rng_sha256": "af3f7063802308f05fe5d3f8e482ef50c55a915c23258b3999786ae7c33badef",
+      "numpy_rng_sha256": "44f020c76416a9af309ab27cd5ec2fb38a5723b72094120485457d9079a7d296",
+      "python_rng_sha256": "111628974bdb45aa1c3b8773fdf2b48ff2b0b68f71a4b31d6fb73f72f295e2eb"
+    },
+    {
+      "scene_seed": 4300138,
+      "instruction": "Stack the light blue bowl with darkened rim directly over the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "9e431c2f868754c5186e6a5642ed688fbbcab62f371cd19ca8322e1085c48fb5",
+      "cuda_rng_sha256": "d8011999df0f98456525cfecb97ef5a78e493accb02d95e931eb9334354b0fbe",
+      "numpy_rng_sha256": "91845a50fba9f6237797e4dd2825284697daf72feecde2839e888d77b71ee8c5",
+      "python_rng_sha256": "9f611872591b77c62f24279bb164ef91952d82ec50a9aef7cab40ca872f732db"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Stack the small smooth brown-rimmed bowl on top of the smooth bowl with glossy finish.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "2da896755dc66ba81974fa46702bd5f9e4ee8f73e8fa6f01e2825a7935f8ce00",
+      "python_rng_sha256": "5dee1e62893f438529351c8e0cec7125c8a51b5d46d6dd1e04fc5d14e0bf1dfb"
+    },
+    {
+      "scene_seed": 4300140,
+      "instruction": "Take the smooth bowl with glossy finish, set it down, and stack the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "08e62c895a5228ed6235c0a0e513b95ba40315f236812abf0ddcab53ab64a0a9",
+      "cuda_rng_sha256": "dc983b701a18e6024849f363be7c2362fdf477daa2bc5dcaca5e6c5a7ec94176",
+      "numpy_rng_sha256": "d0e439b8b11979ffc6ad6121c64162cd475ee096c5d76c44b0df30e95883c5e5",
+      "python_rng_sha256": "e8236d5e3ab17e3efa0d7bd01891bf8c4a4136537e9920c6a8e36f0f41a6bd14"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Stack the small smooth brown-rimmed bowl directly over the small smooth brown-rimmed bowl.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "58f9ec4ee952432d13a16e952cdd95e412656cd714d0a6ca3f4ab133d75b37c8",
+      "python_rng_sha256": "b6d371b1830567cde0a4ceabbcbfbe5eb34dc182da904e976b55d7939d2867ae"
+    },
+    {
+      "scene_seed": 4300144,
+      "instruction": "Place the light blue bowl with darkened rim down, then put the small smooth brown-rimmed bowl on top.",
+      "torch_rng_sha256": "9a2a33255d1b66c67beea6513b027f47f46705cc24903915815cbb23626ef8e4",
+      "cuda_rng_sha256": "07df066dbad49eb1d1c5d87caf26b5e596bb85f508998a5090374ba977a45847",
+      "numpy_rng_sha256": "2f25084d8c5805c94bfe869b8199623c602d440da082a700ebe609db78d3c097",
+      "python_rng_sha256": "8ad2b88440589f2d117abeca4ea7bc6d0006bb28b33c6c0879b02c3ee9a82e11"
+    },
+    {
+      "scene_seed": 4300148,
+      "instruction": "Stack the smooth bowl with glossy finish on top of the small smooth brown-rimmed bowl.",
+      "torch_rng_sha256": "c6e2e370b9e81d9e1f1c9955a89f3317d772bb80033c16e178f3d2ac6d48e007",
+      "cuda_rng_sha256": "744b180f6074ae53be1515a9762514a7924985233a04f65e095d8f5c1a28ee3d",
+      "numpy_rng_sha256": "003c49069bcaffe72f7d62d72fbc4a80906c7b9f0ae849e84a9292bce91d19a1",
+      "python_rng_sha256": "8a01204aa8ab16d070dcadec78cbc98744ff9a972f0458a274b5da191b2fe4f0"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Place the smooth bowl with glossy finish onto the smooth bowl with glossy finish to form a stack.",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "6574062822a4ebd094a20813ee48bf3d08ce12e167f4db18d2ecf6778276571d",
+      "python_rng_sha256": "7ff5b002d52e88475e072f175f44ee517f4677c1074397a0efebfbfec14b4c9b"
+    },
+    {
+      "scene_seed": 4300150,
+      "instruction": "Place the smooth bowl with glossy finish carefully over the smooth bowl with glossy finish to stack them.",
+      "torch_rng_sha256": "94d6754195ce8eb8f4d70abe0b25b734004ae099ca28405446724b1fda828517",
+      "cuda_rng_sha256": "246b4c619ff8b572a14120a278a646b34049b11f3dfda8e37dabd673f3a784de",
+      "numpy_rng_sha256": "54b731a1245cd4cd9dda0f8603c5c44256fb38d7d9c1c4845f66d42bbe7ca7f4",
+      "python_rng_sha256": "0161641c37bb55f69f165e3c7683da4fa938c4d11e99438ddc4e2efa74afef1b"
+    },
+    {
+      "scene_seed": 4300152,
+      "instruction": "Grab the small smooth brown-rimmed bowl, then set the light blue bowl with darkened rim on top.",
+      "torch_rng_sha256": "c35e9d0e050a186527079923e82c8638863e4ef916cda4d3376e627d0e15b80f",
+      "cuda_rng_sha256": "5176cee83286e95595ccd515ce48e8673ccd657cfbda7dda2a2f78f6fc35b968",
+      "numpy_rng_sha256": "91e68efa37385a2c8d718b451cb119593572fe42a66441e5fe295fcc8af3de92",
+      "python_rng_sha256": "887995024638768e4ff987785d23e408186de8728a0c028ca7ed49d7ebf78b54"
+    }
+  ]
+}

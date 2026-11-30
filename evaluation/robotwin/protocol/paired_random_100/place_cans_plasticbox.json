@@ -1,0 +1,805 @@
+{
+  "task": "place_cans_plasticbox",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Pick up the can with gold logo design and the rounded can with smooth printed surface, drop them together into the hard plastic rectangular box",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "1616527ed69efe4b1c8d18e024d717f65bfa1b621353d55a8d4b7dd6768024e4",
+      "python_rng_sha256": "3083f44268b3ca27d2abd25bb0d4164aa7eee30012f54d6ae640c285b946bf88"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Grab the palm-sized red metal Coca-Cola can and the red can with white top and place them in the rectangular plasticbox",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "5936370c22d443e54c89e3539e388c91c682c74218e95a3e7d6b51b52517dbf7",
+      "python_rng_sha256": "815e7c3c989d72566793e555b053f78d19b054d004e80d7c77a90ee11d3f7407"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Grab the palm-sized red metal Coca-Cola can and drop it into the smooth exterior blue plasticbox, then do the same for the cylindrical brown drink can with white markings.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "926e780bac28173f81a8c509a7d2c07716d6058482065e4ac1841a2ea8c207ad",
+      "python_rng_sha256": "66e8f53d97106311d0804ecb1fcdfa922f55602d3fdf833ff460084a54597b9b"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Pick the can with shiny smooth surface, set it in the rectangular plasticbox, then repeat with the cylindrical brown drink can with white markings.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "8ce06ce48a9cbb1023f6f3c79033b813c680ca8efed11f2d614acbb0fe1b821f",
+      "python_rng_sha256": "60e9ba704b72a3bf623eae916fbcca371a2cc59c9bc9b13a96546d46d320f47c"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the red can with white top, drop it into the portable light blue storage plasticbox. Repeat for the can with red body.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "aedf78efe63d2a87aea1957160f2f01322a699c1ddb0e61accad508e2343a6cf",
+      "python_rng_sha256": "91525f3cf02205aca2f532965ee253d3714fe09456693312a85bfb77f7fdc2dc"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Grab the lightweight cylindrical metal can, drop it in the rectangular plasticbox, and do the same for the rounded can with smooth printed surface.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "77c33c3c8f12101f28e46322ef33295189664480e550e246318a7aab1e7b2368",
+      "python_rng_sha256": "bc92059fe35274cc1f476439086f03d12a970ace0d618147fc56a1402eee4934"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Pick the rounded can with smooth printed surface and place it into the rectangular plasticbox with locking clips. Then do the same for the cylindrical can with bright colors.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "401529c06233c0ccce70529738c4b83568215bca7221cda520d6d9f0bff18ca4",
+      "python_rng_sha256": "ef5b02a0ddea4172c902a6b00c21679701bfd33cabfe12eaa068eac5eda5e5a9"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Grab the small red soda can and drop it into the portable light blue storage plasticbox, then do the same for the can with shiny smooth surface.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "e2ae8e0ea768050da515b1037a66cbea5dcc5583b003d2c3187688beba66ddf9",
+      "python_rng_sha256": "1554f1b697304cd433152654889b40343b473bbba75dfacd03e545fb96bad75c"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the lightweight cylindrical metal can, drop it in the medium-sized smooth plasticbox, and do the same for the can with shiny smooth surface.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "615dba3fabc995077b6e583bc8e83f280ccc4d3012ff79f532258fc665048e8f",
+      "python_rng_sha256": "dd052e089bd7b026eb776ad31cb68434d2e44058e997019d5fd161f6a324d097"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Grab the can with shiny smooth surface and the red can with white top and place them in the rectangular plasticbox",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "632b5f8fb329b7d88c131ac1525b75c27fb334a9c5e8ec038dc86d015e2d228d",
+      "python_rng_sha256": "2a9e4a6e81c7dbed3a8a8ac17a3d8066a1b21dfeedc813477eee27e18e82d1b0"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the gold and red soda can and drop it into the portable light blue storage plasticbox, then do the same for the red can with white top.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "8c5d896094fc8ff5e939c1ee560622462c23cc7c2ba2573c9027c164d967165f",
+      "python_rng_sha256": "8f94efda43c2b509954f679bc887fd2e3c6081325e050ee935013578482e538d"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Move the can with red body into the portable light blue storage plasticbox, then move the red can into the portable light blue storage plasticbox.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "db4214cc85c889b6e4c2bb10dd6eec8de9240af1c5aae5f1e607a37392a37f09",
+      "python_rng_sha256": "b9e4f738f53463c3cabe229506aea0d9995f34a8082707229b8838f6b9f861c3"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Pick up the cylindrical brown drink can with white markings and the lightweight cylindrical metal can, drop them together into the smooth exterior blue plasticbox",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "6825a02ab2fc90adc69ca1f9919e44f84528d09bc130436cfd24aa844842d5fc",
+      "python_rng_sha256": "161d2d6cd06c7f5e844c5d5a1caf6afb4c469fb43f49b5f7a0ebf9a3465bfaea"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Pick the small red soda can and place it into the portable light blue storage plasticbox. Then do the same for the red can.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "b71d40c0e7f00b763e54b04e096c593ceb9fcfa649cc577cccb00c58124f7219",
+      "python_rng_sha256": "da4d90cb62702f653152359ca6ea40f52754faaca249f8251e8d875945930a23"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Pick up the small aluminum can and the cylindrical brown drink can with white markings, drop them together into the rectangular plasticbox with locking clips",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "266961f5527706ecc4e5c08b0ce03030c34441f1a4bf400d2c0d4652419df7d0",
+      "python_rng_sha256": "6bdc82691a60c2bb5a24a1744cefc9c4e911d43acffd83f5aaa7a118df6451df"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Lift the lightweight cylindrical metal can and the light brown cylindrical can, drop both into the smooth exterior blue plasticbox.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "91d5857a026fbd4574749e04560070505d3b6898ba395dc16f9ee150e112ade2",
+      "python_rng_sha256": "5a0a5141b73220d6d112ab815300d8160246a4ba69a32d116dd50142487d1993"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Pick the small aluminum can, set it in the rectangular plasticbox with locking clips, then repeat with the can with gold logo design.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "0ad00144f8255e7e06ae6d7cf4e79192aa93ac95bad0a10fa716f7dace1d4079",
+      "python_rng_sha256": "bd0843f6e0346a816a6c4be4a001389555301e199055489995b9c85db1b9bd6e"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the lightweight cylindrical metal can and the can with red body and place them in the hard plastic rectangular box",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "4aecbb1b2b9981406a28d313ac76504771b8d370897957b96d68f940c301fbf1",
+      "python_rng_sha256": "698de580f9dfe42e14da48aaa9329be352222781afa8075297ec0d5b799b4bf6"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Pick up the metal can fits easily in hand and the palm-sized red metal Coca-Cola can, drop them together into the hard plastic rectangular box",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "8260889c01678a06908435f88e0ad3ba6eeeb3853c6328b6a6356a9b700b5c43",
+      "python_rng_sha256": "541f8f5fa66f2d258fb9cc73360577475d053a4d1c975e65ba0ec957e53e2373"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the red can and drop it into the rectangular plasticbox with locking clips, then do the same for the small red soda can.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "6e30ac917d2615ed674af46f45c32c9fbc038310301524ce1d334856ddaad972",
+      "python_rng_sha256": "2d4edbfe5a08d23e223a8d8631df6ab3aee981bc8230f37346adb7c7d466ebb4"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the small aluminum can, drop it in the hard plastic rectangular box, and do the same for the cylindrical can with bright colors.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "d2d4bd1e738e52e931042874ae3de9c289cc953a0cb4b356f86c2f1f078d7afd",
+      "python_rng_sha256": "fd3adb7b4d7f567ee4abbbd754c1438a3a767113e22826c12cd613149c397e57"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Grab the red can, drop it into the portable light blue storage plasticbox. Repeat for the small aluminum can.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "1f7e9950312e62cc071202a543fcc0e975cdafa51eae0cb4df9cf7bb36e249d5",
+      "python_rng_sha256": "2b81e533986cf054bd948fe38d3b8ea83c88906a0f5dd500613430fa191a37f5"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Grab the lightweight cylindrical metal can, drop it in the medium-sized smooth plasticbox, and do the same for the cylindrical brown drink can with white markings.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "04ccf55507b7159e5db5b1c14d7475a4c47dbefb18d33c243f08f6fdd5458c81",
+      "python_rng_sha256": "9ab95d41a66499bbce10ae10b51af81ebeb357c4321a988cb1378781834ea70a"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Pick the can with gold logo design and place it into the smooth exterior blue plasticbox. Then do the same for the cylindrical can with smooth surface.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "fb62ad388a16263a0cd95f7398d18006a1279482316f3b9ac111c81071995899",
+      "python_rng_sha256": "8fd441e2d8ed322486d76a8e9f139a14ba395b7eb9a692376636b7769e742f83"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the lightweight cylindrical metal can and drop it into the rectangular plasticbox, then do the same for the red can.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "42eba18a25118329e025749f877e215824b2a3bc7724c5c4a5579f8e343e2c89",
+      "python_rng_sha256": "0eebfe670a5d32a4c70bd5e8bd7ffab33800a99a4ccbe0ad0291e85ac64ab0b9"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Grab the gold and red soda can and the cylindrical can with bright colors and place them in the medium-sized smooth plasticbox",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "25d7a382642cc98ecd908375b4becbae37433aacf067dff34f55402f8db6ac5d",
+      "python_rng_sha256": "d5eb765f083516cc5c0a1e08345637ebb69c22048132e3008ee726944cc6e526"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Pick up the lightweight cylindrical metal can and the red can with white top, drop them together into the portable light blue storage plasticbox",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "6437d33bca75d110418765a4cc7ef3e21161c3df2fe597ae3bee4bc6d5eaea2c",
+      "python_rng_sha256": "1b68f1a1b2bdef1ce814be6b58478abada30128ca59b8c8f13b61924c7d8e058"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Pick the hand-sized can with metallic finish, place it into the rectangular plasticbox with locking clips, then repeat with the small red soda can.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "d0af8e95045b95d31c3ca77526d491e279856fd616659ddd4067a7c62bccce99",
+      "python_rng_sha256": "c6e3468765eb6f5740c8266a3e21b270ae19203c5d66db9e910334a3a6ab0a2f"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Grab the rounded can with smooth printed surface, drop it into the rectangular plasticbox. Repeat for the can with red body.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "fb198d696a136dea6da976c314c92c990448309963a63ffacf6c68c48ea7b388",
+      "python_rng_sha256": "33269c8527794ba2ea121f9c53ab4781a64d2fe33ca52a70c2d7957fee0f2315"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick the can with shiny smooth surface, place it into the portable light blue storage plasticbox, then repeat with the light brown cylindrical can.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "925e79b94ebfd4b3a394f5a3bedee8dfab2be084801b47ae7320863dc0b39975",
+      "python_rng_sha256": "4312d22f865030a2b1d6bb9fc80ab6af39a36fdb4c6c7a45f357a9b67b4915f0"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Pick the light brown cylindrical can, place it into the medium-sized smooth plasticbox, then repeat with the can with gold logo design.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "9d76dc2cfa4c5cc164c7f3295f77aa71fb6c57affc0cb6c6f419eb6def072090",
+      "python_rng_sha256": "b26908f1f181e1823b8900a16ab4f739f8cf58bd0f87d24d646293ec5f8c83d2"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Pick up the hand-sized can with metallic finish and the red can, drop them together into the hard plastic rectangular box",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "8040ca1f87c299f8d2e6ec62156bff083d2c34bc97fe95bce76ffc9a37f0f06e",
+      "python_rng_sha256": "62ed2fccdf3431fc34a0e6735fa534df2c034d8ad196020c9cbee68b8ad1df42"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick the red can and place it into the smooth exterior blue plasticbox. Then do the same for the light brown cylindrical can.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "c3265d1e6cbe3e41fc77d0c65bfa3b986af5f668263f69fb94e420063349a568",
+      "python_rng_sha256": "0a652372549422f3196fdcc8eb77439ddca79969545ef07463f7b78af3bc4822"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Grab the palm-sized red metal Coca-Cola can and drop it into the smooth exterior blue plasticbox, then do the same for the small aluminum can.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "c1e6b51e119cbe0616216e040d3a2c601a8cad117731c9b745d9bfa5eb313aac",
+      "python_rng_sha256": "89ae14c6eefa70060b014c359f50e9f65b45f436fab58f72b03ad63e436a037d"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Grab the rounded can with smooth printed surface, drop it into the hard plastic rectangular box. Repeat for the can with shiny smooth surface.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "e4dbbc666edb8caf2bb7580ec06c8509a809603125265e76782932d7b2dd59ec",
+      "python_rng_sha256": "aef5441fee3b86844d9f378bc2050f26120d4f54d020e61025a2d2730952c495"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Grab the can with red body, drop it in the hard plastic rectangular box, and do the same for the red can with white top.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "4553023ab8b954a532cd449b53b729369cd58eafb1be998d1955fc140eadd7a0",
+      "python_rng_sha256": "89b49fb9ab1984fdc8e6bb14e3e0b0cce363f101012b8b181496116700c6b456"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Move the light brown cylindrical can into the smooth exterior blue plasticbox, then move the hand-sized can with metallic finish into the smooth exterior blue plasticbox.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "4352ba8ae6835b0d5d46da0d244bce6da9e9c95518bda5e0f4a53eba7c65b370",
+      "python_rng_sha256": "0c158d4f879712cb42f5354be11cc24a66df9464eddb6c5eb871db65a5c4b24a"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Pick the red can with white top, set it in the hard plastic rectangular box, then repeat with the cylindrical can with bright colors.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "528f8f4bf714c1600b235780f04cfbf12d0f736cb7f01fd0d7183ee14baede70",
+      "python_rng_sha256": "7bb30017a4f552ee621a4423491d4c8a1b63afcc34f2590b737b501bdb555ad7"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Grab the red can, drop it into the rectangular plasticbox with locking clips. Repeat for the cylindrical can with bright colors.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "3625a5c9402b56f4c7f03565885350faa9380f8f101504e5458a82f15c4ff09b",
+      "python_rng_sha256": "9eb8537af6ce410479d27401aade00e330a6447e3f14970481afcce2cb1ee0c9"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Move the hand-sized can with metallic finish into the rectangular plasticbox, then move the can with red body into the rectangular plasticbox.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "1b1b80c7fea333712f1bccb5ee6b5d7823cd89d61c3cce5d0ed5e4c54b3e5923",
+      "python_rng_sha256": "be0d031a54cc847fb90f9feaa874456dbe60fa429d3b690d5074e5dd32061e5f"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Grab the red can and the small red soda can and place them in the smooth exterior blue plasticbox",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "2c59a9441f301cf6776ffe06e6acdb78be1940ae320b3abe8b94999fbba0e764",
+      "python_rng_sha256": "881453609dd778fbf2fbea7a0b0a36deaf5477def664ff74beae55e42687228d"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Grab the can with shiny smooth surface and drop it into the smooth exterior blue plasticbox, then do the same for the metal can fits easily in hand.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "a365f7fd68a411c4b2f0d30fbd97b73c108dd44cce437cff9e6a7eba69606742",
+      "python_rng_sha256": "c1a516e9515e80347c118b9a6034c63f84c9d9cac3883c7b3ab96b0446b7bd56"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the small red soda can, drop it into the rectangular plasticbox. Repeat for the can with shiny smooth surface.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "7ccaecb7457b681013851ffaa2ceebcda0ba1fc71c1ee6a35b65fc3133d4fb21",
+      "python_rng_sha256": "5333e32eb542dbebc81b76d37d45f665ea96692d351a497527281516d7c88098"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Move the red can with white top into the medium-sized smooth plasticbox, then move the can with red body into the medium-sized smooth plasticbox.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "cd03245058cc168d0f2f49adb1f98d580a44ba176648236187d1cfe1d5f6029d",
+      "python_rng_sha256": "d05e9f157d3ba862319b5dcb0ac3a992729aa4b5a784f0722eace6f737644b10"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Grab the lightweight cylindrical metal can, drop it into the smooth exterior blue plasticbox. Repeat for the can with gold logo design.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "06194de91b7038aee9eaea17f7ba9cb006ede3d8250a425ae0591ec2e97110ba",
+      "python_rng_sha256": "9af58c04f41f3e06d9b1ae8a66b99c8b41fb36ad06965461f409e553662a79da"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Pick up the red can and the rounded can with smooth printed surface, drop them together into the smooth exterior blue plasticbox",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "31dcadf2b09a926bbf47512a080bb6c42c52ccd04db0db56efc25051e15f6d5f",
+      "python_rng_sha256": "8c497f917968bb7593ff97fbb636a555e3340a9f78347bfc5b5bea9967fa0711"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Lift the cylindrical brown drink can with white markings and the cylindrical can with smooth surface, drop both into the rectangular plasticbox with locking clips.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "be5c9361bf74b41acf3ed5709bf434fe423ffec06680b7bcf6a0126f0edd7f24",
+      "python_rng_sha256": "5c3853ec1e0adf533a7b4285ce4296e860239412d239deed741b550b7ea248da"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Grab the red can and drop it into the medium-sized smooth plasticbox, then do the same for the light brown cylindrical can.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "ba2a5dc861b63bac4f38939701108b5733b1b20114b9ca7ba9354217222e5635",
+      "python_rng_sha256": "f7d6efee7f7ccdd2fc5e78b5c1a4cbdda30a70ff6dba622d0270105bd7e2dbe2"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Lift the cylindrical can with bright colors and the can with red body, drop both into the medium-sized smooth plasticbox.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "fe26f616496fa66d6151a880473fcb3dc4af8c08142440128830104c5d10f6e1",
+      "python_rng_sha256": "ae23bf063a32d49b66581153728bcf17daf75e435283e044e67458837623f8c2"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Grab the can with shiny smooth surface and the red can and place them in the portable light blue storage plasticbox",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "0e6a057ef6d39b3ec73bd736c584d3d8478f9f485578e1c4a1ffe6c8d510c9b3",
+      "python_rng_sha256": "4c06f8a5a71514c4cfd61c7b2932c68d3546ce358eeb24e31101c0b31f227dc2"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Move the metal can fits easily in hand into the smooth exterior blue plasticbox, then move the can with shiny smooth surface into the smooth exterior blue plasticbox.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "1d6232c7e4f95788df6a6135e2dcc22947d1cb21998a4ff556e681d7e6e63a5d",
+      "python_rng_sha256": "77cf7e48367e4e5c4b0d85cc5f13024473c652463d218d489e6784edf3993ca2"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Pick the red can and place it into the smooth exterior blue plasticbox. Then do the same for the cylindrical can with bright colors.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "fd44c7e3dbd4e883c2b70a0e67ebde48ca0300119c4a50fe3e1eeda4905d4ee1",
+      "python_rng_sha256": "c0e70ff601617e9344e80f2662d62b12dc454a0599e85fcdb714225be5291a23"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Pick the palm-sized red metal Coca-Cola can, set it in the rectangular plasticbox with locking clips, then repeat with the lightweight cylindrical metal can.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "f4ca3c945dd6337a2583d9f57748fc594d8b069abfac1aeac5b55019960ce717",
+      "python_rng_sha256": "0c976f590fc8747fb759484a73d44278e6b527fcec008dec8c7d0e929cd5b9af"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Grab the light brown cylindrical can and drop it into the hard plastic rectangular box, then do the same for the small red soda can.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "be41477fc452ea77871c87904c0b3b10f9d2fff5a8f6a3bc4153916d2a4053bf",
+      "python_rng_sha256": "d7e6fdf19a08d8a07fdc9ceab43e9e58f88c343f370c8b897eaea8d1d1d61beb"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Move the can with gold logo design into the rectangular plasticbox with locking clips, then move the red can into the rectangular plasticbox with locking clips.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "37ee73699cd883fdb49be29198888c207dec64f60caa5b068e114a6b0295cc07",
+      "python_rng_sha256": "f93330b72c67e57aaa61d825891e9d87695a90d2ca8934d8c5a653842e4b2625"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Pick the cylindrical brown drink can with white markings, set it in the medium-sized smooth plasticbox, then repeat with the can with shiny smooth surface.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "9ff0f20a93243f57291046a8708431e713ee7315f807251f98e3b99fd886da02",
+      "python_rng_sha256": "a2ecef72576dddddcdaceef0331dfcd4af509c067172162742c15fbab70a08c5"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Pick up the palm-sized red metal Coca-Cola can and the gold and red soda can, drop them together into the medium-sized smooth plasticbox",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "1d119b04c30e1d48b497d8565f7b140c15006d35667bd914c32c5ed1659a5341",
+      "python_rng_sha256": "f5976ba2387090d45cd86b8a94240ea1fddd6a60a19799fa98defa4568297ec9"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Pick the can with gold logo design and place it into the hard plastic rectangular box. Then do the same for the metal can fits easily in hand.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "bcfb352733b184807722d67cfebf86a8d623ca0d66426ff6ea79de15dae71280",
+      "python_rng_sha256": "8b3ee5dfb67311c089f500a16c3dd7c55221c541f250d81abeee3eea2119f68a"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the lightweight cylindrical metal can and the can with shiny smooth surface and place them in the rectangular plasticbox with locking clips",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "c8fdaa02337ee3261a29509fd0c55af1cf6ca2c0fbc1e43a260532f49ce0a335",
+      "python_rng_sha256": "0eca41a57a1bf0dc0c2c5292dcce1e4f089fa5f77a3a9d199df9b3c66c748838"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the cylindrical brown drink can with white markings and the red can and place them in the medium-sized smooth plasticbox",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "a844cb405b1df7f59b9fe0f6a7194a448ccd455a47b335fea961b84096fab36e",
+      "python_rng_sha256": "a1062a4ca119093395942e4e5c4c4d8c738d21607fd65e437f83ad2a55f2804f"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Move the lightweight cylindrical metal can into the rectangular plasticbox with locking clips, then move the can with gold logo design into the rectangular plasticbox with locking clips.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "189e0f481b998581b50ce997b8d3360688ceff1d9c3a79516a16d216bef473b9",
+      "python_rng_sha256": "97043e41d950f86e6b77090ef2ea887ee19a6a0dc3e60f46ebf053f9cc48a8ce"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Pick the cylindrical can with smooth surface, place it into the smooth exterior blue plasticbox, then repeat with the cylindrical can with smooth surface.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "9eba8fc7fa6c6606e0c82a8c2603c955d412c8c88e09e44281297350a16b42a4",
+      "python_rng_sha256": "595cb1ccd75c0666f3cb8bffed4f27b7f76bdee67d25cddeec79d5fb3e608886"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Pick the cylindrical can with smooth surface and place it into the smooth exterior blue plasticbox. Then do the same for the can with red body.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "a5718beddc8bcd6499076546d652c33296d095f9933445b11e1b33ad0b964102",
+      "python_rng_sha256": "6551267d3ab89acabf599a369cacd9c83781f76b326927b37130724b2c6eb0c3"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Move the metal can fits easily in hand into the medium-sized smooth plasticbox, then move the small aluminum can into the medium-sized smooth plasticbox.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "90631d0fbe27ea8ce0ac10f96774b9e69b033e83b8ce16b08c1eebb3d5dae544",
+      "python_rng_sha256": "c20ef9e2f61a8a1eeaef5aa48d65375f6b3023b2e7b35cc234bab82f517f0d4d"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Pick the cylindrical brown drink can with white markings, set it in the smooth exterior blue plasticbox, then repeat with the lightweight cylindrical metal can.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "907fcf8f6a2535921ff00c39088cc891b6ad6b73ff54cdca090c3bfb402444af",
+      "python_rng_sha256": "220a810c34828b2fec809c37357e810f2c95dce0a753ffa7f93cc4314aeea6df"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Grab the rounded can with smooth printed surface, drop it in the rectangular plasticbox with locking clips, and do the same for the hand-sized can with metallic finish.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "7c196f9b4f106f2d041409ee4d24b412f76721bacd8fc73f22960beaa29037ad",
+      "python_rng_sha256": "c025a043bddd66646852c9fc95ed631f61b82077f67486215de468ba9b640c3d"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Grab the cylindrical brown drink can with white markings, drop it into the smooth exterior blue plasticbox. Repeat for the can with shiny smooth surface.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "dff4390d053a57fe72075248f045ed5ee60bb4b6b6f9c118e9a83b32c4139c47",
+      "python_rng_sha256": "3225cbc4c7b97deca878bc7637e4dacf8e92019699fce04c24a2e3dd48b06c91"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Pick the cylindrical can with smooth surface, place it into the rectangular plasticbox with locking clips, then repeat with the cylindrical can with smooth surface.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "8ab2394162dd899b35f5fb77b68411c4caa64465724d710f538f50e9a1ff3238",
+      "python_rng_sha256": "188fc1c9dde7168a42a6b65bae354bef4f004e0d4c6d0e8f3eb4e6c62e539a37"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Pick the red can, place it into the rectangular plasticbox, then repeat with the lightweight cylindrical metal can.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "0f48ab5879d46ba4f45550c65364a97e2932fc915bcfa7bb5ed3381367dfbf65",
+      "python_rng_sha256": "71f9606351c70e2197064e9c90ad82916a0f7690d16dc2c4690291e3acf1779c"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Move the palm-sized red metal Coca-Cola can into the medium-sized smooth plasticbox, then move the small red soda can into the medium-sized smooth plasticbox.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "13ab8da22140c8c67f8c4911131ba838b43d1dc84248c75121c3d8a28ddd95e8",
+      "python_rng_sha256": "9f46bf0be9c370b1b93a82f219e8df848718d17c8d77ddc19796e517db64a1ac"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Pick the small red soda can, place it into the hard plastic rectangular box, then repeat with the cylindrical can with bright colors.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "f75a9eae918123dccacfd3afb3235885c61cc20d1e88801386345ff465658036",
+      "python_rng_sha256": "48be9d1d0e2bb6b77523372d12c1e81fd35a699a42b508275f704aeb359eef88"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Pick up the metal can fits easily in hand and the light brown cylindrical can, drop them together into the rectangular plasticbox with locking clips",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "377d34a63e28b0215304fa962f5dceb5f75a3cacb28d2250dade2cc5e2278f3b",
+      "python_rng_sha256": "a4370a7ef260e3bac64da9520f7d0a7e74812b6655e8d5af22f0ff09199d84fe"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the rounded can with smooth printed surface, drop it into the hard plastic rectangular box. Repeat for the hand-sized can with metallic finish.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "ec172680a8afc102e5f5d308ef818e240d2925eaeee9acda82761c4727a72da1",
+      "python_rng_sha256": "6d69548417bdb3709e326eb2ee802e65f0030bf5f4a6913459b58537324729f7"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Pick the cylindrical brown drink can with white markings, place it into the smooth exterior blue plasticbox, then repeat with the small red soda can.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "fb3a0c41946c56159081bac7dcd2dc6043ded6dd2e70bdc94fca4fc5e83f6ce5",
+      "python_rng_sha256": "e6861ab57f708b06de6a341ddc3e3d9ea64a6dee5507a6bf6afb6203df7eb0f4"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Grab the palm-sized red metal Coca-Cola can, drop it into the smooth exterior blue plasticbox. Repeat for the red can.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "8566c2e2dab6c70e84c6688c3ea130d7f69c66b1600474dde7c46a8c103f10a4",
+      "python_rng_sha256": "89d7dac8bbff1d07820da8b8c1839044924ba5a980cebc84d4a909335254941e"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Grab the rounded can with smooth printed surface, drop it in the rectangular plasticbox, and do the same for the lightweight cylindrical metal can.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "94768eefa16e9bd2be7d3ab943d2031409052c51df688be4cf953a6ba53d6b9c",
+      "python_rng_sha256": "7fb215b18a374e3a24eeaaa0bc11b4d32a2fd037f1d2682f0c8791ccd8d0fcfb"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Grab the can with shiny smooth surface, drop it into the hard plastic rectangular box. Repeat for the red can.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "3066774d50934a82a1ed9ac26c1d8e2c28ca72b07054b84533ae1f5e54775345",
+      "python_rng_sha256": "f902ef5cf79ad7f5839c0d95d2751b81e75ddd660078eda9e84a51704a0fc344"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Grab the small red soda can and drop it into the portable light blue storage plasticbox, then do the same for the red can.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "077b8447fd40773dbf729f5c62c9100d908831eba110c1c9c9e0b11eff2694ec",
+      "python_rng_sha256": "48b63288d2ef4d252456d6e750401b8a5dfcb0a6e284dc9df7bfd1914caea306"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Pick the palm-sized red metal Coca-Cola can, set it in the hard plastic rectangular box, then repeat with the red can with white top.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "742e8032f7ba8e3ea8566d74cab26d06a948ffe0e4103361351478abb291052e",
+      "python_rng_sha256": "6c591567c31abe9198b31c918ba2bc38499f6f4cfcd8e3777f767f3961c6e68d"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Grab the can with shiny smooth surface and drop it into the rectangular plasticbox, then do the same for the can with gold logo design.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "a919d43bee966fad7321dcadc219a23b7bffd76dec2ea3a696b1d489bc6f1df5",
+      "python_rng_sha256": "0248e75357d957db250ba8f8490f67a2e4faa4d308fe8a4b1be5d597a1e6fd03"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Pick the small red soda can and place it into the rectangular plasticbox. Then do the same for the rounded can with smooth printed surface.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "5509f768d267bcdb44eea765a2895a183e9fe775248118658bdc5d5b876bf2f0",
+      "python_rng_sha256": "be8d26d354854c474cbc5e1cc905779c74b7b2a01e71668e71ae13afb69e87f8"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Lift the metal can fits easily in hand and the cylindrical brown drink can with white markings, drop both into the rectangular plasticbox with locking clips.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "36bf642f9527504fe168d6f437401cc9200fa9c38268fc263f9b48a97f35b045",
+      "python_rng_sha256": "fa952864f974a27af353767c730e6cfd296dc451671ee751217b91b5a27ce8a5"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Pick the palm-sized red metal Coca-Cola can and place it into the hard plastic rectangular box. Then do the same for the can with gold logo design.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "3c6c59178e0a720a1ab93533868923eaaa28a5cd0fc745791dc380f5bcf66f05",
+      "python_rng_sha256": "f380e30c07a5718104357ad0adc3a63677aa483f7b83357922a9ebb741b9e085"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Grab the cylindrical can with bright colors and the metal can fits easily in hand and place them in the medium-sized smooth plasticbox",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "b7a1b26a3bbe28175668337754212c5a2dbf9ad9205005cd8a4d88b0df059627",
+      "python_rng_sha256": "2895220b847c04cb54679749718d55e06415a5a0906399cc6e278fd640a92032"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Pick up the hand-sized can with metallic finish and the palm-sized red metal Coca-Cola can, drop them together into the rectangular plasticbox with locking clips",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "2b5c09b7d56c2b4f942dd78f360411082f8abfd9c7fe8a0f7d9c348681bc8813",
+      "python_rng_sha256": "d265729e305eb8009ff177062f65e82ece4e564b9aff97a1a8202f6258fe7628"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pick the red can, set it in the medium-sized smooth plasticbox, then repeat with the light brown cylindrical can.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "5d055f9a4725088e79ace90e1927cd79a43bfb637ab27ad4a10c8a3656c51ca9",
+      "python_rng_sha256": "1e6b3e789d770793028f8ca939f562de02fd0518fa393006ed9bcad7f9d7178b"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Grab the gold and red soda can and the gold and red soda can and place them in the rectangular plasticbox with locking clips",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "7ac3cf8144a010f65936bed981e14037a15cfd7ed77d4067207a7370e59286a9",
+      "python_rng_sha256": "eafa657d8cfac6f624815cc127aa199428d5cbc98cdbc8c7bf3ec0286cfb23a1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick the can with shiny smooth surface and place it into the smooth exterior blue plasticbox. Then do the same for the light brown cylindrical can.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "fcf288d2e14de5720033da87725119bc0d421642db6f380e7e25f1141ea42154",
+      "python_rng_sha256": "14e8e280d011af9210d826d18fb937c3ed89b62c4a8cc99c184befad8a9f51af"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Lift the palm-sized red metal Coca-Cola can and the gold and red soda can, drop both into the hard plastic rectangular box.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "e45c4529eb80cac459129a84cb709d064d13a49fd289668fec74a9d2905b330a",
+      "python_rng_sha256": "5c134b64abb5943bde3965e292eef2303405492b82b28cf5a668cd7d53e12073"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Pick the cylindrical can with bright colors, place it into the medium-sized smooth plasticbox, then repeat with the rounded can with smooth printed surface.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "577f686f2ee1c7c66b01fb1603a72f5d11c669c0a30c081b21fa90098a4a8320",
+      "python_rng_sha256": "fc84589cce4f700b88a40a136f464f0226c6b9a459ee217b50ebaac62095b6c7"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Pick the can with shiny smooth surface and place it into the smooth exterior blue plasticbox. Then do the same for the rounded can with smooth printed surface.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "ba275498dadc7709ec87776f3eec75382199b5cca97e5494cdaec3a4550a1ef5",
+      "python_rng_sha256": "6acd607308a8728fc627be0a77b14b015ea48a6d64116820ae11f3ef6d257cb0"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Grab the cylindrical can with bright colors, drop it into the portable light blue storage plasticbox. Repeat for the cylindrical brown drink can with white markings.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "2d8844d8e2685f3f16f2d60fc015c839013518e83cbaccfa2e26d9f4bd7e4d29",
+      "python_rng_sha256": "14342c6c2d250ea5220920a15ecabbc42e6dd68553df259cffad0c23c862df88"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Pick up the can with red body and the gold and red soda can, drop them together into the medium-sized smooth plasticbox",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "141ac23377870e4265904d563380dbef43802499f0786d61ce8f5ab2b9d7a951",
+      "python_rng_sha256": "b540f65c2a76c00b5709fad95d5ba9aad0ed1cc76eeeb0e07fa79571049fcd93"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Lift the light brown cylindrical can and the small red soda can, drop both into the smooth exterior blue plasticbox.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "44c2d663f7aac70a1e17c34395598be404dde627a86e753bcd392e6884fd1097",
+      "python_rng_sha256": "ac661c85863e73bbf02993746825deed2cbb21896b0acfbf1e90f82d2134256f"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Lift the palm-sized red metal Coca-Cola can and the cylindrical can with bright colors, drop both into the medium-sized smooth plasticbox.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "410df4e70693860e463778e3c49eb53f2aa9b88a58f3488dceb2c5353460cfae",
+      "python_rng_sha256": "c8292885f32ec9b1c123f305f5bc091eef27d0d9bfc56e97e37a449de8a36605"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Lift the hand-sized can with metallic finish and the cylindrical can with bright colors, drop both into the rectangular plasticbox with locking clips.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "be21310f76c07d9c0737a6aa8077cb95b38b6cf09a87676560ab5e16d691cb57",
+      "python_rng_sha256": "e0975d16550b5c5dd9fa78d7cdcab6642236fa070f606477282be844ad525300"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Grab the red can, drop it into the rectangular plasticbox with locking clips. Repeat for the small aluminum can.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "25041902884c600f3adadee7b339f824f3fbf75179dbfc1cf256eb8dbf7725a2",
+      "python_rng_sha256": "52df94fdf6053d65d12249788c6b483327c8850effef2986e7afd7f0187eb404"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Pick the rounded can with smooth printed surface, place it into the smooth exterior blue plasticbox, then repeat with the can with shiny smooth surface.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "a1c2b7fb35c1a3041591af540681e9dd6b3df7be5496f3bdb55d9aa599ca323f",
+      "python_rng_sha256": "f74cb2e6d3b5d363839f27a50185fd65da12e1981c1256533183ebe84159473b"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Lift the rounded can with smooth printed surface and the can with red body, drop both into the medium-sized smooth plasticbox.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "d33b1a1c15fc8bdfc73d0a327da770ed86e49b3ae4ec0b7ed100daf784e9bfc0",
+      "python_rng_sha256": "f433235ccf1f1b88dd4128c9f279b31831265f5d8f0948cb0dc6213d8c036813"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the metal can fits easily in hand, drop it into the hard plastic rectangular box. Repeat for the hand-sized can with metallic finish.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "bfe27561bd0524d4c9c8a94821527d3814bcf51c3c221c25727d64eac255f56b",
+      "python_rng_sha256": "fe5d025ed0e9e738d51935a464c861daa2b7c12c958fc4c1afd83a1fa6b2062c"
+    }
+  ]
+}

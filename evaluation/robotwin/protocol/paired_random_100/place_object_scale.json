@@ -1,0 +1,805 @@
+{
+  "task": "place_object_scale",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Grab the white stapler with metal tray and place it on the electronicscale with black digital screen.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "e3f8107224a3d24381d00a0ae6d3addbb0119aaf7963b8c4af5bbb09d6d452bf",
+      "python_rng_sha256": "0b6c0cb3cfdcc94342120f9d76677b2fb2256d35854fd7ba88a12d26523530c8"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "With the right arm, grab the stapler with smooth plastic body and position it on the lightweight electronicscale for measuring weight",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "c79a35f86197a2778bf89f964a2bb7117346063cffe8475588c3de2421049ad6",
+      "python_rng_sha256": "c6c1a86581f2c3a92e06dad8bc4b689f8a8b048de4db25e96865f62c14312db4"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the palm-sized bell and put it on the electronicscale",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "30a66e42d6bb8645ee80605c6716991b19faa99273f06a72ba180acf2a497e17",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Grab the blue stapler for holding papers and place it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "bf9e1a68dc47d6320fed1fe315982c98f1599b6633faaba493e1b897b498ba6b",
+      "python_rng_sha256": "8f7fc22c1aa3a4ecf02d496020c38de91e805ede4acb4c9e5a45c5891ccb685e"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "With the left arm, grab the flat-bottomed mouse and position it on the electronicscale featuring gold accents",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "3aa5779995ddd7c46c065770b42186ca80551f85ecd6f76de055a0e62834f07d",
+      "python_rng_sha256": "28505badcc3bee5d4c5257c03b55e18243e2e41a7a77b7b3f9e38219a1ada009"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Grab the bell with raised round top and place it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "9bd4f3795e9cfcf6e51e30d5061b0ebf5a82545ccaf817bcaad7214c08284c2d",
+      "python_rng_sha256": "9eb2a4a3edb70b9832381504e3fd53b410e92d6d299e8cdddbe99a9b22aac3a7"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Use the right arm to put the smooth metal bell on the electronicscale.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "0eb0c5db5ef7e581a58b6fce39833a981768b4791eb3c1e45a322eeb9e29a585",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Grab the palm-sized bell and place it on the black screen electronicscale",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "6bdfa12ba80b7117bfd010e1106195e68555d5dd71437a9a7acd910aaf39a836",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Grab the hand-sized dark gray mouse and place it on the electronicscale flat base and stand.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "a9061df916d8b429d49ef554c62ac4fe30dfed458415f39b300cd8cd1eb11910",
+      "python_rng_sha256": "a16e2180fedbd7bef6d4ac1ac35907f50110e39340a4ea3f5aac8a2d3354e1db"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the medium-sized bell and drop it on the electronicscale with rectangular base",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "d190c5f2860cbb561b166edb80ab5997ded0deb2d666737e3b4d8189e02dac1c",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Use the left arm to put the wireless mouse with left and right buttons on the black screen electronicscale.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "75b6156ef80f877f04eddbe5f30d1fc470fb6f5e117c6291bb718d01afef1502",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Grab the palm-sized black stapler and place it on the scale with rounded edges",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "f82455b84b982aac9b7a6531b8a2ef01a4c94fb9be24ceb3db6a14ff0c5ff4e8",
+      "python_rng_sha256": "94b8229972aa3c2e6c47438f069fa07647db215a1636f2a11609f3ce11e9f0eb"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the blue stapler with smooth finish and set it on the gold circular platform electronicscale",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "73195afcf0d249be36af6d291aed409ebc246c6fc27f598b6dc31e6d2db9dccf",
+      "python_rng_sha256": "96ce3f1d02954074a727523090af2319021534159de33b506cc62999a279095a"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Grab the palm-sized bell and drop it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "05584e02bb3fdafa72c881ecebaf2d694b865258d10abadf6e18cb019a224edd",
+      "python_rng_sha256": "6ec7e63ba505ab181b0e3173ce6cfa9d9d6c63dad6f93390afe2480c3db468ff"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Grab the bell with raised round top and drop it on the black screen electronicscale",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "1ebb8f66acfb4f45d2c9126e4915ac98ab35a68baabedee353341def7f66bf94",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the stapler with white loading section and drop it on the gold circular platform electronicscale",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "90a321a8478c3fad599ef7b4a2432d06de3a098567966c2004b67b951402e852",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Grab the white stapler with metal tray and place it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "5f6844e853a30d57ebc2ac2062446f14d5f03d14e32ce5864f296bd2371977db",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the small rounded plastic mouse and drop it on the gold circular platform electronicscale",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "8a7369de1d1b1d49160e2cff553c69a0b10bbb3915107b68bbba26595bd3903a",
+      "python_rng_sha256": "93fecbdb4f0a5f1a752811bf92edd55f1fb314a21d72b4f8eacb2d0bcbe9d047"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Pick the hand-sized wireless mouse up and put it on the black screen electronicscale",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "fc4a500a96030f88f26b85054cc56515552e8342c48f21c906b9952d3a3e7db5",
+      "python_rng_sha256": "b13f9593e47853aaf81bb9f7a1cd0d68b25af9635499a3c9f5c53ac513633da4"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Use one arm to pick the hand-sized wireless mouse for the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "064cd951b5a564d0eaa3837b9764c66c60982c86568bf5fe2ff4d21c3cbbfaad",
+      "python_rng_sha256": "b5fad931fc1c4e6eae40c96595594df82949efb6064300d12aa30402fab5dbda"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the medium-sized bell and drop it on the scale with rounded edges",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "553084e3a7dd35c451313524c386f4e0f3bee9a90f673703fcc2a84fa6a2164c",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Use the left arm to put the mouse with scroll wheel on the electronicscale with rectangular base.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "e90d1449febb48b307b4164a11db336a934fa2908d20dbed68674de4ccd94561",
+      "python_rng_sha256": "7398b6a5ee9ea7249a1bda972636dd91fbeac71ff65a065faca3faaab16b57f7"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Use one arm to pick the mouse with scroll wheel for the gold circular platform electronicscale",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "907d5bfb9f87771f50dbbfe12250f69e0abf44391fc1e4af3af1463a6982219a",
+      "python_rng_sha256": "03a3a9d2554b9c183c6c176bd76b3ef5f8013d97bdf41a6170af2e568d9282e4"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Pick the stapler with white loading section up and put it on the electronicscale",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "f4fb70a19cfef87078cccd028ad0f351da340dad66845002b994de6199a5ecf9",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Pick the blue bell with glossy finish up and put it on the scale with rounded edges",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "4557cd23138002953052f75b3bc489ff77972e611c2624c19927f2f6e5b2c650",
+      "python_rng_sha256": "37b7f5ac9df95d2163477a908c12042151c4e438348aaf2f5b26b477336e21eb"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Grab the palm-sized bell and set it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "dfad3284c5730c0b867c499d86936722f32ceef506bba25a28e2e44094c25570",
+      "python_rng_sha256": "cb8fe55e96c423b5ecec13714a7dfae29aef755317e750e011dee813640ea546"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Grab the small hand-sized stapler and set it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "7683d16a513991f9318f95253491a63f9d998407eba76e9ac8f55ca97afc93cd",
+      "python_rng_sha256": "3fc465f896a331e757e8506a8147769e0914ac9f3ddf695f2052433803618044"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Grab the mouse with scroll wheel and put it on the electronicscale with circular platform",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "aec537523243896dfe3314b67c7a849bef02cb495de621967fcae4b816ecbc08",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Grab the palm-sized bell and set it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "76eac342b057f78dbbde359ecbeff5ed6a29d10dc570ad5d1621b34b9dfa769c",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Use one arm to pick the black stapler for the electronicscale with rectangular base",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "df2330492689d88499efc0c9bb2df0e5bbfa6213838eb497b13a21c34d3fec02",
+      "python_rng_sha256": "bbcbc10e0188cefc07696966f10a0741ef99c62300a93d3d8ab0c9bf6a94e2ea"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Grab the hand-sized dark gray mouse and put it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "64b9729e14d4d5292c159a857150991f97ecab4861901ef440b825acdec956ea",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the bell with raised round top and put it on the black screen electronicscale",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "04b00b03d9d50ee5b3a33b75548663260cfb5aa7fb2bd21d2eb8c719d9002e94",
+      "python_rng_sha256": "a53b7e14294dac52968145cec3beb9fce4b9d3df13840392876a4c9ed74b556f"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Grab the smooth metal bell and set it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "de4246147998f6e4f2463b3ee5555ba81c35f25b065a9a84c532f1d820a0247e",
+      "python_rng_sha256": "d9ef5f7c647414dd3fbc33652d6622a144ce33ebf3d4f4f7ea8cf06e588971ef"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Grab the dark gray wireless mouse and set it on the electronicscale with rectangular base",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "249d9c3296ab9b531ea5d3ad34af20b2906192c4e5e55553dd88671786bd3b0c",
+      "python_rng_sha256": "9bdfc36e7cb344ffe2a5f529e65beacc582e8c4c5c603bf96401061a4462b3b7"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Use the left arm to put the lightweight bell with smooth surface on the gold circular platform electronicscale.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "5cb8ff279b839860a1ae9228e9e8e25101f6ef3d7bb74513722294484099f02d",
+      "python_rng_sha256": "84dc67b5325d0dfc68c8f153e0c3aa98a4b36898c082a0b3c38e96ae000b5743"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Pick the lightweight bell with smooth surface up and put it on the electronicscale featuring gold accents",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "5ec0c7b33f263e257452fb1e6e5240530d17a6a28807971bb74d3cdfd0606f31",
+      "python_rng_sha256": "5839a571cf16503c7a28e8dc6933ddc02d97abb91c4753ee5d850fb11e107bb2"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "With the left arm, grab the palm-sized black stapler and position it on the scale with rounded edges",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "cbd3b1177e5de8552625d6bdf83dff894c3616f51a6b7585dd05c315d875e13e",
+      "python_rng_sha256": "e85f8411060d35b47c11e5f1a87e5c61a50a527cb254dafdf3d784ccee749bbe"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Pick the mouse with scroll wheel up and put it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "3b7096e2373f4f57bcf3c2d01e5dbf9ff05d2f47739d2f1fa297dbe92b391d97",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Grab the paper stapler with curved handle and set it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "9afaaa6a613be5af7747de04ed3c512ae67beb8b4280d392273515a0152669da",
+      "python_rng_sha256": "8767d2c4fc87fc348dae17404aa3c172f2bf94e88074cd3de503163204bbdd7c"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Pick the lightweight bell with smooth surface up and put it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "33d80c5fd311fcbfe186e4bea5f41ace9485f0210e483cf5af9ce799f69a4a19",
+      "python_rng_sha256": "ac96cc534bc0e515334c30c1f8804f29f237d1b00e3359774429f1f6c689f78c"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Pick up the small rounded plastic mouse and set it on the scale with rounded edges",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "97e1fc33fb5137d6c43d453f6c894c98803656dab3d1d2565007b862bc44b85f",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "With the left arm, grab the blue stapler for holding papers and position it on the electronicscale featuring gold accents",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "24b5e96a291226b80b7952ea6fa8dcd7aee4ab87f11e6eecfcca9a6c34be2b31",
+      "python_rng_sha256": "60c6c10cf988de91cab9167f992741e6d8e80b5abf6f5fce44f1a6d2fafe30ad"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the mouse with scroll wheel and put it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "816058b611ec94adaa52cc85d704e8323a6aba006fcaee9380c64f079d36b2b7",
+      "python_rng_sha256": "4b72e668741b31fa9405dc64f7c4e79734bd6a3ba452d9958fa648d248f349aa"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Pick the red stapler with silver chamber up and put it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "11a49e4fca7a359c3ac6b8cf0b84086c01d1e3a97442f3983a19123b28136406",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "With the right arm, grab the smooth metal bell and position it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "4017e8c6ca57c7888441b14b13361123a07c4f7f7eaf43d72773c605dd65e4be",
+      "python_rng_sha256": "5b54dc008d66e1fa7cfda7b31f240d8a0839490945b069d32837beee1a42e71e"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Pick up the small stapler with simple design and set it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "830c2c61340da90f7b12879cff9c1d54d4da0d719e538c902199c93f9d12ddd4",
+      "python_rng_sha256": "b301bb008a6e48ebd84cfcd458a1f1a8c0443577e253ab1c4f8cf516f46a8d13"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Grab the smooth metal bell and place it on the electronicscale with circular platform",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "3fa779f3810d9562e98c5bc1430822b07b91e02eb00c5411d1f7bd7bc53449c9",
+      "python_rng_sha256": "50d518032448ee263c04e06482a676e7975d3e2fd7acc3708c6d636bae5ab347"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the stapler with white loading section and set it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "56423c56c118a4aabed9ca5489a3944491adce22a1a342e627cfb9e24f7e63c6",
+      "python_rng_sha256": "0868d7b0f6da479aaacedeacb0d5f2e35cc09171b77aa7dc200f6a59bc3e7165"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Grab the hand-sized dark gray mouse and drop it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "177aa696d3471656d5f07c0fbe0f81c6e55abc86c16f195736e5eac63c257b3c",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the smooth metal bell and drop it on the black screen electronicscale",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "3e005b05dec18e57f8d0002cb20e9583953e8490c290280ec008962349c45b98",
+      "python_rng_sha256": "275e0b74ecdd7c72bce9a6652285837bf511b628261cd645aefeea162a23bee2"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "With the right arm, grab the palm-sized bell and position it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "75c07a4e9d96554998104cd7bfce4d09d8042bb9d54d1a7bbe1f4b382ac4f720",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the white stapler with metal tray and drop it on the scale with rounded edges",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "6631e3544e1e069ae94b32641089070afe5c33f4f83647ad0367de688ca25227",
+      "python_rng_sha256": "d2503c2a49e01475758239ec9a5f6c39c8a1571ac7c69b0f0c4f6bc31254ff97"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Use the left arm to put the flat-bottomed mouse on the electronicscale with gold round platform.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "ccd39741a67217093da3415c1b32d4fc71a1431a1bfe86bf24eae83054f8d6a7",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Pick the plastic stapler up and put it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "f8ceee28a374fd3d8dfc3aef5531c1aa05b9bb29682ca7839373b6a15e6d0407",
+      "python_rng_sha256": "e8830e72ff502e99753f983d1a2ca1460d8a60e7c0917cc3bdc62b017ded466c"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "With the right arm, grab the lightweight bell with smooth surface and position it on the black screen electronicscale",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "3d0378162ab3e7566826cf6edb9e729aaa9b66fe677e62cab979803418fbcbe2",
+      "python_rng_sha256": "ecdea0a065d5dac964ce3914caeff8a3de3012e9712cdbf2021bb816806fe79b"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Pick up the mouse with scroll wheel and set it on the electronicscale with circular platform",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "a7632d32b78d868533e9278cc5d359f5979904f02b18951e682242ccdfca751d",
+      "python_rng_sha256": "d01b1ae10950ac5cb306ad30863875fa3902f547311ae7c0b2dbf1181fb00d96"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Use the right arm to put the hand-sized wireless mouse on the electronicscale.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "d0dea649b3317e57b767385a0509fdd1897c8ff95a36d5f547ea8a76a82366b6",
+      "python_rng_sha256": "adeb561ff587496b1f815c4150feda563afe9bb5c2748baf33eb9d3033e090b2"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Pick up the plastic stapler and set it on the lightweight electronicscale for measuring weight",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "d5ab40c2d964b1367d2a2990c8bf29e6691c2fad632217581e7ae95922ea03fb",
+      "python_rng_sha256": "e02af358a4bdcd935a71e38406a1c139b38a2e921e61988cc406b08f83c6f2cd"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Grab the wireless mouse with left and right buttons and set it on the scale with rounded edges",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "0c990a4e0f2a5d57da764aee8ae26bd5348f86180d1bf15e3c4e06f42c87cb25",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "With the left arm, grab the red plastic stapler and position it on the gold circular platform electronicscale",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "cc7b73b1e03fa08d0149dedc9502b3503c38b52b528ab2ad4df7aeb8605ff8c4",
+      "python_rng_sha256": "4729938a77ab6a710ca609cfd7c60828eb977e3f12092049fcbf8933be94c2d9"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Grab the hand-sized black-gray mouse and set it on the electronicscale flat base and stand",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "562fc4606be94be0fbf8f9b8f42cfefe55138a6d5c7244796a24f2ebf2dbe34c",
+      "python_rng_sha256": "c88d173d34b3bf0ab6cd498c5c7beaf878f760edcf53dbb14c59c0cb88543fb9"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Grab the hand-sized wireless mouse and place it on the electronicscale with circular platform",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "5d055f9a4725088e79ace90e1927cd79a43bfb637ab27ad4a10c8a3656c51ca9",
+      "python_rng_sha256": "05db9f408285d022b12a3f1597e20bd86c35956b34aa46a83e87e700a8b01a91"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Pick up the medium-sized bell and set it on the lightweight electronicscale for measuring weight",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "f1497adc7f4ae3d3055fb09371ed18621f4113a7d10e9005b9a5cc964c8db34c",
+      "python_rng_sha256": "048933a4ce2b72a1688def05b2c2984497dd5199b157feb536044bc0ca56d6e6"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Grab the blue stapler for holding papers and drop it on the electronicscale with circular platform",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "f214fb4a06f32e714cad14238bb58b420b5658c71b7c8c3d725ad81bcb045dc2",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Pick up the plastic stapler and set it on the electronicscale with rectangular base",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "12985be20abea83523d6063b2ecc4f2a7cae6cd6fb5e84eb393bd9360ba59f8d",
+      "python_rng_sha256": "8650a361f0ca3bbcd779b624c7c506f1f4cf11277fe49ae3e4e3d2e6b1f25afc"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Use one arm to pick the bell with raised round top for the scale with rounded edges",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "114ff454c21a0d56ac2aebbc0826f194ea90c92fdc75da30d3af0b9c948d19cd",
+      "python_rng_sha256": "4b48ae8b470187d970dfb58daed92775345f9f7570b7f01e3a5ac646d20a5877"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Use the left arm to put the hand-sized dark gray mouse on the scale with rounded edges.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "735a56ab2af76dd43262597b9a8deae96a3b3cf61a7a079b192789b70b0a10a7",
+      "python_rng_sha256": "03b97b47fbd9c6f02cc79d9d3d4b055c1b462db2007b13bf34b0f50403d03fc4"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Use one arm to pick the flat-bottomed mouse for the electronicscale featuring gold accents",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "830af4bcbedc039ada813ab72c36c5d81544812f84775e91cf095781bd02d8cf",
+      "python_rng_sha256": "e05f20e1f4c238850cf5addcb952f62cee07352f82f5731c78349082aceca918"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "With the right arm, grab the dark gray wireless mouse and position it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "6f8bc05e5db7f38ff130de3847258604879f3b1f8199267fa2834de7079e75be",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Pick the shiny red plastic stapler up and put it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "c193c86db266187b323140ecd89465b6ec7a8543d1e870396dde831f703aa791",
+      "python_rng_sha256": "e997c79bc2a252f7f2ea2468619612ad37fc5d9ac51c6f79ce29cafbfd22da14"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Pick up the flat-bottomed mouse and set it on the lightweight electronicscale for measuring weight",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "63aab9d0d8a0149e8da7e9e092a7528f811b33ea4aca69c389ed8d965bee68f8",
+      "python_rng_sha256": "d7d8d6cbec1036b4e98bfaeba9d8f19cbe94622d98c17adf07c60749423ab3fd"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Grab the medium-sized bell and place it on the gold circular platform electronicscale",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "db420aa20b0706217771752df4d9d3169844be9f0589c1d50e7abc34f5b6ee9e",
+      "python_rng_sha256": "689dc53074e46038a81c27d7e0638303586641f0518c716bf34734f6a09f0902"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the compact stapler and place it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "e7e00f6d7a936b76f825ca85c68e9c01052b11518aeac8818c136fc78a741952",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "With the right arm, grab the palm-sized bell and position it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "9d039b33c08c72dac71b53ec16a55f1f0ea67a4935ba1f4283943a5000d0f8cd",
+      "python_rng_sha256": "94e025a9d509238414d6ab261af8b90373c2701523b117c89bd60f4184a670a5"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Pick the mouse with scroll wheel up and put it on the black screen electronicscale",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "76b3bf98e7f6214fe9726eaa8aaa1089d2eda5b6087696a6c6935adcbcaa22e0",
+      "python_rng_sha256": "cf34c18d25ec82f0843a9727b8e5aa34b390aed6c5f68815abe06c592b0aa691"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Pick the bell with raised round top up and put it on the scale with rounded edges",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "e4ff4502c545526cffc39bc823a5bae0002bab5ff05c01a7c86bc9c045edd241",
+      "python_rng_sha256": "dce8651a6a5be4154b077cd09fbf514accf11da7f4616defae926845d1f52d19"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Pick up the wireless mouse with left and right buttons and set it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "5252516b968e5a68f22b7f0fe260de7c63f8d789b3a40612ec0a93f2d614b796",
+      "python_rng_sha256": "53da19bcbec1047ee101d86f93409fae709c383491e643ee3bc670d1af86063c"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Grab the smooth metal bell and put it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "77b528b7f4d97541f979d7af3bd9330600981958a29807d570038b74f4aa74f3",
+      "python_rng_sha256": "9f39b7050ccac6c7d41740ef6b6f5a5fcafe52a4d317d20ba95521e9b8ae64e4"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Grab the bell with raised round top and place it on the electronicscale featuring gold accents.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "82ad42aa667c4e93c48c87bcc7fa9232e0e45f114d207e5e10c34f749795a2c2",
+      "python_rng_sha256": "79d27151029f9d2dacfb60ca81970fa373a454f3278e5d79ec3ec9babd2c26e2"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Grab the hand-sized black-gray mouse and set it on the electronicscale with rectangular base",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "1a8320ad793722f0246e633612f77b1b5cd69c7ad69120d0a8d60c1da5d69699",
+      "python_rng_sha256": "ee676ebf22134a85e62e3eee454776d7da20819095d4cd156a777d54df5c592e"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Grab the compact stapler and place it on the electronicscale with rectangular base.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "8c6e70deb503c8e1bff0c74b2e5f7bf52ee5792c6b92ad7f736c26729eaeebde",
+      "python_rng_sha256": "683d667cab60e2508912487426dd2163bfceb4a29a0d45d56dccaf4dccb90e64"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "With the left arm, grab the hand-sized black-gray mouse and position it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "45902b88dc825823fb3fd5515ac5dc1d601cd7d37d4a59cbb6dfd90304a7f47d",
+      "python_rng_sha256": "ae05f89d721cbadff5841443bd435a9bbbcc80cd4e3665a0900a1d7667f34530"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "With the left arm, grab the small stapler with simple design and position it on the black screen electronicscale",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "5a2b664d98d1277a7f22cb0fb913b448436af7f00d72f9bf68d3ce516f198d61",
+      "python_rng_sha256": "d9250ddaf937997191210799ac3992f149dc46294848d6ec54fc34b958a8d1b4"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "With the left arm, grab the hand-sized black-gray mouse and position it on the lightweight electronicscale for measuring weight",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "89cdd3df402fe969e7df8470e4d90cd982f4a23924b019e924876aecc3c04763",
+      "python_rng_sha256": "d145e5010466556b2a70b823f99054bcd3e177439a8d5f463443be1679893f87"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Grab the lightweight bell with smooth surface and set it on the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "3efad270bfba27d632cf6254c86f9d3e90523499d94d9554ba714aaf4fb71e79",
+      "python_rng_sha256": "6aaab4a725924fb10172f9f6a8bc03d5dc4eff9781fb00f7c636ed8ddd019bd3"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Grab the mouse with scroll wheel and drop it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "4b90d9e457d9804a76cb8052f48a46bf6c4ed564a42aef96254b9e32a2badcf3",
+      "python_rng_sha256": "f94298a304ed870c33cab7ed027a8820d36d943ef8b821195d2a63cb129b77f5"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Grab the medium-sized bell and drop it on the electronicscale with black digital screen",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "8ec553b9a52c69bb513186a79184ef95efe4958741fb882710fb97e45c989103",
+      "python_rng_sha256": "ea1a03d8d2904cc9ed3d060279513404ab395754f8011121c7e3bce3479bf8ec"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Grab the flat-bottomed mouse and set it on the scale with rounded edges",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "c6296f6e13f86c68da23dbf7f61c64c57b502a9c6bf1b40b3a3f5a95e8c9ed22",
+      "python_rng_sha256": "0343297ee1df3e17e7050756c29733c57ab4834a0f2ecba07cf3d18999ffe79a"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Grab the small stapler with simple design and place it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "018490281f4393dd98df248e12ce90a44bbbdc4de2f34bf985dd920a5fe07433",
+      "python_rng_sha256": "9658e25ee08831596538a48a5396584921593328fc6e45f20db2a76f9808fd30"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "With the left arm, grab the hand-sized wireless mouse and position it on the black screen electronicscale",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "6f0315f53baa2e85b098f5d78c1cc18253dc118a2e08bf17e16b15f0bace05b8",
+      "python_rng_sha256": "0b7599e3320911687b8c280d1b201469fea10322b20ef585665c63a75a7b3ece"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Pick the medium-sized bell up and put it on the electronicscale with rectangular base",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "6d21096f28b85b4a7de01f986d3783e7a34a77f593948185fe3300795c7913cf",
+      "python_rng_sha256": "4c03deb4ea07431e1ff0d611314d5c9fadcb8bf4bcbc7da466f7da23f97a1f6e"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Pick up the stapler with smooth plastic body and set it on the electronicscale with rectangular base",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "5adad7282782cc1d416ea5740a91627f2f5467f66ebb0d199f99f8569ade028d",
+      "python_rng_sha256": "ce426136147819a2fb6453ef3b47bb8fba8991945f6b5c6c7db9c28108108aeb"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Grab the medium-sized bell and place it on the electronicscale",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "a9d531f4e2a2d2dd24d3e54d02c96ec8c3247f265a4a02a8ea7a84684b494e13",
+      "python_rng_sha256": "45aeb6616c9c7ac4be7f4c0a5534adf719c566e7c3d18a0e0aae4787e5dd0bf1"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Pick up the bell with raised round top and set it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "718c450d66553633ca08c90c9b585afb8b2cd83272e8eb279a0f2a79b8e6192e",
+      "python_rng_sha256": "c8d1d302b5226d326695a87caa58c03dfc4453eed92b3e969bc2c65b49a90146"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Pick the hand-sized dark gray mouse up and put it on the electronicscale with gold round platform",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "cb753fe966352f645af65cb7b6f243caa80725f0db1fa378ac10304444eebe6d",
+      "python_rng_sha256": "03d1b77deb6ed1a10a3e7d2c07d620a8e420a5af3e2a255515ac745aa40aa0a2"
+    },
+    {
+      "scene_seed": 4300137,
+      "instruction": "Use one arm to pick the blue and white stapler for the handheld electronicscale with smooth finish",
+      "torch_rng_sha256": "b8796f9d16ba9ee8262d0d84cd7bb81c489fe9a8ff67de77a0e1917fa802d6da",
+      "cuda_rng_sha256": "af3f7063802308f05fe5d3f8e482ef50c55a915c23258b3999786ae7c33badef",
+      "numpy_rng_sha256": "c9a56069cf638e0e2019671742bb6431bb50bdfd29e17d8bea515d8dd0508474",
+      "python_rng_sha256": "111628974bdb45aa1c3b8773fdf2b48ff2b0b68f71a4b31d6fb73f72f295e2eb"
+    },
+    {
+      "scene_seed": 4300138,
+      "instruction": "Use one arm to pick the paper stapler with curved handle for the electronicscale flat base and stand",
+      "torch_rng_sha256": "9e431c2f868754c5186e6a5642ed688fbbcab62f371cd19ca8322e1085c48fb5",
+      "cuda_rng_sha256": "d8011999df0f98456525cfecb97ef5a78e493accb02d95e931eb9334354b0fbe",
+      "numpy_rng_sha256": "312fdfc0a996e3c3a65604295729a180ec99c7afda0775036f8282da6b324441",
+      "python_rng_sha256": "9f611872591b77c62f24279bb164ef91952d82ec50a9aef7cab40ca872f732db"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Use the left arm to put the dark gray wireless mouse on the handheld electronicscale with smooth finish.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "168fe8877c69e24aaacda3ae317e568d4362390cd82edd94912bb04e9a66eca8",
+      "python_rng_sha256": "5dee1e62893f438529351c8e0cec7125c8a51b5d46d6dd1e04fc5d14e0bf1dfb"
+    },
+    {
+      "scene_seed": 4300142,
+      "instruction": "Grab the plastic stapler and place it on the electronicscale with rectangular base.",
+      "torch_rng_sha256": "a3871e9431e5dc3cf8a5b53aa3d66e4040a9c3e0a801d9b0e3d5fb888e4b13dc",
+      "cuda_rng_sha256": "70d8315a7d4eaa2da4328d4fcc5663cf16498ec0c12d529547655e87332d23a3",
+      "numpy_rng_sha256": "70a536b3cd1e39aaeb710e24abfc2244d664bc5bc178b30636a67dd756d1cee5",
+      "python_rng_sha256": "0a60aa2dccd9de1308114b038ea45a05490cc70cdec347a1981dc64c0b7ce017"
+    },
+    {
+      "scene_seed": 4300144,
+      "instruction": "Use one arm to pick the blue bell with glossy finish for the black screen electronicscale",
+      "torch_rng_sha256": "9a2a33255d1b66c67beea6513b027f47f46705cc24903915815cbb23626ef8e4",
+      "cuda_rng_sha256": "07df066dbad49eb1d1c5d87caf26b5e596bb85f508998a5090374ba977a45847",
+      "numpy_rng_sha256": "1c971c1991fb75b2b362a2fddb8897048d26f7a2d800ee758389506d7f4158e9",
+      "python_rng_sha256": "8ad2b88440589f2d117abeca4ea7bc6d0006bb28b33c6c0879b02c3ee9a82e11"
+    }
+  ]
+}

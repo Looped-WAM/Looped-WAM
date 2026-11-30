@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "purpose": "Reproduce the fixed LIBERO-Plus and LIBERO-Pro quarter samples and paired loop comparison",
+  "model": {
+    "repository": "njbfather/LoopWAM-3x4-Stage2-80000-20261025",
+    "path": "libero_epoch10_20261104/epoch_010_step_0021370/policy.pt",
+    "url": "https://modelscope.cn/models/njbfather/LoopWAM-3x4-Stage2-80000-20261025",
+    "checkpoint_step": 21370,
+    "size_bytes": 6144873878
+  },
+  "inference": {
+    "loop_values": [
+      2,
+      4
+    ],
+    "primary_requested_loop": 4,
+    "action_denoising_steps": 10,
+    "trials_per_case": 1,
+    "replan_steps": 10,
+    "policy_seed": 42,
+    "environment_seed": 10000,
+    "render_size": 256,
+    "settle_steps": 30,
+    "action_backend": "reference",
+    "reference_video_reuse": true,
+    "full_episode_horizon": true,
+    "same_case_ids_for_loop2_and_loop4": true
+  },
+  "plus": {
+    "selection_file": "plus/selection.json",
+    "seed": "loopwam-libero-plus-quarter-20261105-v1",
+    "population": 10030,
+    "sample": 2508,
+    "suite_counts": {
+      "libero_spatial": 600,
+      "libero_object": 630,
+      "libero_goal": 648,
+      "libero_10": 630
+    },
+    "benchmark_revision": "4976dc30028e805ff8094b55501d532c48fec182",
+    "first_initial_state": true
+  },
+  "pro": {
+    "selection_file": "pro/selection.json",
+    "seed": "loopwam-libero-pro-quarter-20261105-v1",
+    "population": 10000,
+    "sample": 2500,
+    "suite_counts": {
+      "libero_spatial": 625,
+      "libero_object": 625,
+      "libero_goal": 625,
+      "libero_10": 625
+    },
+    "perturbation_counts": {
+      "Language": 500,
+      "Object": 500,
+      "Spatial": 500,
+      "Task": 500,
+      "Environment": 500
+    },
+    "first_initial_state": false
+  },
+  "reproduction_rule": "Use the jobs arrays in selection.json verbatim. Keep the recorded order and seed."
+}

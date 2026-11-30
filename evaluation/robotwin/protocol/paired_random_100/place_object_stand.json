@@ -1,0 +1,805 @@
+{
+  "task": "place_object_stand",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Set the remotecontrol with button layout onto the medium-sized displaystand using the right arm.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "8c260be491436152e5bff9731300b4be6659fd804d634749971ccbf8e2255e4b",
+      "python_rng_sha256": "0b6c0cb3cfdcc94342120f9d76677b2fb2256d35854fd7ba88a12d26523530c8"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Set the stapler with white loading section on the angled rectangular metal displaystand.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "1fd35ab0518c5d4a95dce0c4284394d429eb61ac7b6e5f0af53f4540dd8541f1",
+      "python_rng_sha256": "f07f697c93e1cafb22948b834144afceace810a37c984890d24dde7c991f684b"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Grab the handheld rubikscube using the right arm and place on the black frame displaystand with open sides.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "ec4a1265d29a4dc1c25036c0d9edbb49c9074297cbb86d7aa4fe88563c77c837",
+      "python_rng_sha256": "c6c1a86581f2c3a92e06dad8bc4b689f8a8b048de4db25e96865f62c14312db4"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the remotecontrol with rounded edges using the left arm and place on the black displaystand.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "80a774c327a6a314bf9992b9ada234c6cdc54c2d8aa6a6ef1a8fdedb42a15a32",
+      "python_rng_sha256": "b20638dbab7b4233adfda24b333115cfb3dcde7659e4854beadc39a40bec8ab0"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Set the blue and white stapler onto the rectangular displaystand using the right arm.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "0d622685a730b65aff93c5192fac32300dfe3eb30864d643a39e9bf9eef15143",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Use the left arm to grab the gray base toycar and place it on the rectangular base displaystand",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "c04f0ca8090e38aa822041486e081498c4647738526ab08e0258e179dc7a8ccc",
+      "python_rng_sha256": "93067ee2a28aabdf632ce5588cfe9b6d240a59ac5a617859acffbcf06681ee3b"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Use the left arm to grab the smooth metal bell and place it on the medium brown displaystand with slot",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "1dc9a27de9119a4bad4c265c98a5d9f0cc032a4d10eee5b844d70ca72e760fe0",
+      "python_rng_sha256": "8f7fc22c1aa3a4ecf02d496020c38de91e805ede4acb4c9e5a45c5891ccb685e"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Use the right arm to place the multi-colored rubikscube on the angled rectangular metal displaystand.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "f67aa90b7671d75e49709f08dcce2e0d286ffd0e27c69f5ac26c95cfa623914b",
+      "python_rng_sha256": "9eb2a4a3edb70b9832381504e3fd53b410e92d6d299e8cdddbe99a9b22aac3a7"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the mouse with scroll wheel, then place it on the medium brown displaystand with slot",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "2f89a3139e0afa12676e847e582173d798e0fdd188bf2140f210a3292f4b0692",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Set the hand-size bright blue stapler onto the displaystand with hollow center using the right arm.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "7f13c35ba52fde25e75c399a0ace9cabf286adb2a84e4e04d9155bafdea431cd",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Use the left arm to place the palm-sized bell on the medium brown displaystand with slot.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "972459e695e5965383600e76b29f8c4c9168c762332f49bb8c8183a5e937243b",
+      "python_rng_sha256": "d51687158494672a6d5dfa050c67a2a617db4b2585998b2c61dabc421011e40d"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Place the plastic toycar on the displaystand with angled sides with the left arm.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "cd75a139e9932722994de654787c17074d4683b410bd7bd24b9882ae5c93b4c2",
+      "python_rng_sha256": "a16e2180fedbd7bef6d4ac1ac35907f50110e39340a4ea3f5aac8a2d3354e1db"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Grab the bright green toycar, then place it on the black displaystand",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "4f9e68375ce345e2013af2ab32fe6e2ba9d3433c010449212c2c509446ae8d6e",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Grab the rectangular remotecontrol, then place it on the hollow rectangular black displaystand",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "b3df21c62e97bb1c572c8ae24478e7bd1bb1c99f9e6fe927e88c107633f217ce",
+      "python_rng_sha256": "94b8229972aa3c2e6c47438f069fa07647db215a1636f2a11609f3ce11e9f0eb"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the smooth metal bell, then place it on the medium brown displaystand with slot",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "3a40f123beaccdcdef2fb9f32323ee3a2248e976a7b97f5850e7803eae4a9b04",
+      "python_rng_sha256": "96ce3f1d02954074a727523090af2319021534159de33b506cc62999a279095a"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Grab the medium-sized bell, then place it on the medium displaystand with smooth finish",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "4dcfc6d08b6b0c6ccd90818780e6d46638c69e337b24c5497a64623256fd5217",
+      "python_rng_sha256": "6ec7e63ba505ab181b0e3173ce6cfa9d9d6c63dad6f93390afe2480c3db468ff"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the dark gray wireless mouse, then place it on the tabletop-sized displaystand",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "f0fd66c10ad50cfb4802e27b73a7995d300b820112ebe8345b43d770bf32b92e",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Place the playable toycar with rolling wheels onto the dark brown displaystand with the right arm",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "72eeff6a5bde2c58f07e6781c76ca6cb2775cc89da7d7a9b81f1dff168503b2d",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Place the smooth metal bell on the hollow rectangular black displaystand with the left arm.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "738f65de5a227672200d7390774ae8daa10387010d31b36ff971cb3257ffab7e",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Place the rubikscube for puzzle solving onto the angled rectangular metal displaystand with the right arm",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "8817f1f5251d4ad84bbbf6c1baacd1c83d4b559325be6926cd858fd8c4f1bbc0",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the plastic white remotecontrol, then place it on the displaystand with angled sides",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "86f4d14a26b13516818c81fd1b788920474d8e421be47de3eb8a3bf1a5557fad",
+      "python_rng_sha256": "93fecbdb4f0a5f1a752811bf92edd55f1fb314a21d72b4f8eacb2d0bcbe9d047"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Place the handheld rubikscube on the angled rectangular metal displaystand using the left arm.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "40f04938fe55f9f5915969eb2a6698e9cdf8e6934acd4b7455a3d6b6b94abc26",
+      "python_rng_sha256": "b13f9593e47853aaf81bb9f7a1cd0d68b25af9635499a3c9f5c53ac513633da4"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Set the pink toycar with white bumper on the tabletop-sized displaystand.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "a93af4b6e8e9dd51617e6b122fdf41529d457d8b48a5a5ab53dec447871b6b89",
+      "python_rng_sha256": "af01fcd9f3b149361965fe04afedba44fccba8ab0ef2266af3f9a9bc8024ebb6"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Set the hand-sized rubikscube with colored squares onto the tabletop-sized displaystand using the right arm.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "ebe7c4f6b4e121f770105e27e24c583f198e8e26a6c08b2203be776e35467acc",
+      "python_rng_sha256": "742059cad0cc84bba4ae39a4ebcf5bbe59c169e41accb6e4e3e9dfd90600fdd8"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Set the dark gray computer mouse with logo on the hollow rectangular black displaystand.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "493d9d1bdc79f25cbd4a013cb7fc50982ee55b31f2437b140b03425dc5e7ec5f",
+      "python_rng_sha256": "b5fad931fc1c4e6eae40c96595594df82949efb6064300d12aa30402fab5dbda"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Set the dark gray plastic remotecontrol on the angled rectangular metal displaystand.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "58d8ee16f2a47951b0a1ee53c919cc9355d753068314fca7db1ef849e5b16792",
+      "python_rng_sha256": "fe88eab023152c424e5a13211fb0f33e27269ccceac2daf70188ff8df465ae4b"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the lightweight bell with smooth surface using the right arm and place on the angled rectangular metal displaystand.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "4de16e08ef414ed993f0ab2299d9aea181e88fa1b5ffd60d4618c92cf9f713a0",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Place the handheld rubikscube onto the rectangular displaystand with the right arm",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "4652b32d30f003cb7ddc730e2d6e751c9445f13b57bf80d1ca5d9cbec84b5875",
+      "python_rng_sha256": "54757509b92a867abd37c06b90eae844899a5e131142f7e61ae0284ec81d9a44"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Grab the toycar with orange wheels using the left arm and place on the black frame displaystand with open sides.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "5ab3d0089cf824654a240fee4a022d290e273ffb51b4396aca867f5c5ef75efa",
+      "python_rng_sha256": "7398b6a5ee9ea7249a1bda972636dd91fbeac71ff65a065faca3faaab16b57f7"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Set the lightweight bell with smooth surface on the displaystand with hollow center.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "997301588e98cb357a1d7327cb004872b482fd7aeab69820a410e54283204b97",
+      "python_rng_sha256": "c046acf3e4fb06b9214fcb320ae89a88e5497eaad22ef064349cd00e7c29a3e7"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Grab the rubikscube for puzzle solving using the left arm and place on the medium brown displaystand with slot.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "1873da5b95978629878521d8f89c47f75192d1e8e40d8bc9398c204e6b3a0d43",
+      "python_rng_sha256": "03a3a9d2554b9c183c6c176bd76b3ef5f8013d97bdf41a6170af2e568d9282e4"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Place the hand-sized rubikscube with colored squares on the tabletop-sized displaystand using the right arm.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "8a273e5c5956cfdb5ecec623909c1741b3e8cd925a602b822d45cb5896f87450",
+      "python_rng_sha256": "f7a57c288eab99ddc08b613c50c01af8055a29a99d842693b7659ade33d9f51a"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Set the rectangular remotecontrol onto the angled rectangular metal displaystand using the right arm.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "da23059f7df6d084c7c8908e2a8a515912ec3c240a34b4337a9c7f2f9af03f21",
+      "python_rng_sha256": "b2fe3e0c375250ac67e269861a4b50a7e98833a46719c6d7f44700abc74aa97f"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Set the remotecontrol with rounded edges on the dark brown displaystand.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "de523777929ce567eb7f295ea947d3f31ee8ed5fa888e47f5a599ff373b84fed",
+      "python_rng_sha256": "37b7f5ac9df95d2163477a908c12042151c4e438348aaf2f5b26b477336e21eb"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Set the small handheld remote control onto the tabletop-sized displaystand using the right arm.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "d5378f10be24712360b95fa6f38070b1290eec58e5d85f1dfebadfe967e6e206",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Set the handheld remotecontrol onto the black frame displaystand with open sides using the right arm.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "633146553a3c64892b30ac95f8137095653f4d9d97659f4771d6d3912aef3f20",
+      "python_rng_sha256": "32ba2f96e327e1de05c43859a442e3b4d4935f15f6916c2efba2faf83f20ba53"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Grab the palm-sized bell using the right arm and place on the displaystand with angled sides.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "b0635fdcb973d4bb6366abe434d9725bb21179076efdbeff620ef18a9bc4eda6",
+      "python_rng_sha256": "456df895db4269cc150506ee544a6c5c5bb2b333c2c57c8d56336b859bffd995"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Place the paper stapler with curved handle on the medium brown displaystand with slot with the right arm.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "d4bcf6a0b628432c50453d7936b5f01eefe1df7f6e11be807deb3d880cbaba83",
+      "python_rng_sha256": "cb8fe55e96c423b5ecec13714a7dfae29aef755317e750e011dee813640ea546"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Place the hand-sized wireless mouse on the displaystand with angled sides using the right arm.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "c2cd2dde8cdffd49c5fd13628f20bd35b886bfb36756a348d168397befe52408",
+      "python_rng_sha256": "3fc465f896a331e757e8506a8147769e0914ac9f3ddf695f2052433803618044"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Use the left arm to place the multi-colored rubikscube on the rectangular base displaystand",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "7bdf30f8021d7a811ab70d345175fe12caf98b4c4d54c68e888e2588c1a77972",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Place the smooth plastic remotecontrol on the rectangular displaystand using the right arm.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "44ab61ddbed245c8eea52da45bb238fb3dda252c117e4f6e6ad0b3032fb6b55b",
+      "python_rng_sha256": "bbcbc10e0188cefc07696966f10a0741ef99c62300a93d3d8ab0c9bf6a94e2ea"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Place the lightweight bell with smooth surface onto the medium-sized hollow black displaystand with the left arm",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "0baae9847bb9634710ee2f0f28043e86152a9b3a063246abcd3e111d146a11bb",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use the right arm to place the hand-size bright blue stapler on the black displaystand.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "70ae77d0642abe01d9faaa23e110e8c51ef815ddff12c489fdc7d373e55c801e",
+      "python_rng_sha256": "a53b7e14294dac52968145cec3beb9fce4b9d3df13840392876a4c9ed74b556f"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Set the plastic white remotecontrol onto the displaystand with hollow center using the right arm.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "8598d2dcb453be5801fb710ebb12b3772392ee9b37bf8a5fc0cd88439dec8c7a",
+      "python_rng_sha256": "0425ce2d4599fa28265becb4e9f402a8fb44ecb22350be195338dd65c1196053"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Set the bell with raised round top onto the medium-sized hollow black displaystand using the right arm.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "95a1f7869f1a6571d9b051fd32f975fcaef7f98746deed4800693980c554b19e",
+      "python_rng_sha256": "30a264e501ca0378f374278298f642c753785cb9fdd1a6222e9a233ec1b099de"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Use the left arm to place the wireless mouse with left and right buttons on the medium-sized hollow black displaystand.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "21d549aec4a1ddd751ee3da0621af68c5c0fecc55b80899c0218e2c76734f593",
+      "python_rng_sha256": "9bdfc36e7cb344ffe2a5f529e65beacc582e8c4c5c603bf96401061a4462b3b7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Place the blue stapler for holding papers on the black displaystand with the right arm.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "2abd4b26aeb6184608188d9f6ddad4c61d06545c2d4630baf57851235247715b",
+      "python_rng_sha256": "f15c8fc72fc48cf013e1f47f684245b27949554c282d96afc1c807ebfae51e72"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Use the right arm to place the metal and plastic stapler on the medium-sized hollow black displaystand",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "6e5e7cb886bed0175a9ce1415f3425badaf5b6025715c6bfcb6bf622ad4c2405",
+      "python_rng_sha256": "84dc67b5325d0dfc68c8f153e0c3aa98a4b36898c082a0b3c38e96ae000b5743"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Use the left arm to grab the smooth metal bell and place it on the medium displaystand with smooth finish",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "66e83644a30b5497d790cb5ad3d8180042201bb9df19037165c148cd7181e88a",
+      "python_rng_sha256": "5839a571cf16503c7a28e8dc6933ddc02d97abb91c4753ee5d850fb11e107bb2"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the palm-sized black stapler, then place it on the medium brown displaystand with slot",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "1d230951cdf59f793c31d71119e88c71d5a9695670608cd65bd149fe95c7e7bc",
+      "python_rng_sha256": "e85f8411060d35b47c11e5f1a87e5c61a50a527cb254dafdf3d784ccee749bbe"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Grab the teal toycar using the left arm and place on the medium-sized hollow black displaystand.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "63797ce7a18bc3cc82561517a1457a12670e31e54053138e19e7ca233945674c",
+      "python_rng_sha256": "e524a0efe90d027cd69df37ea9f692ecbc20d82770a6095582d17e4c9811f514"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Place the mouse with scroll wheel on the black frame displaystand with open sides using the right arm.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "ec381603639d4aa2c493e1aec4b42890c1375a4debd31a8d8e40523a6b352b58",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Use the right arm to grab the compact toycar with shiny black tires and place it on the rectangular base displaystand",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "5aee4236be3846613522d7bb6883353fac6cac224c4ba5a1c298d4d54fdb5ce4",
+      "python_rng_sha256": "e779e3c08cc777f8e0673280c5547279b141e1fab313c0abe826c189f6b88031"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Grab the red plastic stapler, then place it on the displaystand with angled sides",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "3a78dbf6b571f96daeee87ac8b18e82ed2991abb66298f23b2a1e2e4837797e5",
+      "python_rng_sha256": "8767d2c4fc87fc348dae17404aa3c172f2bf94e88074cd3de503163204bbdd7c"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the left arm to grab the dark gray computer mouse with logo and place it on the black frame displaystand with open sides",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "a2fbff86f2604a3badd31e21baba4c13b43a40437db16f047132a0ec4ee8fd58",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Use the left arm to place the bell with raised round top on the rectangular displaystand",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "fde48f0cb99b9e9273f36d83b93c2caa39045230e472c744a8cac12887a7fb3c",
+      "python_rng_sha256": "94f1303b240627526787f28aa799e3ea351397408c98504b26054c615e63dce3"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Set the hand-sized rubikscube with colored squares on the black frame displaystand with open sides.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "ff2c540f6065c503dfedb7c46b8f9ba4e2b588f1e73240e62f30ecfef70736d7",
+      "python_rng_sha256": "ac96cc534bc0e515334c30c1f8804f29f237d1b00e3359774429f1f6c689f78c"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Place the remotecontrol with colorful buttons on the compact black hollow displaystand with the left arm.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "af4316f2a51302b39d5359769325d44ce5df9ff9c89a393cd60c9e108df53acf",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Place the blue bell with glossy finish onto the tabletop-sized displaystand with the left arm",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "46ed03a43caf95617d5e02487a72a56a7eeb9716889d227fb2a2d7d74efc634d",
+      "python_rng_sha256": "60c6c10cf988de91cab9167f992741e6d8e80b5abf6f5fce44f1a6d2fafe30ad"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the rectangular remotecontrol using the right arm and place on the rectangular base displaystand.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "a67ceb4f16343f7e16e8506c359477c0fa9cb61fe8dd87fa3b9b3822b0420787",
+      "python_rng_sha256": "5ea5987aa9d6cd84d34471fed526e95a44786c07b86757ff8783fba496b6e7f7"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Place the remotecontrol with red and black buttons on the displaystand with hollow center using the right arm.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "8569cae9fd88f942366f1aa8653a4dbaa24b822707f1cab2bfce83b27d1a9029",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Grab the small hand-sized stapler, then place it on the dark brown displaystand",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "364fe149a7ca166b677f570b44182749293dca4f8e808c4571115d62afce5a21",
+      "python_rng_sha256": "2c129515719e50e1110a6a874bcb98a51ed3f36ab5c07b2b152163ae0f158564"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Grab the remotecontrol with button layout, then place it on the medium-sized displaystand",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "f480738e80d1fc653dd18f7364e38ba48f553bee9c4fbd550402c4a5dc1dbdb4",
+      "python_rng_sha256": "f62ab4d3c0148056117b42b745c0b480e0e1958c2c084647b9e4bf9c20d17b87"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Set the rubikscube with yellow top on the medium-sized displaystand.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "d79d8661e9132132644ce6ae5e6bb8596a86a14b7af23896430ead056f9f3e64",
+      "python_rng_sha256": "5b54dc008d66e1fa7cfda7b31f240d8a0839490945b069d32837beee1a42e71e"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Use the right arm to grab the hand-size bright blue stapler and place it on the medium-sized hollow black displaystand",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "b70db286b2c58b05b67320a9b82f09ff4eda73cf15f4813070f94672aab8afa9",
+      "python_rng_sha256": "b301bb008a6e48ebd84cfcd458a1f1a8c0443577e253ab1c4f8cf516f46a8d13"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Use the left arm to grab the shiny red plastic stapler and place it on the black displaystand",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "c72714e88bfa7c4eb4010a2cfa1ab8df9a2428ff2eeb88347806e98e2acd3e4c",
+      "python_rng_sha256": "1d1ea1ae46934057ff7394a82213a9854d6155aa874cb866087e8e73f73e5d47"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Use the right arm to place the gray base toycar on the medium brown displaystand with slot.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "0e222f0f3c30882123a7fa237526b1d1363f3f1bf8054bbb87fe6d52f0dbeca1",
+      "python_rng_sha256": "0868d7b0f6da479aaacedeacb0d5f2e35cc09171b77aa7dc200f6a59bc3e7165"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Set the multi-colored rubikscube onto the medium-sized hollow black displaystand using the right arm.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "a22d0793800ca5f160524589edba71ebbf67679c6cbbe29ec878dd2361436941",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the teal toycar, then place it on the angled rectangular metal displaystand",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "c42fe9a73c1459a6aedc351661a6e8251ebe7942e2933d36ff7b1c8054f773a3",
+      "python_rng_sha256": "275e0b74ecdd7c72bce9a6652285837bf511b628261cd645aefeea162a23bee2"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Place the toycar with orange wheels on the medium-sized displaystand with the right arm.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "d2090290e79be31c108e903ffe8554209c6f3ba4400f3d6d8ef28ce1aa881ff6",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the dark gray plastic remotecontrol using the right arm and place on the tabletop-sized displaystand.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "4954b82920cec725143e23f8d890a5a009f206e5c55a7db78f45a1d8c74c42cc",
+      "python_rng_sha256": "d2503c2a49e01475758239ec9a5f6c39c8a1571ac7c69b0f0c4f6bc31254ff97"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Set the playable toycar with rolling wheels onto the rectangular base displaystand using the right arm.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "0780df848afb850e311f4e0a180eccccc9965d654916d97340ccf520e884187a",
+      "python_rng_sha256": "deb513129f960616fd13ce05de39eda4fbd8560aa53703ce9bc0eea02d062fe4"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Place the dark gray wireless mouse on the black frame displaystand with open sides with the right arm.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "9d1e9ce4605163262cef82fa4a59f87950bc2421f07d930fe58c658ec18c2a73",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Grab the rubikscube for twisting and turning using the left arm and place on the rectangular base displaystand.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "4bad998c852a5ffbf8ec5a6f4828fb7039b04d78742269b3bc2a5f862b34019b",
+      "python_rng_sha256": "e8830e72ff502e99753f983d1a2ca1460d8a60e7c0917cc3bdc62b017ded466c"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Use the left arm to place the playable toycar with rolling wheels on the rectangular base displaystand.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "86dbf5ee41af4fe20183741f46bb2abc9bb48f9d53610cea8fb787f2692d48a0",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Place the rubikscube for twisting and turning onto the displaystand with hollow center with the left arm",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "8de09bfd67113dbb05c861ee49cf07f3cec9bd9f81bc2c6e7604ee4abc4bcb80",
+      "python_rng_sha256": "ecdea0a065d5dac964ce3914caeff8a3de3012e9712cdbf2021bb816806fe79b"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Place the dark gray plastic remotecontrol on the dark brown displaystand with the right arm.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "fa7baacc169a9bd1bf1adb2781749a75ec7c24e63ace04b356163233c527fe2e",
+      "python_rng_sha256": "adeb561ff587496b1f815c4150feda563afe9bb5c2748baf33eb9d3033e090b2"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Grab the medium-sized bell using the left arm and place on the rectangular base displaystand.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "eae1270dd1b539e1df9955becd0314cb3a96671a290ebfeea90a79a3030d5135",
+      "python_rng_sha256": "e02af358a4bdcd935a71e38406a1c139b38a2e921e61988cc406b08f83c6f2cd"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Use the right arm to place the red, blue, green, yellow rubikscube on the displaystand with angled sides.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "f53327f2a537f6c7dbd1387e80f71f0737f396ec44fc019c36bbedc6ecfbd2d7",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Use the right arm to place the bell with raised round top on the rectangular base displaystand.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "0a4a8aa471c48f7f25e834666b9ca85e08da291828f6b354f8629e7d0d77e58c",
+      "python_rng_sha256": "c88d173d34b3bf0ab6cd498c5c7beaf878f760edcf53dbb14c59c0cb88543fb9"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Set the hand-sized wireless mouse onto the rectangular base displaystand using the right arm.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "41b9b8d99e00401115457926f8d9ea9a723ab96e339e9bb130d5d697912c0d7d",
+      "python_rng_sha256": "8a64cb191f98a1a2aabe64e72be181af6f67b3dbca0b7a10e4acfde031028086"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Use the left arm to place the toycar with orange wheels on the compact black hollow displaystand.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "3f64a77776d9d0883a482c3770d891bed6499c18c65f67ee89b92ef413f777ec",
+      "python_rng_sha256": "05db9f408285d022b12a3f1597e20bd86c35956b34aa46a83e87e700a8b01a91"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Place the handheld rubikscube on the medium-sized displaystand using the left arm.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "3304fb5cc602a3185abbddabaa380a1cdf3bbe6f1d28f44e50598195374688cc",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Place the teal toycar on the compact black hollow displaystand using the left arm.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "abff342dc2c696d3adc945373166e9126b8a52b198704b8f6e0c926dd45823c4",
+      "python_rng_sha256": "8650a361f0ca3bbcd779b624c7c506f1f4cf11277fe49ae3e4e3d2e6b1f25afc"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Use the right arm to place the toycar with orange wheels on the medium-sized displaystand",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "ccb39aefacb0d7cce2d69b15f2c9956d7541e5863a02120a8217254329140929",
+      "python_rng_sha256": "27b168b055eedf620ab9df64ca77e347fbd2182c382e8a5a977ab17d1bf17446"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Place the toycar with orange wheels on the rectangular displaystand using the right arm.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "042bfe625f6e951747f932795894f145504c5e7fe9ef16f6007c571c272c7524",
+      "python_rng_sha256": "4b48ae8b470187d970dfb58daed92775345f9f7570b7f01e3a5ac646d20a5877"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Place the dark gray computer mouse with logo on the rectangular base displaystand with the left arm.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "de274757c8a09cf1c1bb43f1278551110e3358d4b71e637595fda39daff4c112",
+      "python_rng_sha256": "03b97b47fbd9c6f02cc79d9d3d4b055c1b462db2007b13bf34b0f50403d03fc4"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Set the mouse with scroll wheel on the dark brown displaystand.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "5e6277df2319bd80c68e9c1bb7847107ac079dc3b045a3f905fb63c456cd6d0a",
+      "python_rng_sha256": "e05f20e1f4c238850cf5addcb952f62cee07352f82f5731c78349082aceca918"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Use the right arm to place the blue bell with glossy finish on the black displaystand",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "39a505a7fc9d2d990ece0ba6df8e0e877b2bb023219dccc078b70786787c455d",
+      "python_rng_sha256": "21222e2f12ea3167f023131b07e2fc29822b0472ddd4db8f0a79ff79203b068d"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Set the hand-sized black-gray mouse onto the rectangular base displaystand using the right arm.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "8ad20ae6f0aba1d781d35f709942830ccce73d099f4ff264fca5318bb6e2354a",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Use the left arm to grab the playable toycar with rolling wheels and place it on the tabletop-sized displaystand",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "0ba2d62d60e31b6a77359b123dd782ee3afd69655c0c288d4383aba96eeb8fd4",
+      "python_rng_sha256": "22db61961e3373fbefdf3f669a3cac07c2acb21feee5105ec0fa61dca22833e8"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Use the left arm to place the bell with raised round top on the angled rectangular metal displaystand.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "e744aa0d8a1d603f788f3430aa919c50dab3cf8bcb05f69e5a15c856054dba10",
+      "python_rng_sha256": "e997c79bc2a252f7f2ea2468619612ad37fc5d9ac51c6f79ce29cafbfd22da14"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Grab the smooth plastic remotecontrol, then place it on the black displaystand",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "4aa7a99742d7e97c5a287bf23dfe4c5ac13e74327085efa00786a6c1c0b0d0a6",
+      "python_rng_sha256": "d7d8d6cbec1036b4e98bfaeba9d8f19cbe94622d98c17adf07c60749423ab3fd"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Set the dark gray wireless mouse onto the displaystand with angled sides using the right arm.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "3ce37b97fcc118f3f32b6c563c9d0b7f907e7e4a7be8a9ef078051dec1e6c3d5",
+      "python_rng_sha256": "689dc53074e46038a81c27d7e0638303586641f0518c716bf34734f6a09f0902"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Use the left arm to place the pink toycar with white bumper on the black frame displaystand with open sides.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "fd8ea66d704b32ed80e7da5ffa5db2c7fa1d44d86aa3fac1280440b294f5cb47",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Grab the remotecontrol with rounded edges, then place it on the displaystand with hollow center",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "77658f92cd1b236f3c15f2aefb40e221f04b50d7438156130644d1ce67bd6737",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Use the right arm to place the palm-sized bell on the medium brown displaystand with slot.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "8165a1b9ca815347c8ceaa920b59d87d94c1187ae23e340955772a0ca14fb650",
+      "python_rng_sha256": "94e025a9d509238414d6ab261af8b90373c2701523b117c89bd60f4184a670a5"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Use the left arm to place the wireless mouse with left and right buttons on the medium displaystand with smooth finish.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "9b349078cff72d0121c4c6f41de7dc850e31a65928e13dcd39c463e72e7e26b8",
+      "python_rng_sha256": "cf34c18d25ec82f0843a9727b8e5aa34b390aed6c5f68815abe06c592b0aa691"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Set the bell with raised round top onto the hollow rectangular black displaystand using the right arm.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "df3116cb7f76b823734a478dcf2e55ea0bac5bbdf5900093a7609a2ff205c080",
+      "python_rng_sha256": "dce8651a6a5be4154b077cd09fbf514accf11da7f4616defae926845d1f52d19"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Set the rectangular remotecontrol onto the medium displaystand with smooth finish using the right arm.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "c7efa9d978a95cc06275a5cdb0ff60e0ee0204ff9cca1cf17c819bfec752f92e",
+      "python_rng_sha256": "9f39b7050ccac6c7d41740ef6b6f5a5fcafe52a4d317d20ba95521e9b8ae64e4"
+    }
+  ]
+}

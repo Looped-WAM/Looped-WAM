@@ -1,0 +1,28 @@
+{
+  "model": "LoopWAM",
+  "loops": 4,
+  "checkpoint_step": 21370,
+  "checkpoint": "libero_plus_epoch010_step0021370.pt",
+  "total_expected": 10030,
+  "policy_seed": 42,
+  "environment_seed": 10000,
+  "settle_steps": 10,
+  "nfe": 10,
+  "replan_steps": 10,
+  "action_horizon": 32,
+  "max_env_steps": {
+    "libero_spatial": 220,
+    "libero_object": 280,
+    "libero_goal": 300,
+    "libero_10": 520
+  },
+  "workers": 8,
+  "replicas_per_gpu": 2,
+  "reference_video_reuse": true,
+  "precision": "bf16",
+  "run_name": "loop4_plus_officialsteps_20261114",
+  "evaluator_revision": "4976dc30028e805ff8094b55501d532c48fec182",
+  "protocol_note": "Official LIBERO horizons 220/280/300/520 and 10 settling steps (user request 2026-11-14); implemented as source-level wrapper in worker.py; benchmark files untouched",
+  "index_start": 0,
+  "index_end": 3344
+}

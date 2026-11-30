@@ -1,0 +1,55 @@
+# Paths are resolved from the working directory. Flags override these settings.
+robotwin:
+  stage1:
+    pre_loop_layers: 5
+    in_loop_layers: 5
+    post_loop_layers: 5
+    teacher: models/Wan2.2-TI2V-5B
+    samples: data/robotwin/lerobot
+    wan_root: models/Wan2.2-TI2V-5B
+    output_dir: runs/robotwin/stage1
+    steps: 80000
+    temperature: 1.0
+  stage2:
+    pre_loop_layers: 5
+    in_loop_layers: 5
+    post_loop_layers: 5
+    video_backbone: runs/robotwin/stage1/video-backbone-step00080000.pt
+    samples: data/robotwin/lerobot
+    wan_root: models/Wan2.2-TI2V-5B
+    # Use the same stats for this stage and inference. Null reads dataset metadata.
+    dataset_stats: src/looped_wam/resources/robotwin_dataset_stats.json
+    output_dir: runs/robotwin/stage2
+    epochs: 5
+  inference:
+    checkpoint: models/robotwin-policy.pt
+    wan_root: models/Wan2.2-TI2V-5B
+    tokenizer: models/umt5-xxl
+    loops: 4
+    nfe: 10
+libero:
+  stage1:
+    pre_loop_layers: 5
+    in_loop_layers: 5
+    post_loop_layers: 5
+    teacher: models/Wan2.2-TI2V-5B
+    samples: data/libero/lerobot
+    wan_root: models/Wan2.2-TI2V-5B
+    output_dir: runs/libero/stage1
+    steps: 80000
+    temperature: 1.0
+  stage2:
+    pre_loop_layers: 5
+    in_loop_layers: 5
+    post_loop_layers: 5
+    video_backbone: runs/libero/stage1/video-backbone-step00080000.pt
+    samples: data/libero/lerobot
+    wan_root: models/Wan2.2-TI2V-5B
+    dataset_stats: assets/libero_inference_assets/source_metadata/libero_normalization_stats.npy
+    output_dir: runs/libero/stage2
+    epochs: 5
+  inference:
+    checkpoint: models/libero-policy.pt
+    cache_root: assets/libero_inference_assets
+    loops: 4
+    nfe: 10

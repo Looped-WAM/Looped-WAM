@@ -1,0 +1,805 @@
+{
+  "task": "lift_pot",
+  "episodes": [
+    {
+      "scene_seed": 4300008,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "b8a4527b418a7b040336135154defd1e086a7935eef596cbf286d7a2b543f547",
+      "python_rng_sha256": "95cac360a045feb25ea50a2cf46a1ac039e927968b063fcba1b023b434928794"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "72771a00bc5143ff01278285be0d0615e2e4975adc516a602dc88d1ffeac6830",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "ab0a3457da2be33c0ac0390dd19893b52db6da89ef94e192c41af615ba5b5fda",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Lift the dark gray cooking kitchenpot upward using arms.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "dc71ff0e1f4cee9736c7d622cc4ee43e37f632651c7b0c40778ac79d272740f0",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Hold the kitchenpot with two side handles firmly and lift it",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "7754a4f1bc13d9bbd812544744b5eb3213eec62fafd5ff5acf29a24cbb5fa4be",
+      "python_rng_sha256": "e9ad73a479e44f8fa16ce2a1c7485fe826dcd4b6bc0ed415c1256322b2f50462"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "bc9c51cd4b925f18aed8015419c3491670b3ad59c77c49309d37e484d77bbdc4",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "c0ac4445e2567a3cc1cb623c768d9b1ebd0b9d0a89c548354b7ced5f006cc54e",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Use both arms to lift the kitchenpot with two side handles",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "f2dc71e02eac87475583fd9aea1d958552e9bfe825884e3c3d699c94116a85eb",
+      "python_rng_sha256": "b6e3f9ef812f74fcd3f01ebca252ff8f294c21aafc8006e4c402dfaae4734e57"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "fb66db1eb1b2ad5d9ce70036fcc939718f974447316914f42c330556e1e547a8",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Lift the kitchenpot with two side handles upward using arms.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "dbdcd896f76e42af92e587eb4abe5a188610e99be35aacb38bf6c25a2ee1b5a3",
+      "python_rng_sha256": "aedd980cccaf31f67b22e13d098dfdb9de9a2bf980d722f36886e5893b1a93e5"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "2bd7760daec35e2d3e4f694fe03daf4e8ad781ff92e54e7550b3fb275205b93f",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Lift the gray kitchenpot with rounded edges upward using arms.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "ac8ec7940d01b94862ce9e39b93648cde2f241928d87a7842e3e3d143b3ddecc",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "74627d38f442987500110de4f3f6ae610bfbbe26a5e761c58fddd2d5085e000e",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "80472c1e1c77a366fe6b02401d0ea07b523741083abed8a6200ae25e2421d80c",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Grab the gray kitchenpot with rounded edges with both arms.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "cc2eea44fae89a97e4f0d144811d4ea0cf5e5abe2011bf48e0dcdb6795c17fea",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Lift the kitchenpot with two side handles using both arms",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "c766daa0f8ff7bdd7b9ea545533ed3faf346fce5594c4937ea2bd71ed556b0aa",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "a4fc10923d3689be4a79e75b5a9e6ed5456f974e8e14e447b275e711df68529a",
+      "python_rng_sha256": "90e81d73b2a220a2a7ca7463b5647e785ab4d2a7882315b7591fb9ff854ac84e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Lift the kitchenpot with two side handles using both arms",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "de96cfa629b92c2d76fd305de89989a339c8534592b8315552b41e616add46ba",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Hold the gray kitchenpot with rounded edges firmly and lift it",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "b43d4e61c2594b90ad0ad3c4c672ca7e9633ca9d447d0302441344594d63d8f4",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "594b18281e8b8f151caf39adcd3ec9c679f9405eb57394b9b2f4ebbf3335220f",
+      "python_rng_sha256": "93453c31bdced51d85ddc8f38f8cb4cb68d7740fae11a6f68a4ccdd94f3dfad1"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "ebab1634fb24a8a15334b0d9e9f392c8125ab8cd0d31487c9ca0e39a32690c81",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the gray kitchenpot with rounded edges with both arms.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "02135d137456415b7d6f878346b5c639ea62cac4983824b360b5428f904aa207",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "2a25ad63233cb3e0597eeeebfe77f82d2a6b6c4483d768ddb43c62b0fe3943c9",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "37ba765d03cfcb0044f9875b49f76815af15e9c2db45b2e94e6fb3af845cc7fe",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Lift the kitchenpot with two side handles using both arms",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "e2b7cfce91e599c85d11026ca807b1c4bd82b0369d99c4122746a5710130cdce",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Together lift the dark gray cooking kitchenpot up",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "12993f5c2e5a6398c17d903b278740f6bd652d6232b864ca967a0be5b6b4c50e",
+      "python_rng_sha256": "7662161755f6e355fd784a288bdce1a024890fc3c434e3d95672e5895eacbaad"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Hold the gray kitchenpot with rounded edges firmly and lift it",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "ef348fab450ff9c856636a557245465dfaf8be88073ac89846c158b42bb1463e",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "e2372a48290d0049dbcc8c0cb471c2f249238caea2b0ab7cdd53ea338e54f3e7",
+      "python_rng_sha256": "fc635adb1232fe7c812549423af66b7243c5cc948a6c08f9c52791e86adecdc0"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "7fad4f85732a0c84a4d9b723a5d9177076a88ca47e29b4869d0655c62c3fb0f9",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Grab the dark gray cooking kitchenpot with both arms.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "3206baaa332ce3fc7ddbc51d4d7dd8149644cafbe0619430d0165c15c0978999",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "54233bbbea5fce117ddec9e6ccdeef38c6b6c6e7db55c129fcba50e10930856f",
+      "python_rng_sha256": "8c19465fe00985d649d070e27b15da480d178e6fe0b771c0fcf706e313971396"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Lift the kitchenpot with two side handles using both arms",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "5fac92ff555f5ddfd224181a614ee9b8c50128d3cc2f9efc6d2c3564fdfd7b1a",
+      "python_rng_sha256": "458d0e567e64b0df97562514d5ab8f21527825b973fe837244a3f84103bfb939"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "8dc634d9724a31d12cc35bb001ea34684559dc9e69e49632bdb9829cb50a0bb6",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "991d096b7a68281c199e8991c6c79cee100f326d93b6e4dadf1c2578141ad8df",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Use both arms for the dark gray cooking kitchenpot",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "481b4b6fead297803b23e4725d3cb5dd590c8553d7c0272bb3e9e50830a4599e",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "667d385f124a442bbccd59a09966ac7271bd971f114b48cf8705f7b9b43c4d68",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "c3c970827877bc61683634393e98deaf4733fe2e55e4effd4d2f6c09917945ad",
+      "python_rng_sha256": "6572acf82782257dc6a0d975acabf1301edb168107a3f36b619a84f5946103bf"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "6361f0673d2e08faae07b49f0ddd526bed55dd3cb691679e5c1a83a2489dffcb",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "9785d501a807536cb35f0543939c80f9889a6c3c9f89994c29eb954287eee30f",
+      "python_rng_sha256": "057f8bbe35d49c2357fce7b635cf713fcc5899af4a80875f63bc99a50e04fa5f"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "211fbafc5148ddc9d77a2b13738d937301e8720154ef82d29a1c2f4bd8544106",
+      "python_rng_sha256": "8e6c04b8bac5acc1f6f5656bff721649854e64480b8d8a0acb8f82d2293addb1"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "0880f709c1900b14b55e282a06d149766b1656ab8225ad5d4d556bbffb382641",
+      "python_rng_sha256": "b97835f964eddba47caf3d6c14ad383d788bf5c6867cbdf8cd7749870acc0710"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Lift the kitchenpot with two side handles using both arms",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "d2428b32e4b9fc2f7bffdbaa7a1d8d041bbce63a9b5d8668caac03d51902b4ba",
+      "python_rng_sha256": "4e7a970413cecc1046d625d3e59be9db7d14574835261a8c110d35d7999661ea"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "778b63d34a4ba063e792718c91de734ece6281fded4eaccb33a249fa6176acda",
+      "python_rng_sha256": "9f4472316f3e3887c203a65b18c966b23928452441047b30132caf552c20ca89"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "fd7472ce632f4aeef8660d4845a80c8379f6e9e820be640ef9fc46887c05b537",
+      "python_rng_sha256": "8e1f05e52a40760cb14f555ce4afa6915e1b5550f56419fc94d527eca34b27aa"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Lift the kitchenpot with two side handles with both arms",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "240baaf718309631c4686db494db67e5e89a5cfc1a559623422c62a37aee355c",
+      "python_rng_sha256": "bc97c4510e2b7940216364cc335dc99f25e015149054759ebee321d5d0732908"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "410c0d7afafe042e2510eee4dfb3a1e473c430f8d24b6704e1d61b5ace1a54b9",
+      "python_rng_sha256": "eabf3594b6c74dae5fe6c64d35660ea8c4f1d6c1e8799c0fa5e5f2a12c7d00d4"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "1bb0952812be95ac43a00db4da8eb3dd7666cf76b75a0fc8789c7ab6971711eb",
+      "python_rng_sha256": "d2ab8b3465d077be94af272ecf91eac711b806320c2ce416402b5e6cc5a64fa8"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Use both arms for the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "8fcae34f2e18927202286448b53d1105cb0a85d2902fb521ca955d503158e2de",
+      "python_rng_sha256": "f5720b38631a62d8c2ac212a3bf0fff3d3278e136d00ffd02af80f91a02031fb"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "5610c9afb1b119189aa9aa413c96a0ee96bb1c07186ec2c3f9c0c3a10ed14617",
+      "python_rng_sha256": "2a14caf6b2a252d1d59b3cb32b1294b8134f6380a8fea0602d2fdf6d9399361e"
+    },
+    {
+      "scene_seed": 4300142,
+      "instruction": "Use both arms for the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "a3871e9431e5dc3cf8a5b53aa3d66e4040a9c3e0a801d9b0e3d5fb888e4b13dc",
+      "cuda_rng_sha256": "70d8315a7d4eaa2da4328d4fcc5663cf16498ec0c12d529547655e87332d23a3",
+      "numpy_rng_sha256": "de2c35ed163f7487247a69de6a8d1b3a0e5a3db877bec72739e8fb5b9c9abf6a",
+      "python_rng_sha256": "e2628712010ef260d5248d6035b1f40471f146da85285c12d26b130cb2792c63"
+    },
+    {
+      "scene_seed": 4300146,
+      "instruction": "Lift the kitchenpot with two side handles with both arms",
+      "torch_rng_sha256": "9029b573f59fdb7bb0eff3637836e57d82ab7671961ada6c575e51fa25e5343b",
+      "cuda_rng_sha256": "5e74c832057e7098935f77d59092c9bd50ac28e13615f0e0b81a08c4b650b6de",
+      "numpy_rng_sha256": "30e1de3cbda41ba65e30c72521451934f7e4f87c7dc7f3d0d65882e3855eb9b7",
+      "python_rng_sha256": "2d32a3c2d8b26e3f05e1c13adf2a55dfd2a5a857111a089fdde0c5f675bf569c"
+    },
+    {
+      "scene_seed": 4300155,
+      "instruction": "Lift the gray kitchenpot with rounded edges upward using arms.",
+      "torch_rng_sha256": "9b9465f4f93b24f368d9bf3b5d92bffa1b1513ee72450ecfa5eba0a301f1b807",
+      "cuda_rng_sha256": "fdc8cfa3fae7379e21217997b236989c61239b9b411461597bf94ef9b8a3afb0",
+      "numpy_rng_sha256": "bca9328b1bea997d9a61d43cca0632f0b81e92a42ccd4b1e374077227a0f9cc9",
+      "python_rng_sha256": "fbd5611c649b4e72f065d845f6a80befbe326a459e540b160ced6c64636ef90f"
+    },
+    {
+      "scene_seed": 4300157,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "56f4d05a99060955f891b3db3cbae774c64f9d9f399b60e863ea1c5f56c9fd29",
+      "cuda_rng_sha256": "346a34a0e11d40c3862a23ccd96529ec10c0faf1b88bbf96ed858b2891af3d9f",
+      "numpy_rng_sha256": "77159b2779a17370a3b932d9da0aa1f377bd47175a8aae029271d7d208419401",
+      "python_rng_sha256": "0aabeca92597ce5a9e3e556223ed0961b6a877b568a884c0715108699383b80c"
+    },
+    {
+      "scene_seed": 4300160,
+      "instruction": "Together lift the kitchenpot with two side handles up",
+      "torch_rng_sha256": "476d10bdd9c02eab677006ba7af05b7cb0ec76ea926a44c9d0b77993995ec73d",
+      "cuda_rng_sha256": "2110a79bca68dbd5ede5ac228bdbd7df453adff81619b022bdd8a3fa4fa7ee71",
+      "numpy_rng_sha256": "178b1447ef95afdb8c537421ffe6176f370e57678a132be41e3264cfc42857a6",
+      "python_rng_sha256": "f78cce1be75408e130dafec40eb671e011e88b0158a1310bf7538b57071fb1a6"
+    },
+    {
+      "scene_seed": 4300163,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "88581f8208e973468a22a4312f10958c3de591b5e662b53cabeaa7cf4c15eaf5",
+      "cuda_rng_sha256": "34737737137a6a891641881b189f41ae53d56005dea700ca70b5ea60ba2ba010",
+      "numpy_rng_sha256": "c0633e810c4405e51ba147f9c1c9024eda2618b90506c0d17c985e1445bfc81b",
+      "python_rng_sha256": "940fd104425c387727ef9366f40f37184b517658d379347692ee56ac966a8aac"
+    },
+    {
+      "scene_seed": 4300171,
+      "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+      "torch_rng_sha256": "c7ab150e1df58ef519aa832d88d1bae9a4f413a8e81dc17e61caf4f0fd912ff7",
+      "cuda_rng_sha256": "4096465a0d9526b1b4637fa4594f0103c63d1657bc43ea4c660efff52a53c85a",
+      "numpy_rng_sha256": "2179fedbfafd259f20ebf76fa954d758b07f928b569145d52b1f21c677699ae8",
+      "python_rng_sha256": "54e663b5ef957fe7383e19f5f5e0b05a1cf49c05f1c5edb7805d6b34b13a213b"
+    },
+    {
+      "scene_seed": 4300174,
+      "instruction": "Use both arms for the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "ace5602c8194ac4b54d27f1b1a97d6951f27c599a63c56efcb17ee1aeb38d1b2",
+      "cuda_rng_sha256": "9e98529db88fdbbc07c828b32f0678b24b90514557d1634e9e13bbc3305ce880",
+      "numpy_rng_sha256": "61799b6b5da4b30677f27fd23b47b4cc78d621e9bdfef652510d8cf120c34528",
+      "python_rng_sha256": "787948035f56cd8461d0864ceda6be7fcf0816ea63ac1a76ed64cf923dacf633"
+    },
+    {
+      "scene_seed": 4300175,
+      "instruction": "Use both arms to lift the dark gray cooking kitchenpot",
+      "torch_rng_sha256": "fa636e5b5b9ee5e36e10dead26434a3ceb2e461e331a81afa24b1a759d2b50ea",
+      "cuda_rng_sha256": "8cf057cae70ed9b15a810c871fb4933ed2990ccee1d0aee80de13f6881d32226",
+      "numpy_rng_sha256": "8004757ac5f47938ba4938079a98c6e7d65756daa35fa5605f8e94f4c95eae67",
+      "python_rng_sha256": "877dfc04ad3cb390f32eb7ef73aa0ab9a3ce0422faa43d553683efa3a67f0d7f"
+    },
+    {
+      "scene_seed": 4300177,
+      "instruction": "Hold the dark gray cooking kitchenpot firmly and lift it",
+      "torch_rng_sha256": "1bf69713ea38bccd8847e5d921e3cd2eadbd2a04fd90482b65017674beba9603",
+      "cuda_rng_sha256": "6dca0f3182623ad4c81ef93427814e59cc31d9b920207e2fc288cf4e4a34b1b0",
+      "numpy_rng_sha256": "a531a6440f4b9e87a1366a30feec3b5496f73e360615a8a58a947456a5c921c3",
+      "python_rng_sha256": "8455525124abc6123b8376fe62ae66da070c36733fbbcd46d33347fa8e1834a8"
+    },
+    {
+      "scene_seed": 4300178,
+      "instruction": "Together lift the dark gray cooking kitchenpot up",
+      "torch_rng_sha256": "d6260850b6db10316f6ddec1ea0fff5cb8923f9ea0147205c07ad483395bb514",
+      "cuda_rng_sha256": "05e7cd0da4138ef901d7b9c910c037abc8c331ec5a35e3b5a9fefadfa6381053",
+      "numpy_rng_sha256": "67c9c5e7691b2ee1e1d31af0b71bf8f015f7db8bbfae0960cf34d20ceaf0c74b",
+      "python_rng_sha256": "07dfc91b22e05911fd8e17617d7cced64b8cc62a64ae4126d19f18d8995eb377"
+    },
+    {
+      "scene_seed": 4300182,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "707349253bfd1ae3169941e299508f1802be9716731242fab76be53668c96367",
+      "cuda_rng_sha256": "d1f362b9917555466ddb7810f11e4820f30e3f8d73335c3c10e367bc2a4065af",
+      "numpy_rng_sha256": "a5060933ee7d83438583c91bfe4f643134b945f3c9a5c5e09b4d2b945ecfdaf7",
+      "python_rng_sha256": "ddc2af9c6ea8e0098497a2c5419f334babd54e6ddb5706bda1252009b02ed191"
+    },
+    {
+      "scene_seed": 4300191,
+      "instruction": "Lift the kitchenpot with two side handles with both arms",
+      "torch_rng_sha256": "c52e92c304eea99560744b5da6968464747d3e468030104551a321901d413cc6",
+      "cuda_rng_sha256": "c958d7a1605a730408654be44d5f2176a98d733a11da5fe90820d92328c9348c",
+      "numpy_rng_sha256": "fc1612f7b26b02f4a51fdadf721b926ac00109316b81292c70d2c27915a46bac",
+      "python_rng_sha256": "c39fe6b1c7a2a46b4600bfdde922756bcca37411046d857b4d54fb328ccfc4e5"
+    },
+    {
+      "scene_seed": 4300194,
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "7f8f61f1f7482f47cb67551c01177b455ff6995fa28a4fadb5ed353670bcaba0",
+      "cuda_rng_sha256": "9d96e4898b1d36f382636170f4f6e3188ff0348eafb722920b0b0a3c8e295592",
+      "numpy_rng_sha256": "b0978ebfde0c5fb47d4b56106c0292aed579416b628e9969abfdce9a716cf16f",
+      "python_rng_sha256": "ffce95f2982ba5d4005a9c123dabbc40a30b781fb1b16a34c4299a1f4de1420f"
+    },
+    {
+      "scene_seed": 4300195,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "c3d2b7ec243cdace735b98f3ac829a6812eabc090e558ff56502a2a2720de016",
+      "cuda_rng_sha256": "b3fcb2eda967e19f6dff169ae5cb7f5cbfcf61d126f7591aeb667adb2efbd15b",
+      "numpy_rng_sha256": "1747d22dc75f27bb072a43b7c35c471fbd3a131824cdb1261e8cd039134ddd33",
+      "python_rng_sha256": "9b88ea54416d6e14fa255cf92da1247ece1052a17d8c8f10a64797e07b63ffa9"
+    },
+    {
+      "scene_seed": 4300196,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "4e81b6dc37f18c1ee84cb59e845edada9f0a7c55a144c4ffe4262cd7c8fda180",
+      "cuda_rng_sha256": "9248938c1b05383477e21c45b5d27bd18b11ff133711d5b251563ce738ab8ac6",
+      "numpy_rng_sha256": "366003e74f820afde4b37f15bb4db77c22b63900b051a95b85c435524d3681c6",
+      "python_rng_sha256": "00019b4249b2a01f1ad713462b5986177406087393e6ded5575f4d0d896bd84a"
+    },
+    {
+      "scene_seed": 4300197,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "e110b4fc738a82036bfad67de0aacf83bbc55d2726a45eaca1f7f6a2da4ee414",
+      "cuda_rng_sha256": "9bc8f99fc5b0fdea76ad15a24ad342294eaf1578e68a68dbe86dd862e3da3f64",
+      "numpy_rng_sha256": "e2edee9362e3276d795b9d098056b227a6c4ad01e7df62c62727d1d22a0a1aca",
+      "python_rng_sha256": "4fc2caeadad139f4b54b9c340bb21201eba0aa20294dd2b1f9c5009169bff688"
+    },
+    {
+      "scene_seed": 4300198,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "e9935d4c156fae703fa759538480358f33f623569dad36a00e6f33ecac25f7b2",
+      "cuda_rng_sha256": "68e2960facea6e4dd78eaf4551bf0bd99b15fcc5474518cc34332228bb715a0d",
+      "numpy_rng_sha256": "7f6883b0894d42212beb933d224a78bf1254d67dfd1814185102108a7ad90af7",
+      "python_rng_sha256": "68bab810da1bacf5a63be25318dfbacc667f508e27ccfd0823309074c944cbc1"
+    },
+    {
+      "scene_seed": 4300208,
+      "instruction": "Use both arms for the dark gray cooking kitchenpot",
+      "torch_rng_sha256": "56659b3d435ace85fd17a6aa556ba78316431b15410cc587ccea6551ef4ad179",
+      "cuda_rng_sha256": "380c5433874ed5c866a547497ed5063b087dfc04bb06966c09b716c8c5e7ea69",
+      "numpy_rng_sha256": "c561dc4e8f90de2a0774c000e2409e2aa279895b2acded19eb9b9894483a0913",
+      "python_rng_sha256": "4629c5b262a170658821246f404c59ed0e6179280d11926680b5dfdc91d7456c"
+    },
+    {
+      "scene_seed": 4300210,
+      "instruction": "Use both arms for the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "e5dd22c5e9b473a2279e7cb5502cb56e52549d9b268f32ea80527d42891c662b",
+      "cuda_rng_sha256": "4958baaea192edd0c79f1b6b485f4b961dbc1cb25a82b63eefa01bc665c81359",
+      "numpy_rng_sha256": "5a39763087ccf879df5ec119ca8c980b5b1907eebdb871d0724131b6c20c20ee",
+      "python_rng_sha256": "763f90d5fc6c94b4abd1684ce871985f47c1e668b9d49798acf32a97a67720c7"
+    },
+    {
+      "scene_seed": 4300219,
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "torch_rng_sha256": "23ad384b5415f860dcc810dc165f5f96c4c3bae537f164c57359c61eb1e3db6e",
+      "cuda_rng_sha256": "f62dc6dafcb445741783a6f698c5f6bee97a744eeb0cdad6e51e2f1c998c9aa6",
+      "numpy_rng_sha256": "d2b715c40802ccc915bbac63c841ae8967d6883841b452b76d697aed981c87df",
+      "python_rng_sha256": "3c51ca1150f347a973eefd5aa5c7af4d0b6d59a8cf7fa07730f5f64d9e5c56a0"
+    },
+    {
+      "scene_seed": 4300220,
+      "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+      "torch_rng_sha256": "4fcfe800686dfe0deaed8c85dd48b5fcde63d760bba8712518040f7e59f80887",
+      "cuda_rng_sha256": "78126372301d51a37e33561c698822fe8d8a8b59b2edfd7e6256d88435d418f8",
+      "numpy_rng_sha256": "4ca4ec94fa56590e14b3fed55df13cc45bb7c7c7932381be5c4eac8ba89f337a",
+      "python_rng_sha256": "49fa94c9c836763e9988f0117eedef9a4307b577171bed5af08beb7a035ba478"
+    },
+    {
+      "scene_seed": 4300235,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "417681d60b1ab28c65e7a89ef7383393abf176352bd295c220d962bc92754628",
+      "cuda_rng_sha256": "af91c835196c4f246a34d95ed30b4489f373ae980d3af2ddb35cb78cf49d160b",
+      "numpy_rng_sha256": "5a9449533f1ff018fa008a5b6973fdb2509f135538615aed400c5ec91f5344b8",
+      "python_rng_sha256": "043daa816903a982caa2f314135df4961999a6e19276ac17a47f732948338c54"
+    },
+    {
+      "scene_seed": 4300239,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "fa9dff95866e086cbc4259a3b2a5c543225fd1fe84f0704d8d50e9f08ba69ee0",
+      "cuda_rng_sha256": "4a0a6a0e249a242ba65dfaafe13222b009948df5594f2577e8c99d8c544ea7d0",
+      "numpy_rng_sha256": "3958d02119aedf227bf7cafc79c5bdb46b43bc4702ec150e1d4e6ee4b5b155bf",
+      "python_rng_sha256": "8905ebcc58c72246c765a5b39516049b46ec340de0b444e0ef91ea2edde68e03"
+    },
+    {
+      "scene_seed": 4300242,
+      "instruction": "Together lift the dark gray cooking kitchenpot up",
+      "torch_rng_sha256": "77419dc0dc1f05f1a3bbf7935b87380a94d575006a4b87ee0cc40c9666d4dc45",
+      "cuda_rng_sha256": "cf6fe11d2caac24d069e9f238a63865257007ca29df2fc4d0c84ac9c604b14b3",
+      "numpy_rng_sha256": "8c69f5947f5918d50711b9910dc989f4ac9a4fdee098c2bb016dce7053a0d8b7",
+      "python_rng_sha256": "84d72260c5818bf10b789ce4f0fce93775fdd87d16f73d2370308cfd8280bebb"
+    },
+    {
+      "scene_seed": 4300243,
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "2cd66754469811c49c337b1ee48cc4cd823f44aae2f3d87bcf2fd93af03c3417",
+      "cuda_rng_sha256": "5b04244aa08d1d0b8a4db49723f43a54047d89551f728700f1d9d547287719cf",
+      "numpy_rng_sha256": "6927934198662aab673b63998e32d1cbfcc405f134a29a5257d32709d5b9f8bc",
+      "python_rng_sha256": "c5fe8e07188d50ad19de3f55ac88639943dcc1ac524462b5db8ed3fe1baa8146"
+    },
+    {
+      "scene_seed": 4300244,
+      "instruction": "Use both arms for the dark gray cooking kitchenpot",
+      "torch_rng_sha256": "bc49c4afe582bcd642b9afc451a7d372d15e1f03e5168a1a51153b9938020b45",
+      "cuda_rng_sha256": "ae49d922d86748fdb87407bfb2d313850384cbf7a9b4883b2f45c1a56900f1ae",
+      "numpy_rng_sha256": "7d3c7bf6406b691b198f779cc6b3c3a718c8a5f62e77ff6dbf22ca4d1382c28c",
+      "python_rng_sha256": "720049d340df1667cdebed97d7d77a64e4e1fea4c9e53c3b0da75e232e5c6773"
+    },
+    {
+      "scene_seed": 4300245,
+      "instruction": "Hold the kitchenpot with two side handles firmly and lift it",
+      "torch_rng_sha256": "d45951056351cc0fd5174fbbe996d7ff3dda8052033d49cd5ad0e9d41813ddcd",
+      "cuda_rng_sha256": "4575d7dc718fd8bfe1b148daba1569efb274fbe02486f469e13a170a8c08dfa7",
+      "numpy_rng_sha256": "61ce03b2c0561e13419f5a959a41c84fef53bfef3282cd1062c2cd67b7d0a81a",
+      "python_rng_sha256": "5ee5566bbf40789c777b78646b1ba601179a7476ec5cb1a458f7ea0a9b2a580c"
+    },
+    {
+      "scene_seed": 4300246,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "90471e62f20d14c2b6496be464be710597b148ae8ddcbbdc0b73d975763a63c8",
+      "cuda_rng_sha256": "1b6ea74366e4b616b19bcbbbd1f745f2ac750b7261fc67d61d1bd7e6c4bef102",
+      "numpy_rng_sha256": "1e44f5d8a02f19f8b379fe825a066a8e37eefc2d46f22011780bf2ee125baf05",
+      "python_rng_sha256": "5f25dc2532404d7a719ec1719d181829154797c9a3157b4eb5c2896c22c9e25f"
+    },
+    {
+      "scene_seed": 4300247,
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "86a91911550a245f087c871c640cfb4c71e2f22563ff9d2358115d15cb17cda8",
+      "cuda_rng_sha256": "090f7a0fdd70a95557601feef2ceb8ef589fd980e9862fd0d0a0456db0bac046",
+      "numpy_rng_sha256": "ff61a54a8daf837a3650a83a9901ad4be541624088ea74a6f00d547905aec294",
+      "python_rng_sha256": "72c7d75446f2d1aeb02b95728459d003379b24ef2d06bc8a724a99c129e181cd"
+    },
+    {
+      "scene_seed": 4300249,
+      "instruction": "Grab the dark gray cooking kitchenpot with both arms.",
+      "torch_rng_sha256": "c8b7382bf28c7bc88f1e36dd3c3b04fe1c41695a536d174a6fcf7547983b8033",
+      "cuda_rng_sha256": "17fe33b79da27ddb4f0498a9fdf1f509a8523b76edba1090309f153099f69402",
+      "numpy_rng_sha256": "eb3ee5d7fa8db13081fa67d0ff2923073abe99ba50b5b4eea8d2b02cc986fc6b",
+      "python_rng_sha256": "0d7ee5e7091b7fb562871b9a7af57a595e4ee77b4453d690fb2b37435e862ad5"
+    },
+    {
+      "scene_seed": 4300251,
+      "instruction": "Lift the kitchenpot with two side handles using both arms",
+      "torch_rng_sha256": "45311d55dde9cee07d39b4929f56c6eca39efb821548a44d12e0bcc9f2a28d88",
+      "cuda_rng_sha256": "ad5898a399171772c124c44969132c51bc03bf84f1fe27c0c581313553ca0d8e",
+      "numpy_rng_sha256": "9be5071711fb4087a596cc003f1139383e9b7f5f586d1c1a4f5f64a4facb7b55",
+      "python_rng_sha256": "018553d8961489458bd6bbf4bc5870e3080ec3fdc842bdfe6edabb2db2544421"
+    },
+    {
+      "scene_seed": 4300265,
+      "instruction": "Lift the dark gray cooking kitchenpot upward using arms.",
+      "torch_rng_sha256": "49cb37db5d191131b8f6e8469bfaa8037665ac49bf2406c989d0823e70b3fa9a",
+      "cuda_rng_sha256": "cd22f32e1d4e5bd8328c768fca1733b8f0ce3939a7093bce063bf44c3fcf2481",
+      "numpy_rng_sha256": "1f2e18307d58a370f9d0a2925de55ba83d7a9d221ea1da533bd16fdb010da7f2",
+      "python_rng_sha256": "789c6856b8b8ffe9232af59c69c242e9d9e73afed4a9d7c80e5e8882501b283f"
+    },
+    {
+      "scene_seed": 4300266,
+      "instruction": "Use both arms for the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "c0d90f0be6494da9f6744e1d268776041f1e12eb430fb30699b0d13afbd897d1",
+      "cuda_rng_sha256": "127e35df4c3375a6661247489636f938b0b8346ed71ccae8c69b7513ce857643",
+      "numpy_rng_sha256": "c431c764fcaa15c048a5aaf02f41405b8f25588f22e3a5cad5e08e3e086cd474",
+      "python_rng_sha256": "117a9fbc4c97f10f604ba4133ec77c5aa96b5e0c53eb7d37153dd6b2f20611ac"
+    },
+    {
+      "scene_seed": 4300271,
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "e4bebb2b192830859804097457811099691ac12ea4a6d9d40bd558792dfb9fd2",
+      "cuda_rng_sha256": "b06e3aa3718b49f9ca106176401d2d6070617b0cafd4cb41fa6bf3f4b35d02d3",
+      "numpy_rng_sha256": "690ebde12c531beb52ef4f8f74c158e8d85fe7129576630b07ffbd614f533c24",
+      "python_rng_sha256": "0020f82ffa05a353388b51ba7544d211203a79984704447d5159c3824d581658"
+    },
+    {
+      "scene_seed": 4300273,
+      "instruction": "Lift the dark gray cooking kitchenpot using both arms",
+      "torch_rng_sha256": "634fea0efe536d5d1781e27b607ad69c09258fbca266d85619574bf6a258a692",
+      "cuda_rng_sha256": "c05cec6dc3085f216524726586ddf65ca581e8def465820c13127161e6b0e8fc",
+      "numpy_rng_sha256": "e98d771248969c25695db5e6d3081ac5a7cf70ad28b155fb1f7ae4a5cf71491f",
+      "python_rng_sha256": "764876c3904522dfe8887822dc0567c952257e79c409cd21c44efd082ea10363"
+    },
+    {
+      "scene_seed": 4300275,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "44b7dd8e096fd87700f91fc9bf7fb17bf2773e9134934f8f764bb9a8053dc5a8",
+      "cuda_rng_sha256": "676f24ee946311b72b3a3588976edd2cc0f219d7438c3a972bd77a48a52d1269",
+      "numpy_rng_sha256": "91d6010788e161e85acebc410954688dc4d85df3bc5a45b4c976f55d00508fa9",
+      "python_rng_sha256": "08dad377a477056d6190e1764c59525a8265b67bc2f88d4818b191f1c6f04a03"
+    },
+    {
+      "scene_seed": 4300281,
+      "instruction": "Use both arms for the kitchenpot with two side handles",
+      "torch_rng_sha256": "64e5031164771500fdf932b9256b83046fa29dcd04f89b3e3f1f201188a86b1e",
+      "cuda_rng_sha256": "d91593f5c69986d12dc660f5767522013be854a19d2f2ab099c62c2e1e3d67c9",
+      "numpy_rng_sha256": "0b1ef74a9bdb617aa0d85d9fd35e043a830c9e464e360d6f200f639480674f4d",
+      "python_rng_sha256": "ecf4247c49624acf0933d9ddccc5abecefc6c37ee26e8b0c9485b83d35c6b4c3"
+    },
+    {
+      "scene_seed": 4300286,
+      "instruction": "Together lift the kitchenpot with two side handles up",
+      "torch_rng_sha256": "6853e19d2585d611a84f90a4bd88646824ed11a5b6a4840a6e4f6ba032ae162a",
+      "cuda_rng_sha256": "2c65c527075397fd83ac43bc70ab728693fda89498ff82ad1ff4983e18a7cc0e",
+      "numpy_rng_sha256": "0359ccfbb75a0c256a1d6e02f81aead58d45f1eb82800554da280b8cfb8ce584",
+      "python_rng_sha256": "7435d08b99fabbb958f2550ed36a29ae7fa5974abd4286826e1092d5212e0528"
+    },
+    {
+      "scene_seed": 4300288,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "3e5c0e0f582f61b280bcb4f76d954cc0af9d0445a5d2295943085da570e5dc3f",
+      "cuda_rng_sha256": "2a7cb20b2225f25618292870f69ff716d0e0fc05ac4d789ce14e71a5c9cb9929",
+      "numpy_rng_sha256": "6b813c8b0753b7a0dbe0dc1dd0d6b620545e7cc9d591c6c74cd78d435cce78ab",
+      "python_rng_sha256": "d4a7d716a8fc17e99d061844dbcf3bc55e8be7b4c736166acb6f8455d01fa5a0"
+    },
+    {
+      "scene_seed": 4300289,
+      "instruction": "Use both arms to lift the gray kitchenpot with rounded edges",
+      "torch_rng_sha256": "e56d886b94313856d2cc8398428db3c1f341b8bc19b428dc07e63398835b4061",
+      "cuda_rng_sha256": "995d95fbc417c41cae70a47af8a7db8f711a1d86051d9961df604629c8783870",
+      "numpy_rng_sha256": "04b374be3c75fa5ef8337ebbdedf9e7e274268752cdbbf1e1b10f909665bd762",
+      "python_rng_sha256": "a57e0bdc3f221b55160ee4ab891a5490e29f6067a70c1b922b1c0ca4d0a1d7e1"
+    },
+    {
+      "scene_seed": 4300290,
+      "instruction": "Use both arms to lift the dark gray cooking kitchenpot",
+      "torch_rng_sha256": "1ef8cff7c26840f84dabadf60f48a993c8c2f0a15c386c2503262814f10a251f",
+      "cuda_rng_sha256": "b478f89bcaee5cb08c1fbdbd69fbf6cb65078c53b2fcc477f20edb8b951c3f18",
+      "numpy_rng_sha256": "3841f5129f29a70ad1d95c2f8648126fcdd086eef6ed1087ed97c7fecffa5466",
+      "python_rng_sha256": "ce34cd93bc856373be54c59b1eeabf42c195943379e8b27694d63f37dfa5a6e7"
+    },
+    {
+      "scene_seed": 4300291,
+      "instruction": "Hold the kitchenpot with two side handles firmly and lift it",
+      "torch_rng_sha256": "3f2db63ef0caa53b14b09c65b1991d0fb7db8950d5e52984b2e3509c0e076c5a",
+      "cuda_rng_sha256": "b912817e22091bb6a2f88feff986dff24dde28b2deb64687d61b5056cb7ebd8f",
+      "numpy_rng_sha256": "2f3121d09d48464726016ccb78c334643de6dd5ae0c02ad6898d4f208aadb1e9",
+      "python_rng_sha256": "45c2bd40d740c6d2a581823383e6fee2e4ba0580c1ad49742f84e64ef24dba16"
+    },
+    {
+      "scene_seed": 4300293,
+      "instruction": "Together lift the gray kitchenpot with rounded edges up",
+      "torch_rng_sha256": "c54aa5098d21e7b02472f4728a73ff076bcefb9aff02c706134ed5380cb0fb1c",
+      "cuda_rng_sha256": "e046ae7853f3edeb66866f7bdbb8978f025851577216d9658adf2f049cc48762",
+      "numpy_rng_sha256": "c6529807f9e263533d91b868dc8408afe7ce3910104a3381bf79c54428cf96db",
+      "python_rng_sha256": "ec35580ac90e6fc50c26c851270bfde56ecd5c0fa960c03b19eae7fffff90f02"
+    },
+    {
+      "scene_seed": 4300296,
+      "instruction": "Use both arms for the dark gray cooking kitchenpot",
+      "torch_rng_sha256": "5a44049a88c2f0f2e74fe0aa7b50d945efd603b9fd1d103543602bb286b5c6df",
+      "cuda_rng_sha256": "460bacc99eb02f29cbc16da3ecd4aecea84930f382b057ae5d76402c350cab0f",
+      "numpy_rng_sha256": "f8988ad4c8cd83c05d7c6e883442965443e88f111a1879a513cadcd045b19257",
+      "python_rng_sha256": "9fb580544cbd99a5ed776f523ae528cb32571572db059d3025600f95ff550996"
+    },
+    {
+      "scene_seed": 4300298,
+      "instruction": "Lift the kitchenpot with two side handles with both arms",
+      "torch_rng_sha256": "8b2be7f5bccce0566e406956f1efb7f1931a7a80190f255666c9e4450f767bf6",
+      "cuda_rng_sha256": "445353982c17ee8b3e9cddc26b93b3975dc48ad8a0c41a16b20477091accc797",
+      "numpy_rng_sha256": "3922516920a51160c13da85ef8d20d901e8af254a61d093016d2c0a656ac6338",
+      "python_rng_sha256": "7e6d47895c8183db89f9b47b053a41093ade77d8f78c623f4f641954335b90fa"
+    },
+    {
+      "scene_seed": 4300300,
+      "instruction": "Lift the gray kitchenpot with rounded edges using both arms",
+      "torch_rng_sha256": "b6a205fb8a3d27cd725c8da3a0d4ffbce56565cc991adb22102528420bedfaa3",
+      "cuda_rng_sha256": "16ce44277b4d6e7eaa5b79e23c1fa0f2d9e35a109ed7dd9fe90847f1b4606a4e",
+      "numpy_rng_sha256": "f4b196ab17879e68f5beaff50fac327ca7ac5944d484f5f73f91015177ceb5b6",
+      "python_rng_sha256": "dc7163aa2a4e328f38e5485da5bcb7ba9a64acb58b0f0c64ef76ba28a5bcb567"
+    },
+    {
+      "scene_seed": 4300303,
+      "instruction": "Use both arms to lift the kitchenpot with two side handles",
+      "torch_rng_sha256": "c31029c65e18b560d9045f6526a72c741c122b4fc0b2c9a0fe711fa09b3511ee",
+      "cuda_rng_sha256": "fbf5596ae12e098afa783e9d386cf6bea66960bb04d8add776233b649054141a",
+      "numpy_rng_sha256": "0696e8a6c5ea25068252a63daff8d1798b904d8cc3ad05c4c6578f46db6c68ce",
+      "python_rng_sha256": "61b28bdb2bd2c51377ee30f37bf72f8a14fffa767a88ab64cba7368f6253402a"
+    },
+    {
+      "scene_seed": 4300307,
+      "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+      "torch_rng_sha256": "3f4e659917b80c1e9d6839462dadd863b0568780d1afdaa5d7a65313ebe55eef",
+      "cuda_rng_sha256": "ac7f0091a6ffa0a6e881652b44ab003496c35b20992d4d74811ed206ee7967b1",
+      "numpy_rng_sha256": "1db48ff3a491c8d7767a74bfa2d40b4b673157ba417904d10b90505a6708499e",
+      "python_rng_sha256": "8bb3b14ea2ba90ae947ad913baa79430f62c62d6a31578513c2ea2098fa7b60d"
+    },
+    {
+      "scene_seed": 4300309,
+      "instruction": "Grab the kitchenpot with two side handles with both arms.",
+      "torch_rng_sha256": "5b96ce02f8e9c4e76c472bdb368ab1c66794135b5c7c1287f46baf67b6240bdd",
+      "cuda_rng_sha256": "eb0498048b93d467decc20209da376b67ac427e478d107db90f8b00b0ed13d07",
+      "numpy_rng_sha256": "e0406645a07872f03478bccdad7df6aa96202c37238800e42f86f7993dabaf59",
+      "python_rng_sha256": "c98461c61f07ca2810376a65caabd34c6dfb939d53608fc73aad61e2003ec7c5"
+    },
+    {
+      "scene_seed": 4300310,
+      "instruction": "Use both arms to lift the kitchenpot with two side handles",
+      "torch_rng_sha256": "dd203614f0a68df77133783b153716678ff7460b6c723f104f790f850c02822d",
+      "cuda_rng_sha256": "7904566c145e936d32d1b120952d8da5ea5f16e5b1988fd15a7f478ce140d69f",
+      "numpy_rng_sha256": "1b33fa563ed4d090444fe14b67d47ba19db6c7f61781b70254fd80ee57db1e61",
+      "python_rng_sha256": "296d86030e5395538f74905ba2e8f45e00dda733133b5fe199d0eb7d7058335e"
+    }
+  ]
+}

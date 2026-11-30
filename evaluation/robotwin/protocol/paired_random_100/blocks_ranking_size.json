@@ -1,0 +1,805 @@
+{
+  "task": "blocks_ranking_size",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "56918c3430d0a2b6000fbceec87fdcd39448be100c3a2b61abaa97f2040034a8",
+      "python_rng_sha256": "ddb6e2e2a417e892939f169a57438f99cf1883203c8b1eef970c92b075259d99"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "0539e87f363863365d227b3e40c19020804251ed58cc5167c232c471c55fe719",
+      "python_rng_sha256": "ee377a2828e2efa949ee8c080f329c42d89aefdbcb7b19a6e9141124674bd112"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "2e594e1d4395da4cf2432beb6a92a694b84fe75f7096885b0b95fe776bd39aad",
+      "python_rng_sha256": "fa945814d9b4b8b93af2324c2edd1decb6d2436539faf76a0408e4f868582125"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "d0478a74060dc49cece8df6ac0644e9c8ebcfe5db367444bd36ff9f46d8e9aac",
+      "python_rng_sha256": "a481c644a182cddc744196e341c47f0657ee6c775fe384627241a2ac90f78365"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "77c16d88c68a40702b95b4c597b78d75c5eebc18c706084bd9c3b0f1484fa01e",
+      "python_rng_sha256": "0d83ba22945e028658431164145a41298f8664d7e643372c5c06ed3f46a0cfe8"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "d3a19b1c7ff7759e98d0ae47ca24fd6b4d37dfd58022510b153c96500fae1965",
+      "python_rng_sha256": "67651546289c743fd526c8e9bb452a017e16f064ee2ba030ff9dcf611e6b7245"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "cf131b7372b22801ab965c35371ce18ebff1cd2a70c0f8291568b01553ea757c",
+      "python_rng_sha256": "d95d8ea543011a5a7feebea3a7821ec8762d33a43a52aac08e488e80357b574b"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "b0cb6db7e5a6fd5c6be6638c99c6938d96b4b4591492657fd63c39ac3e05f669",
+      "python_rng_sha256": "0bf8add3f8957a10a840c4975f81ff4bdb8a3d9a71784b5a0f058704fa35366e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "f0585925efad0d21d7795e9ea65358015bb3229170fcc0fe566716be4ac7a013",
+      "python_rng_sha256": "64779faf28ea515f40c8a265e485ac9874040089046cd50f76b485b1062ba578"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "99308c51f90cdf533f10d4f1b5e9ec68616dba5a7e9540a9402190d6895aaf14",
+      "python_rng_sha256": "83fa9eca4bfa246c74b961facfb9b688ae37928ca678a1a0a14c0d82a818b91e"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "c35892190e906e375f1b83296159d9b4c1dbcea6744ede1c8833a199ee60e6fd",
+      "python_rng_sha256": "8e80629b95490a609547f4fd91d2a9617bca3577af879c04185e85c972e6fd19"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "90eaf5f9b94a22b4e924536e708b7a065dbbebc3a3110a7455013b8d1950da03",
+      "python_rng_sha256": "ee4d15d3f114e2413dda7c50eaadf56fa29790c7266562704277a79aa55414ab"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "02153b785bd82e9db9ab80823f4c42972b83ad4b87a446151172827579aa768a",
+      "python_rng_sha256": "c7f32289dada2d1335826cc7df281723105ce6e2ca6255f7874c9e37d8620447"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "a71d937f8fe2fae05cb8f4df577855c692a5efe92b6f4d61ebe817a7c6ec905a",
+      "python_rng_sha256": "bb96207856946407634555cf1f824f74cda24e9847048d4d43c541024c7e2639"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "14ec7e2740c447ab34906ea543aa42324a97b99f5a14942b9b1232e1a40f1218",
+      "python_rng_sha256": "bf1947e06e74040d3ae1babb0559fa330579b2252835cae3bc2d931b401406e0"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "ce71ebd99aee0de2ddddbe7f153fb446258a7a18ae90902a693bb4fa9694efbd",
+      "python_rng_sha256": "02d82c7d65210bf96abb2041a85dff04cd3d881d378e8058296f4e70523ffca2"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "205981ec9c452e2e5569999901c1151b2729ced778017a5cbbeae9019b384c42",
+      "python_rng_sha256": "2457bfc26e1badfffdb3d6640e70a78d0ed9c31123448bbcdbd3e0bd3b1c5339"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "ce6488ede7254c5c21107727819973c6867c305c98a8122f5fd0fd8c901be46e",
+      "python_rng_sha256": "c6befa6abda2b758eea65985bd135dba396678c111abdde7936abe68c8b3797d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "345a7a543b5dc3d4b43d041be959ce8787b35aae8c6894bc0d36d9f7b91f30b2",
+      "python_rng_sha256": "4069172b3bb8fd1a64ecac53907fb4b5314a75481fe9d8980540a45b8e8f1a7b"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "9a7df6b2664a9adedf25dd720b52a121bb2fe284caa36f18a6deb65751700b73",
+      "python_rng_sha256": "0084d79406b2cb76f107136a423053972fd6b170cfbb42b22d51632cc4f6362e"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "6545413c10dc8c204f9e9f40edd00f4324aeeb931b9ddad8e73a9cf64e9426df",
+      "python_rng_sha256": "d002928a1a40e62a3c192f251d6a51250f7573e526677c930734ce828820af96"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "9d13cabb22916dcb3d4f1af9d9d7c55f132055056e29df424f64598d45f9550b",
+      "python_rng_sha256": "3f80836af811ed459bf7be7f92e75fc39764ee3555a1f970092f0f0b09333827"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "7eaa5755049d70d48a0a4aedd56cadf223d76547524de45d42b5fdd25bd0da83",
+      "python_rng_sha256": "429707ad2989c3ce9e6efc9c894bd7c84541002af2e004c23c9d56641131f9b4"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "20ca190a9c1769a37da309f8dc2fa47ed0a61439759ef731729995a80ec7a992",
+      "python_rng_sha256": "396f200a3df1f675b8da1f3fb16e8da92131a76de67008d110007d3e119ad815"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "83b7bd99f0a21872417044fb361bae15a475d7c703fd0e3e42f3f52183fe7f21",
+      "python_rng_sha256": "e330f325c3173537e2c31c662a3fcf0d0c5199b3e180203c2d2581c6a4af2294"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "d5019864715ed3da169db1ca7cf974535f733a6ab4214edc61b0eea0e1018541",
+      "python_rng_sha256": "3278112dc3a226f5324d63cef8db106be6423342d0a8110a227e541b89705bd7"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "7cc6ba407e72c019205ba8d2b2f089041927ed13e0b19b57a7ec9133b14c4998",
+      "python_rng_sha256": "1df3fe14df9eaf8b65c9c62f22b7eb6f540e44dc05686b2e5bb4c4d193efb5a7"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "4a0c160ee54bc8cdbc3c3724cd4017563aa5d77047e56fb446cb0da4b9770133",
+      "python_rng_sha256": "0eed4a3a5be48aba38f5a315035497a14c5fcf0eb686af845afa8f535c82fb19"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "e6e79b4e86826737e267e670bcb3d8508e74d7306d35ea33dbb7f5b9d5d9fd33",
+      "python_rng_sha256": "df0ec897fec7c1ea51e10c7fcfff9ecb93992bf39181a50efff044944ff4c590"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "e579102500c399e02c465e44722cd204041f3ec74f35557689734d0150110ff4",
+      "python_rng_sha256": "529de9fd2eb11b3db2477fac5d316de4072fc530b4de609a181c5a44fc1cbf75"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "c451eab62a34e1fa9805dc0945758982b741e4a287550d6bfcec8bcf6f683edc",
+      "python_rng_sha256": "f4ae299ada76016626c9ef72afc8bc48e142b917f98aced00d57b5196bfabfb4"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "f562c08150956e1f3de74c3983e5a4a4d209f8ca91b2884cd34df12f9bcdb33e",
+      "python_rng_sha256": "9b1366e2e6748bfb845230cd7f1a4aaa6b11251545eda49c7d25b1177087db41"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "2bfe1235516da714ed7c5969d44cb2e0c5b1b2ac986f67347787e0b68ea93077",
+      "python_rng_sha256": "f0b086df6f227873874a7e6ad12b2a6b6944095b51b9bae84ed32aac48320033"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "363ad1c97951fd7c110b5d0111649f7f627abd03531f32b99c3af7e7442c2f09",
+      "python_rng_sha256": "a8d3fd5546aee8847e4cf6a8916ffbbaecc6b603b17beb239e3fcf2f3ff69b88"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "a63fe17b4d428baa6ac95f88af5d917170dd0f40c2bbfb71e3bed6f92c8acd4c",
+      "python_rng_sha256": "947ec092eb2fb7107212fe81e44a76014c87a986167cee4cc5762b7f11941325"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "9201d949257b1eacba8f573433e88dba8fb31587879d922055f89fdd20bcc733",
+      "python_rng_sha256": "9820136e5025c6bd6492ea4ed8ca1284bd0ffd0393a1ad055803ebbe7ed20e02"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "a89180b9e654e1cc40cf98ef38aba433d684745a46edc66c613e21b21073bdef",
+      "python_rng_sha256": "c0432f266b66483e449304f29f264c6e9a45ae180c3dfa84d2c32f9f532d9867"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "50cfd4c13f13b71e27e3605e7684fd52c15a21b6d563a88d0eb335e5c4a87dd2",
+      "python_rng_sha256": "2aa0ed9ffe92cc9a46b0c28047ff9166080fedff7e6d467e19bf4bb9c35dd3c0"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "0524cbd66d0aa67bea9939502d30a4a244d192ed18580a36a0c954a152b91c14",
+      "python_rng_sha256": "630097baa9822279cb446271f3940d1569e6ce83efae63a21a90f5f28762e199"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "e8b1352615bf5c5da6b2a2d3bc2f119b4684f6fad87cd0f748626e74d394d584",
+      "python_rng_sha256": "84735278a3d99682dc86ee0df5ef29af475ed434abae75e97ab855a841b16893"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "ddf22f82c57327ffd05767841fc823a6987814f0c0444e39d976ff8f6df4dbb8",
+      "python_rng_sha256": "9c0b50f0016e1cc74147f41e3c1eb9e27747f4d2b72e824231c2c78327fb9c1b"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "64b21b6ebbd93a9c2017a75d982507b3e57fa15626cfe3e515660c05c9de04ed",
+      "python_rng_sha256": "9fb54221eba0aaf315bcda2e7f9b49770a613b4869d2789d0fea75f08077177e"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "fb99c5e2ca434b4b9c7d06a65926400df6e4b34b6be60a6f502e533b44f49e5f",
+      "python_rng_sha256": "51f31a288072c3f2b7751b7756177275d8fcab0e27604e289a70a9b3328a80a4"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "e50ab146dbd3fdfc451df5036e7d4a62a18a908ba57f045080c88e5ff4514d96",
+      "python_rng_sha256": "302a7fb083f7510028feb38a2cae7928e92bec14c0984a2198c9600a77d3d35b"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "f26d2499e31ccbe533b447fd237f923886fd0fb6a7ee1a28cdce401f0eb9b6af",
+      "python_rng_sha256": "cb0f99956fffae857f671b98172d87ce8cd677d4242398eb413e5bca88bfcc92"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "702bd34b098b2ec728f0efd9ff984443ca2c35473a4942190c8d4f57208152e5",
+      "python_rng_sha256": "4e47a064ea0b5594f3a13e7f616d0463e783025c598ecdc530516af590764fc3"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "dee69200fb7dd4d2486c21b331d78ee125e28657e9d7118399e95b541d1cb78d",
+      "python_rng_sha256": "c3c19de8bbe0280713406f26eed4db98f01f0118a63abb73200d72c677ef51aa"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "8531e5f694788c500bb6c1e4085bbaeeb940b96c131fc1faa6ad394265480253",
+      "python_rng_sha256": "973c06396aebbec3e51828a1f23625951ef0687f560c835552969c10e6e044eb"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "c35e074e1d6a36b9d4d43885a55e50a49ab15a9adaaed4494dc2c7c240af5851",
+      "python_rng_sha256": "e9d5efbeae51633e7487bcbb8c9bf3c4563323fcf1e026a9896ca85bf0c42866"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "227c49d07d8ca943a0736ab0cf3787cb81db3ce5176cbc968968855e15208340",
+      "python_rng_sha256": "c58530b94a0831db85da2c69c7a758e72ea91ebf9b6a9a870736bf418efbfb8d"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "678c32d3db2387edf1331f2e01f2a68b633e1ac63ea71ebfb3fdb77f99c09cdd",
+      "python_rng_sha256": "a3af8db9becf1c3cda8a2ec3f8efe4795fddba1c1de9e85b92ca108cb39c12c0"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "abd602a9084534943acd55e685181f094c32272a82d232c17a78245b229d7eee",
+      "python_rng_sha256": "0d0995dca30fb27ee5398098d177178f284a9ffd5f0146661209f725deaf565e"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "6559719569dd45a6584b0a9234891bea14a69a165fccca46e903c82d7be39bf7",
+      "python_rng_sha256": "cd929de3b63e943caf2be6cbc4e1e52039d3b76080a97d3b9293f24f22a07bdd"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "e96d02ed2869a50a1dcec606c829b82ee400ebfcef35a736ab97a51cc518693e",
+      "python_rng_sha256": "6c1ec47c0f5e30d69a90cae9b64064c7453ce7e5cd3f73656fad54c979917bbf"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "7bad528ba64c42ca817374e1cbcd380c14ecefa2c632d9e48be526e120b59c74",
+      "python_rng_sha256": "48b9e4c8747b1aee24bb66ae61666935170c951a8afdf42d3007c18c36334f6e"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "7a1ec00310a1d49de8e22773e084f71bf5c0e7285fdb25026e7851b3655cbe9d",
+      "python_rng_sha256": "a1077b7ce518e3a44bb103bfcee17e9f63bbad3545817a2f0f2c0dc188a8c9f6"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "d1692cab072334673f159db1d47f316d392fc98515079b4ce44a0fe7f3bd141b",
+      "python_rng_sha256": "5f9f12e18bf0f2bf12a8950fffcf35ba94146dc6edb1c4f0548b436ce88225e9"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "431d458cef1495777800560c1238c080455def351df0044146c697551c9a3807",
+      "python_rng_sha256": "eb48bdd5874d14bf1e9ca2fa4f553d3e51e4479354120957977259a82f662c3b"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "407e056d883daa468b4c8c55baad03d17b782f4f900247728ec3df5958d9d330",
+      "python_rng_sha256": "566aee70e199e663afbde10c46aee559a46f6a1ae7a268b62413f2494e2ec2fa"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "8d62010baffae639ffe64d67e92919c342c6a2aad2218a22ec5e77db699accbc",
+      "python_rng_sha256": "9ebbf8870dde12f588334ebc9fc6d73398d8d4f6a5543354f4129ac06966c22d"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "3563b828c2808d74e1bfccdd1add80904e5753ca0a839b0397cc2f1e8fc10996",
+      "python_rng_sha256": "ae580730632b45b4391603a697e30acd902674b9df04089231cf6bc859a1cff7"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "2387184e08882223f2c59d25613d5907e70d14978b10a308c35d0aba1e380824",
+      "python_rng_sha256": "63e84291d01b7982f92ef1c1c3b791b942beae5796e014545a48c1965d91f27b"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "586bb17a1c3e6c84d24e5c9971ac894f66c77b8c1c88ba5b5faf0af54c776f35",
+      "python_rng_sha256": "70df0e88fff1cd560f585fc71b0739dde326f9e1e7a1201d0fde9cea735eab9c"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "7030c9525721d7b6aae10a3b7a317b1d74e19ccc0ae17d601a00938a9a2c130c",
+      "python_rng_sha256": "b4bb73e6f21338dc0692139313e7d41c2a0257a27a718969f2a9f2ab6da7065c"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "fc454aa3070f705016324503245928ee19bb0025d175a4daea4dce851cd96352",
+      "python_rng_sha256": "ce9795196fdbf666870c2e1ae39300a4696757b2413bf9c1150e395c15c25100"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "2d484a2b389b1917e259367e1dfdf904636ae99d8d3588aa35b395d6b263edbe",
+      "python_rng_sha256": "1dc4b0452c007234935932abe5783a4ef5a2539bbba379def42be4ff0d061d3b"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "da20795ed939981d89a2d769f6b668a03f9046e929abd5c7d56c88bc938f5434",
+      "python_rng_sha256": "c6c96e01d25bb2087a7c3c482d1114b9af0200621c2ae06e9cafb7dc3898f0a2"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "d5e09e333ba16ff3b0667b3c6ffa8ecbcee740993903a8630cfda805283f2287",
+      "python_rng_sha256": "ffd7e081cfbe200791e9f2147339e9be0ffbe8c1265360e7f217427b67971540"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "5fd1625a1a994b302a382b6f1e03229267e7e36fa04a021d3c719382bc80a1f1",
+      "python_rng_sha256": "49594f7fa02f1fab697df863bdf06b489909c26d615fd9c12864c67c9d3dbf7e"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "d67b6834b3f7e319bca242ff52220eb223e80cbbff0c70f93fb73e305e044225",
+      "python_rng_sha256": "ac5b65643ee3f63b2c39e900aa47963252e13d2a4dcc5103f4a13f699804395e"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "16db48493c23ad5560fbdab2802577d7bc36e2037bc53d50e2cc8af2c6258eaf",
+      "python_rng_sha256": "efa579f40b1c1df5020d69228f15ab851cd8c760d6df686384b108edd119310b"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "913d7fb18fb56f5290883781724cc99572b5aacfe678c418bcb7360ef81b310d",
+      "python_rng_sha256": "db73a4f08cf052406c122164c6307cf48160ebbc778b6972e75cb1593ba9157c"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "2c15b8b491c35a8e287849fb9fc92299277ae3b4663ff9139ac19902f13b0f17",
+      "python_rng_sha256": "ea5438fc583e486cd22c2cb5ab58db3ab05dfd3e74830a8a89e0c299003c780d"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "a4c2743a6345aee93064251d87e9973e4c47c890f10761719b5cd6dd876403e9",
+      "python_rng_sha256": "43d4e283c3ab7b1ca1b8fccb1996a52cd587144e176df8d615ea2759d61576af"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "906af49bfe305b69857f53ebab44af635c1038bf53940c5735bfddc53a8729a1",
+      "python_rng_sha256": "faa187c40efcd19283e5a16479a79f31bcfbacdf1d801c3dd416a89bf5ba46cd"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "c2cf40b54d6c3e8e6071064264af55ded3ea46fc5e11d9ad9569103c9c8a8cf6",
+      "python_rng_sha256": "63556e99f9021b276da44ba9afc0fc50bdc07856be7c85772114e57ce24b5c13"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "200ad2941d7324536e924f5029e24a603a90b2dbcc649260542f4696f583731e",
+      "python_rng_sha256": "b788187d0dcaf682a6aa87d4575faa19d86dfee92bc3f014f20a09aa3d57180a"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Move large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "0f9d45092c6908ae4937a872e45f17bf51d314d081d44a2e86848884a3c17c74",
+      "python_rng_sha256": "d16022babfa69c9cacf5cb5a3e2320d31225d9b43420b6c78ccffedc2fbfa29e"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "084b04e45a46f43fbfb182f4342a1bd8311d15bd0280c8715c4d45d6ac5faa3d",
+      "python_rng_sha256": "1b505e33aff7882519ed29e848f94ed090f67284274fcdda25d1417252c073da"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "0fe306aba4046d0881a5d5943b6b2f7bafeabdefda03bbcae7e60fe568de8404",
+      "python_rng_sha256": "5a60a4bf2582a8a122f471d1d61e514531915f80f1c04636a0e38ba82eedd41b"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "af8bb7cbfe004af862f8e6fb03c8aff0d492af90022f645e7599cf6a56e42438",
+      "python_rng_sha256": "550be15624c3ee76015cbb08d25d7c0cbb3e2306670000f74a79ad36a35fc0d6"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "d67a22d449ea09fce3b974d510cdb834d203ac7b7f6409c78b787125e9bdb3d6",
+      "python_rng_sha256": "e41659a60699a2db91089d36f52c2262176dcf1ab7e42fcdc39eb5730f845e54"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "4cca503fc9f8609498177987e5936c600d04033096a74fc12bb8e635a963944e",
+      "python_rng_sha256": "c1a47b2187d014a25d5b461032b687eb9b44c812246a88602e4e6986120cd138"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Place large block, medium block, and small block in order at the center.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "240cd6d94f54bf9f7737cc75acedb84b2156a93769655b32d598afb0317e64ed",
+      "python_rng_sha256": "9c5faeb4f923b39b423fd70ef1a1039619f7fc11e59873bbda17dddee47807a6"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "ba377ac744bc2dbef98f7234dfd3ec33c0c73b326dae88f58b22192be2144f30",
+      "python_rng_sha256": "059c93edd4e319cf52e33d51487dffbbc2c8e62b00c9153c8059d0dd2d6f9c30"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "3651e2dce9f7af86341b29a7c7e1782533b5cc0cd948d50212f7544b149304e8",
+      "python_rng_sha256": "4f9a440857b96b884eaa889981dab72ee45be5f4a40a5c4a39fdced8116127de"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "ca4569f757fcf242493e7f8eadfd512a8c4c6669c4f3c74811a210b3395981d9",
+      "python_rng_sha256": "c47ca7af75cac05bfedfd43bcdd22da0ad5e3fd03d07e7aa3e7c48e8b05c3013"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "d33c2deb076adc8b30ac86b10428e87e61d67e6e6c41b7c767a35ee472663caa",
+      "python_rng_sha256": "ca9042c57f50ac3bb1e84d88e53b1eadc6522539bfdcca9fdda172bb82588413"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Place large block, medium block, and small block in order at the table's center.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "e27e300f0406e2e1701499637417c48d318b01d3c38dca73823af0de73d3a036",
+      "python_rng_sha256": "420d833e1eb66b18fa4744446559d517573d0d14c6263e145d55b9e5e6bdd92d"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "0324de8029bdb6ad3c196e2d18b637789e58316c7385f109b45265d425f5e6e5",
+      "python_rng_sha256": "e4e5299dd793d11abbbbe37de8bc4efd734c8758f1918ebbe7fe4903505dd775"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Move large block, medium block, and small block to the center, ordering largest to smallest.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "031c5fb48e8d38aae27a411d4597d835bf5374b93360bfe78688446801f5473c",
+      "python_rng_sha256": "7f95974876b097c7683811215ff9ca0261be954e50824acc7fc2d0bfe62612fb"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "ac8547d6e28351dcc4c04133812ec30fa3ee7b32f94078ec784f63fa1ba14223",
+      "python_rng_sha256": "1f2198de5aa7f1fcde55e6f9e343d4f902bad80e240b29f1c17918746a4f765d"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "6a31368066f78944791446804237f118bf61cb5416fced6842c78d11a2ead3fb",
+      "python_rng_sha256": "be076e58b6587d006c81a91d47bcaf45080707d3711b8d8cd2c47872c522a0d0"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "93bf178417ba18eca65e6b087d449a270c0d044ae2ecf7d512329e823b6a4f54",
+      "python_rng_sha256": "df2567c9aaf61f2c76a8c404255f7b557aaef91fe328717d73c273a526e279f1"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Move large block, medium block, and small block to the center table.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "c1fbede510996c67df31a5cf0fa9cde72fcea24fded9f1ce8a357ab7531e3112",
+      "python_rng_sha256": "d97049ed73628677a4d01fdefca6c99fa57814ceffc0322608773da3c69bcf8c"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Place large block, medium block, and small block at the table center.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "2003afc84c96d1da5925a7bc551c87585766039659932b241b431f01e9f1912f",
+      "python_rng_sha256": "bb46a03fd540555546c600512a80a8dbbeeae5c4bec9fe688fc1e340554095a9"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Arrange large block, medium block, and small block from largest to smallest.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "53722dea706ba2c2b49fdc0af835ed63d3e1ee55b6ce700f24c0d27272f36206",
+      "python_rng_sha256": "327b256e846830598e57f4d9be487e394656ff9b1e38f1fee654255e06d2e1c6"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Place large block, medium block, and small block at the table center, largest to smallest.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "7a7184eb3b08fea74621676df65cc17510d801af0f6a0755ce6dfffb5a358670",
+      "python_rng_sha256": "27138585e038e18634fa99204f3d9760c44c2fb4a89bd49f79059ecbf86768f9"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "25606727d2504ab81c244cfd782d02f11be320674beb4392a592352659482fb8",
+      "python_rng_sha256": "e1c3f94f5067d6e02a0e19c0124ff8f873d959b7e860439bb323cb2d2a799bea"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Take large block, medium block, and small block to the table center.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "c56829fb1636a6633b4e0d8c783670ee20aff80f53744fa0ec9fb6edbe851685",
+      "python_rng_sha256": "93f4aa41eb0f1bfa0dd481e1be0efdb2778cc9ba2fb8413210887b452073cecf"
+    }
+  ]
+}

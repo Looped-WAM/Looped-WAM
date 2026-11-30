@@ -1,0 +1,805 @@
+{
+  "task": "place_can_basket",
+  "episodes": [
+    {
+      "scene_seed": 4300002,
+      "instruction": "Use the right arm to pick the red can with white top, drop it into the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "4c2984422fb6d9ee48b8167f7f2cd47bab47385b1a5af4f731c874e150e16d04",
+      "python_rng_sha256": "c6c1a86581f2c3a92e06dad8bc4b689f8a8b048de4db25e96865f62c14312db4"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the can with gold logo design, put it in the yellow basket with open slots, lift the yellow basket with open slots.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "5c3c1e806e938a86cf4d27b30255d54c31ca54928ae40a8d2d602c13a4f0eb5c",
+      "python_rng_sha256": "b20638dbab7b4233adfda24b333115cfb3dcde7659e4854beadc39a40bec8ab0"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Use the left arm to pick the can with red body, drop it into the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "29635745a970f3658d8e420d40a98951c01716df94e6f297a6dce6e1fc8d2e29",
+      "python_rng_sha256": "0c11f2079ff9050016686a97233f8c1e09956be993299f5cf4ffb1c006b6f6ed"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Pick the small aluminum can, put it in the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "88e8e6d9a6fbb71d31c648db7173250f353f8262f38fb67d4db240c01cc8ffc5",
+      "python_rng_sha256": "93067ee2a28aabdf632ce5588cfe9b6d240a59ac5a617859acffbcf06681ee3b"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Grab the can with red body, put it in the oval basket with medium storage space, lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "04031fc990fb508f0c91ee72535b10ca94f80f5be4691f36823f200360f34d3a",
+      "python_rng_sha256": "8f7fc22c1aa3a4ecf02d496020c38de91e805ede4acb4c9e5a45c5891ccb685e"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Pick the can with shiny smooth surface, put it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "f8897c1f0425d6e585f93adb066c82eaa0321ff177ea92d01b0eb8131e1e3b2c",
+      "python_rng_sha256": "28505badcc3bee5d4c5257c03b55e18243e2e41a7a77b7b3f9e38219a1ada009"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the rounded can with smooth printed surface, drop it into the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture with another arm.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "82e1f4d059bd262b95e432cdcde8cfc698e579bd4f8720ab4e26325f1c142bcb",
+      "python_rng_sha256": "868a94a81bee98da53677a400a6506a05268fbe697d52183d651566e2872481e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Grab the cylindrical can with bright colors, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "b5c638efc626229c112c3f6125d13455890abb6e67f4172c8fa8ed89efd4123b",
+      "python_rng_sha256": "a9e9a44380382ff93201fbc58c8aabc397cd52624959e88e0971d6d71f0dd302"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pick up the light brown cylindrical can, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "4bf71eadcef4f8b9987c8f575670fc464237cc5c160af0a056bcb454686f6d55",
+      "python_rng_sha256": "b3cbddf01a4a90569b9ffece7e687126dd8de706c705b2723543ff44bb779c33"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Use the left arm to pick the rounded can with smooth printed surface, drop it into the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "cc4d7260d80d88236a33bd79151fba443c1d2dadc0a981b6a131e164bbf42c6e",
+      "python_rng_sha256": "4405c5fb804120a50f9d643ae5a379a46a392eacb039715ab2332a25d503e100"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Use the right arm to pick the can with red body, place it into the oval basket with medium storage space, and lift the basket.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "b1867a5faa83dc7480eab5bc97c5a2b9f2191c176f1679a1f5cd402de251fdf1",
+      "python_rng_sha256": "94b8229972aa3c2e6c47438f069fa07647db215a1636f2a11609f3ce11e9f0eb"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Pick up the red can with white top, place it in the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "89038faa3f51c97e71e0085ddc2a54b0cc2822ae62810788428da9737f780051",
+      "python_rng_sha256": "96ce3f1d02954074a727523090af2319021534159de33b506cc62999a279095a"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Use the right arm to pick up the metal can fits easily in hand, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "b9d6990f730d171acd985fe0cc92edfe7fc0617c7a09023b7db4e53942956e67",
+      "python_rng_sha256": "288bfe5c9003edd080abfc76ea99cf76d89d4af619d9747ca4a16243e196c64c"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Pick the can with gold logo design, put it in the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "e5a0e421dbef50587b0035ee4ec72acef1271222e3a9a9ff9ef8c1e8f338c97c",
+      "python_rng_sha256": "fed9e62b82cc8249771b94f76d5fe56828aebbc8b0d0d73b62a6d5001418f67d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Pick the small red soda can, put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "bf252452772742edb086d440025f002200924f57a2b60b1ce76930fa34343012",
+      "python_rng_sha256": "b642811ced74afd084c2801ef7afa198b87ebdf07b29bacfed4605c98c074db2"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Grab the metal can fits easily in hand and put it in the medium basket with smooth texture, then lift the medium basket with smooth texture.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "90ef3fb566f2ee810cee7c71f878d85d3b4c3aa55a40aac063bee8a0c5fb8988",
+      "python_rng_sha256": "31fe9432aa2e16fc4db0eb19e620f336cf10efe889cfbdcb257e97359afb1c88"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Use the left arm to pick up the gold and red soda can, put it into the basket with rounded edges, the other arm lifts the basket with rounded edges.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "e741aa7f2dfd9151dfc17958f4c5ed513234af3542b126b1eff216907b6c0b7d",
+      "python_rng_sha256": "af01fcd9f3b149361965fe04afedba44fccba8ab0ef2266af3f9a9bc8024ebb6"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Use the right arm to pick up the cylindrical can with smooth surface, put it into the medium basket with smooth texture, the other arm lifts the medium basket with smooth texture.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "48cccf6b04d0c9e6143af2357b2c34b362eac3f9de1a6a66403fdcb1a4201273",
+      "python_rng_sha256": "b5fad931fc1c4e6eae40c96595594df82949efb6064300d12aa30402fab5dbda"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the can with gold logo design, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "90288f537cfa93c208487c74ea3045a75b060a2d0bad1d670b6e49ef295aede1",
+      "python_rng_sha256": "1bb522b761c482dcdc12942e3c4648963cf8f6af837a45f5ad4a33e8580683fc"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Grab the cylindrical can with smooth surface, drop it into the oval basket with medium storage space, lift the oval basket with medium storage space with another arm.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "1011917f11c371cf53e9fe3de8f24276b22ff306d07dcaf0c7bcbc58925b8a47",
+      "python_rng_sha256": "fe88eab023152c424e5a13211fb0f33e27269ccceac2daf70188ff8df465ae4b"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Use the right arm to pick the red can, place it into the medium basket with smooth texture, and lift the basket.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "b6a2091f8c4f40e5f49a71dc30eee48537e735873046b35e5c4ef2215d8b82da",
+      "python_rng_sha256": "1d49db744fb82890269611d05af8469d96e0337b0e1dc771972afbf064917bee"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Pick up the red can, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "b365850ca8105c4bca9acc839d3c7a84734e418bf4beab340712681f8f4f93bd",
+      "python_rng_sha256": "54757509b92a867abd37c06b90eae844899a5e131142f7e61ae0284ec81d9a44"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Grab the gold and red soda can and put it in the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "578a138a2b8397167c79102a5cb0602ebc10f4356adb43474c541c56bd7f9dc3",
+      "python_rng_sha256": "fb4bbbf040dd6b83d79c190650d82205a9b0d92a5338df243e64cfabbdc25625"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick the red can with white top, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "e67e8bf625e3e3fbd33dc9c1430dfe58296c50d1b3ccceeccbac3e6e04c5a3b1",
+      "python_rng_sha256": "7398b6a5ee9ea7249a1bda972636dd91fbeac71ff65a065faca3faaab16b57f7"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the red can with white top, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "e28c97ab358374e5cacb39cd78624cd873ab73338588caadd6463ef1894d1d36",
+      "python_rng_sha256": "c046acf3e4fb06b9214fcb320ae89a88e5497eaad22ef064349cd00e7c29a3e7"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Grab the red can, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "18ebfa29d4a67d003e476d40a0037b1f18ec01b13c023646a95af66145217368",
+      "python_rng_sha256": "03a3a9d2554b9c183c6c176bd76b3ef5f8013d97bdf41a6170af2e568d9282e4"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Use the right arm to pick up the palm-sized red metal Coca-Cola can, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "4c548c214d4ba3fb9147b7bf298665d02a9c8dc9fa92b10b9b641aa2440afbcc",
+      "python_rng_sha256": "f7a57c288eab99ddc08b613c50c01af8055a29a99d842693b7659ade33d9f51a"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Grab the hand-sized can with metallic finish, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "f8848af2db63dbf622bda8e4207f9d9fa36e6004c3243ea338f6ba174cb1c8f4",
+      "python_rng_sha256": "37b7f5ac9df95d2163477a908c12042151c4e438348aaf2f5b26b477336e21eb"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick up the can with shiny smooth surface, place it in the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "778ef2aab251c3fd03cc2123bd2a6706f242b4ae8bf140fb81ea813bd148825e",
+      "python_rng_sha256": "44e74fb1da9c6101f0958f789be1ecc1ceb14484775eede8773ac5dac1474e40"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Use the right arm to pick the red can with white top, place it into the yellow basket with open slots, and lift the basket.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "0e6ddd0d1671a5969713073bb7ffe352fecb21524f4dd1937fcd2d7b784c7171",
+      "python_rng_sha256": "32ba2f96e327e1de05c43859a442e3b4d4935f15f6916c2efba2faf83f20ba53"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Use the right arm to grab the can with shiny smooth surface, put it in the oval basket with medium storage space, and lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "6d07d0af2917fbc4b04c19b5e65c3e2988508aa92b88f63bcb8c46647f670a2b",
+      "python_rng_sha256": "456df895db4269cc150506ee544a6c5c5bb2b333c2c57c8d56336b859bffd995"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Use the left arm to pick the can with shiny smooth surface, drop it into the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "62aa3520bf3c9036222a1826f0d315ab6e345470c393f878730651df932149fa",
+      "python_rng_sha256": "cb8fe55e96c423b5ecec13714a7dfae29aef755317e750e011dee813640ea546"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Use the left arm to pick up the can with shiny smooth surface, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "b7fed5d947a2c5bce18781dde950a2ce7418625339499a00cc07e21ecb8a9a4d",
+      "python_rng_sha256": "3fc465f896a331e757e8506a8147769e0914ac9f3ddf695f2052433803618044"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Use the left arm to pick the rounded can with smooth printed surface, drop it into the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "d61f838efdb9af2ed01a927daaf27349e3784da8e0f5a647e51b6c7cbe8ae757",
+      "python_rng_sha256": "1e2da8d559f629ee6006e7e0acd8df350e94427ebf97a6aa750767ae4f11618d"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Use the right arm to pick the cylindrical brown drink can with white markings, drop it into the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "36bcaf76ec3aa211bcee5d55b4d58f0f435a30831490f35dc8c2600a3dfe7dc4",
+      "python_rng_sha256": "ad4e4f5280fd21ff54d7dd5d36f365c1b8ce2890e0843a2a303dd7db413d214c"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Pick the gold and red soda can, put it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "45d163d08fe8ca39038bbbdb0eeff18d285bcc11cce4d5bcdaf3db1e671e2efa",
+      "python_rng_sha256": "e755c0b95fab247a4d57d3d26dc241362aa907be9c0b95d154be77c4b79f010f"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Pick the red can, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "b073b8214b5ee45cf707dfd1e5215a2d568d2ae97412fd3b18e3e79d42b0d1d9",
+      "python_rng_sha256": "a53b7e14294dac52968145cec3beb9fce4b9d3df13840392876a4c9ed74b556f"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Use the left arm to pick up the lightweight cylindrical metal can, put it into the medium basket with smooth texture, the other arm lifts the medium basket with smooth texture.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "a8cc2e6d5748a19018c67457be039ab6eb37a075660e0e495e1ebf439bb6e6c2",
+      "python_rng_sha256": "0425ce2d4599fa28265becb4e9f402a8fb44ecb22350be195338dd65c1196053"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Pick the small red soda can, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "dcd7137cb2e06a423170eb2c16c675a6c5ccf5d94bda9b6c0735d322416899f4",
+      "python_rng_sha256": "30a264e501ca0378f374278298f642c753785cb9fdd1a6222e9a233ec1b099de"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Pick up the can with gold logo design, place it in the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "2772c8209555a56dba00b1929179f2f312bc64f7e9f8faca5d95656651cc0725",
+      "python_rng_sha256": "f15c8fc72fc48cf013e1f47f684245b27949554c282d96afc1c807ebfae51e72"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Pick the red can, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "2ae6e906335a5ca1126ded966b493063aa7960425ea2daead3194f188be0ecc2",
+      "python_rng_sha256": "5839a571cf16503c7a28e8dc6933ddc02d97abb91c4753ee5d850fb11e107bb2"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the red can with white top, drop it into the basket with rounded edges, lift the basket with rounded edges with another arm.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "9da98d7877345b04eb150c5dcfb7c4be2033ac9f1ab1f6a3b2b1d667c805261b",
+      "python_rng_sha256": "e85f8411060d35b47c11e5f1a87e5c61a50a527cb254dafdf3d784ccee749bbe"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Use the left arm to pick up the lightweight cylindrical metal can, put it into the medium-sized basket with perforated texture, the other arm lifts the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "0aa334fa14a38510b53f7aed7bf65d5d401b7db9d139a232f9c99ad0364fd23e",
+      "python_rng_sha256": "e524a0efe90d027cd69df37ea9f692ecbc20d82770a6095582d17e4c9811f514"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Grab the palm-sized red metal Coca-Cola can, put it in the yellow basket with open slots, lift the yellow basket with open slots.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "0315815657ae7fe60cd4368e416ba743b3f6dc004e77d0e3f12c5d69b08c3d13",
+      "python_rng_sha256": "bc823cce2c934b984a84417df93fec7bc1ff397ab56e6957497a000f3491c632"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Grab the red can and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "6e970fe679a27e1762bc5dacad1da84de51b1b1f65436283e94b1dc6243b1bae",
+      "python_rng_sha256": "8767d2c4fc87fc348dae17404aa3c172f2bf94e88074cd3de503163204bbdd7c"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the right arm to pick up the cylindrical can with smooth surface, put it into the medium basket with smooth texture, the other arm lifts the medium basket with smooth texture.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "e4200d909bd113fef3896e7303b42064f9e743971fe9cf3f1d972cd23e894007",
+      "python_rng_sha256": "c49556d93f5a2bacbf309057405a3afb6d542f0afdc7926eb9946c5d91ebd6a2"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Grab the red can, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "c10eea8c32807e4f112884c4d0ed1a33de75be6739709b19fa0123e40c2da164",
+      "python_rng_sha256": "94f1303b240627526787f28aa799e3ea351397408c98504b26054c615e63dce3"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Use the left arm to grab the can with red body, put it in the basket with rounded edges, and lift the basket with rounded edges.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "2720b69010870a79fd24d6bd9cddd65ac3986ae4e2d98d538452c2b02e14547a",
+      "python_rng_sha256": "ac96cc534bc0e515334c30c1f8804f29f237d1b00e3359774429f1f6c689f78c"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the red can with white top, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "d5bdc69d53790b1144d9a353ca6dee1b39e9ec6f66a4953445c6f7d0654a9da0",
+      "python_rng_sha256": "7efc7d6d5106168c25fc1bf157be272c3bfeb6e61865c075819da9d46839863d"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Use the left arm to grab the rounded can with smooth printed surface, put it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "bdb1cffde7fb3618e979e631459f1feee85b4dad54575652da09c280f3e7078a",
+      "python_rng_sha256": "eca3b1ab007c7d8105d3da0ed97ba80e4e057cc3d6043e246fc5f76b2f04ba3a"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Pick up the can with red body, place it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "e39297b31bcfb32fc5ebe10fb804b4905b9f984d11140c263b34bc2cdb6a589f",
+      "python_rng_sha256": "60c6c10cf988de91cab9167f992741e6d8e80b5abf6f5fce44f1a6d2fafe30ad"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the light brown cylindrical can, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "ce29c935d24787152c4df311cbd081f90554aafc4490cb61f6e85a948029d6df",
+      "python_rng_sha256": "4b72e668741b31fa9405dc64f7c4e79734bd6a3ba452d9958fa648d248f349aa"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the metal can fits easily in hand, put it in the basket with rounded edges, lift the basket with rounded edges.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "c257bc5f786bba11f8090a15a76fe67e676fa1db4ff958d9344e4593e031ea43",
+      "python_rng_sha256": "5ea5987aa9d6cd84d34471fed526e95a44786c07b86757ff8783fba496b6e7f7"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Use the right arm to pick up the cylindrical can with smooth surface, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "0235b548b6aa00eca9b03cea14064a3df1eb7805402b3c4f5a20c8cab856513f",
+      "python_rng_sha256": "56e8af3b8869129d65bb9aaae44c478f8700cf73bbbcd6f152eaebe3089647da"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Pick up the cylindrical can with smooth surface, place it in the yellow basket with open slots, then lift the yellow basket with open slots.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "b542b13930aa6fdaac6a1c32e48ad80607733bead6d20ef792b029c886a84581",
+      "python_rng_sha256": "2c129515719e50e1110a6a874bcb98a51ed3f36ab5c07b2b152163ae0f158564"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Use the right arm to pick up the cylindrical can with bright colors, put it into the medium basket with smooth texture, the other arm lifts the medium basket with smooth texture.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "81cb36bfec78bbab07b5ab83712e9c4261c82475b2e5cf2e1eb6fac56799c8d4",
+      "python_rng_sha256": "da52efcba524dbed4087f233aa9e0f3b55c5decde86ce35ab4154ad6b780fb59"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Pick the metal can fits easily in hand, put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "2f51966a516b409e7119df1d2b75986e32cc4362f6157fd5734f0cdf2627ffac",
+      "python_rng_sha256": "f62ab4d3c0148056117b42b745c0b480e0e1958c2c084647b9e4bf9c20d17b87"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Use the left arm to grab the light brown cylindrical can, put it in the yellow basket with open slots, and lift the yellow basket with open slots.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "7013cbb3d5fb3f7d3f08fa5b397ee89d0fdd53aa6f18ed801ad355b695f8aaac",
+      "python_rng_sha256": "5b54dc008d66e1fa7cfda7b31f240d8a0839490945b069d32837beee1a42e71e"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Pick the cylindrical can with smooth surface, put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "0d07ce91bb76013b02fdf88ddf9686393a4562521dd55ea5ba447bdd5a193aea",
+      "python_rng_sha256": "50d518032448ee263c04e06482a676e7975d3e2fd7acc3708c6d636bae5ab347"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the red can with white top and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "5e0533ca02b928f02abf9b609628fb1d38c05b99a2ad18a8f9984ca8888eed37",
+      "python_rng_sha256": "0868d7b0f6da479aaacedeacb0d5f2e35cc09171b77aa7dc200f6a59bc3e7165"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Use the left arm to pick the cylindrical can with bright colors, drop it into the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "fcdcef75bca52874da5d7ac60a01cad19282f388525e382867bf19fdebfbb66a",
+      "python_rng_sha256": "99caef49c8a9b6f793e013c850051ac2e8fc867e4d04002cbdc5bf2149c42232"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Use the left arm to pick up the can with shiny smooth surface, put it into the yellow rectangular basket with dual grips, the other arm lifts the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "908039753a9db16d08004157918cd4a097af01b0b3b89b09e69b0c5f32b01c03",
+      "python_rng_sha256": "09d3c31500e92d34a61030009f48dffaee9a36f167b87c60fff93086b6c71f39"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Grab the can with red body, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "0b555e3ee065c9f1c4547186cb0f08e02f84c50f68c2c6d3349bb0cf9a663274",
+      "python_rng_sha256": "deb513129f960616fd13ce05de39eda4fbd8560aa53703ce9bc0eea02d062fe4"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Grab the hand-sized can with metallic finish, put it in the oval basket with medium storage space, lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "b6197d0f4b6542181eed62e2debcdcfdbab9c46226cb3a04df92f66b874977d6",
+      "python_rng_sha256": "7525c957d72201677abd619e3fabe01ca36c9e2be8bee4a0029856d70959b0df"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Use the left arm to pick up the red can, put it into the oval basket with medium storage space, the other arm lifts the oval basket with medium storage space.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "5297041b74c3577d24967d4dacde37c7aa97a393e5a2227b274fee6291a88804",
+      "python_rng_sha256": "e8830e72ff502e99753f983d1a2ca1460d8a60e7c0917cc3bdc62b017ded466c"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Grab the gold and red soda can, put it in the basket with rounded edges, lift the basket with rounded edges.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "1d402cda756aad3ec65bbcf14a54c1407a109c3f314f7adb86c2af98894a71b4",
+      "python_rng_sha256": "dd9ac898ec1f603c58190b5f6e111f3654e010ce62165f30bd6d087560433abf"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Grab the can with red body, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "08d83e44a63dd33a61cd1b343a71b6fcf30623b2c742ffd7e7781b9aafbaf923",
+      "python_rng_sha256": "ecdea0a065d5dac964ce3914caeff8a3de3012e9712cdbf2021bb816806fe79b"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Use the right arm to pick the palm-sized red metal Coca-Cola can, drop it into the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "fa81d12dbeb97b658a74c3f6e73d75b2eba093d296fafff598d4181f90f73b86",
+      "python_rng_sha256": "adeb561ff587496b1f815c4150feda563afe9bb5c2748baf33eb9d3033e090b2"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Grab the rounded can with smooth printed surface, put it in the medium-sized basket with perforated texture, lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "98b46e99cebfce1f0bc2304bc78cc02064dc5207c63bc89bdf3661be5ccea984",
+      "python_rng_sha256": "e02af358a4bdcd935a71e38406a1c139b38a2e921e61988cc406b08f83c6f2cd"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Use the left arm to pick the red can with white top, place it into the oval basket with medium storage space, and lift the basket.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "7ef52c2c312c3bc947a0ff0b09231a9e9bb5a8072178f09e902e1069942128ef",
+      "python_rng_sha256": "8b7ff38e10d6ca13caed13f3b4da6b291e0916bc613b611be271c840e0a7a0b8"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Grab the cylindrical can with smooth surface, drop it in the oval basket with medium storage space, and lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "0c401466005e0b42f4d76da3930875a3fa64e10d693baa21d0fdc73fe578334b",
+      "python_rng_sha256": "8a64cb191f98a1a2aabe64e72be181af6f67b3dbca0b7a10e4acfde031028086"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Use the left arm to grab the hand-sized can with metallic finish, put it in the medium basket with smooth texture, and lift the medium basket with smooth texture.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "3464b7ea0bc955b5452f549bc21d278fa3b0896c3988d284a289ef36f2b6cd4c",
+      "python_rng_sha256": "1af30298d4a22173efc30cd8c42a988aa7ba170414e032af5d72daac5126979a"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Use the left arm to pick up the lightweight cylindrical metal can, put it into the basket with rounded edges, the other arm lifts the basket with rounded edges.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "cc8bef02fa6ce848eb332cd55a3de8427663fbc5a54c185ac1cb9fbd3f0edb2e",
+      "python_rng_sha256": "05db9f408285d022b12a3f1597e20bd86c35956b34aa46a83e87e700a8b01a91"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Grab the light brown cylindrical can, put it in the oval basket with medium storage space, lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "76142ac8f7b16e6a2f1ef759e75d735c38aefa8af2e57672b1f45d65fa950790",
+      "python_rng_sha256": "048933a4ce2b72a1688def05b2c2984497dd5199b157feb536044bc0ca56d6e6"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Use the right arm to pick the can with shiny smooth surface, drop it into the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "29b6742f350561bbedd8524b55ae7da4bbed0ef8010af94e84d6e2793b8c684d",
+      "python_rng_sha256": "38041574c00a6a3880ecd44557635dde4b390bc22de82e03d17b68e219c0cef7"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Grab the can with red body, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "ddf962d532d2090f794abc661034f14ce6a6423c8cb6c37760b1a8dba66f1c7c",
+      "python_rng_sha256": "4b48ae8b470187d970dfb58daed92775345f9f7570b7f01e3a5ac646d20a5877"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Grab the light brown cylindrical can and put it in the medium-sized basket with perforated texture, then lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "3f4f37349c0d73f282e4ef872c0af8e096b781a2a591f11204c23d4f94c9769e",
+      "python_rng_sha256": "03b97b47fbd9c6f02cc79d9d3d4b055c1b462db2007b13bf34b0f50403d03fc4"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Grab the cylindrical can with bright colors and put it in the medium basket with smooth texture, then lift the medium basket with smooth texture.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "58733136bdee52b033bec7fb3e82ee31538060c80207e3317bca713f91c67eb2",
+      "python_rng_sha256": "ef0e9d61bb846896125ba264ab4d02cddb19c895c8230b47b88e180e649d0a46"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Use the right arm to pick the can with red body, drop it into the oval basket with medium storage space, then lift the oval basket with medium storage space.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "8abfbe87c85770de3ab5e81d4bcf9d9f585ed6394c84ae21b74b41d1381799a3",
+      "python_rng_sha256": "7cbf8723982e4cf71a99de17052a73f056c0a4802af2eff9e3e366977e25d6c0"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Grab the gold and red soda can, drop it into the basket with rounded edges, lift the basket with rounded edges with another arm.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "96d611eaca562a745c9471a426736e026959b9c67d50edb3e1928b8dfbefa14e",
+      "python_rng_sha256": "e997c79bc2a252f7f2ea2468619612ad37fc5d9ac51c6f79ce29cafbfd22da14"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Grab the can with red body and put it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "c7208e7505487ebbcf38d984d129da09ab8125dcd90c1f48bda9e7ec343112c2",
+      "python_rng_sha256": "d7d8d6cbec1036b4e98bfaeba9d8f19cbe94622d98c17adf07c60749423ab3fd"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Pick up the small aluminum can, place it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "15c7711c9f0feab33643e909aefb227f61a540bfaccccf199156d075d116d9c8",
+      "python_rng_sha256": "22aebda46521fcaeb1b2405ffb6ed7fc7cf4e4ee7d87d2e1959b27f8e51cf6cc"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Use the left arm to pick the light brown cylindrical can, place it into the medium basket with smooth texture, and lift the basket.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "d204bc2143eaee4ae121771fb01745bed2767d85089d24249039943840568ecd",
+      "python_rng_sha256": "038e21771746479a7b98c235297e9ddc775cd3cbda7ac796661c835099a169ce"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Grab the can with gold logo design, drop it in the basket with rounded edges, and lift the basket with rounded edges.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "ff44865c75daa078ad1adefc94d64e8095b1499c8b478500cc66de297e0de016",
+      "python_rng_sha256": "cf34c18d25ec82f0843a9727b8e5aa34b390aed6c5f68815abe06c592b0aa691"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Use the right arm to pick up the metal can fits easily in hand, put it into the basket with rounded edges, the other arm lifts the basket with rounded edges.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "989a75cb4bc0ecbd7ab79f4d1661d3008669763c240160a33324362e341bddc8",
+      "python_rng_sha256": "9f39b7050ccac6c7d41740ef6b6f5a5fcafe52a4d317d20ba95521e9b8ae64e4"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Grab the palm-sized red metal Coca-Cola can, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "1d951eb46c6159b1d5e6f50e9a3827b38240e53eddbe7643f21b0043bb48f817",
+      "python_rng_sha256": "ee676ebf22134a85e62e3eee454776d7da20819095d4cd156a777d54df5c592e"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Grab the can with red body, drop it into the yellow rectangular basket with dual grips, lift the yellow rectangular basket with dual grips with another arm.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "7b5fd2f0272d9b17e48d17d92bc4f2d0c4047b3f1b03798ef6c917b4ebd0c771",
+      "python_rng_sha256": "683d667cab60e2508912487426dd2163bfceb4a29a0d45d56dccaf4dccb90e64"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Use the left arm to grab the cylindrical brown drink can with white markings, put it in the yellow basket with open slots, and lift the yellow basket with open slots.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "d90317cf6b0834655eb7086525d49c707f6004e1180ca7e621b3fd96941fe187",
+      "python_rng_sha256": "ae05f89d721cbadff5841443bd435a9bbbcc80cd4e3665a0900a1d7667f34530"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Grab the cylindrical can with smooth surface, drop it into the oval basket with medium storage space, lift the oval basket with medium storage space with another arm.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "9adf1fc2e0351a8d042f4e89b749f800c77e904a9e1852e1f4541ea09b60b9c4",
+      "python_rng_sha256": "98c48d2151fcb695138fff15a119b3cee06db6b6541f7cdfd3e2cb6ac6d9a447"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Use the left arm to pick the palm-sized red metal Coca-Cola can, place it into the medium-sized basket with perforated texture, and lift the basket.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "b0fa53c3d1a0aa08d3bc05cbbe70fd44d95ea66667511a755000beb95a73027d",
+      "python_rng_sha256": "6aaab4a725924fb10172f9f6a8bc03d5dc4eff9781fb00f7c636ed8ddd019bd3"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Use the left arm to pick up the light brown cylindrical can, put it into the yellow basket with open slots, the other arm lifts the yellow basket with open slots.",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "b6652ce01d198f90c4df6d861770ce548d2b380ee8b715c839db8662d8c10137",
+      "python_rng_sha256": "9658e25ee08831596538a48a5396584921593328fc6e45f20db2a76f9808fd30"
+    },
+    {
+      "scene_seed": 4300131,
+      "instruction": "Grab the red can with white top, drop it in the basket with rounded edges, and lift the basket with rounded edges.",
+      "torch_rng_sha256": "df92080a3d8695dfec59cbd9a68a7d71d656a908efb7be440ae988928628ba2a",
+      "cuda_rng_sha256": "4cdb1ce46839ffab521d482aa9140ce7ec8299ce1ca6c6d3b1c4cf2eeea40800",
+      "numpy_rng_sha256": "5f9e854da98fdadd94bd4fcd091566ac9816d3df689ab0e97b07053de6480738",
+      "python_rng_sha256": "3055047759f9776f08d1b838a0ee36dc3c1571cf08724d1fb57df83e22245a76"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Use the left arm to pick the red can, drop it into the medium basket with smooth texture, then lift the medium basket with smooth texture.",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "71f3414284d88132c195135cd41e728e6e944e2786ec69371dc602d1d10204e6",
+      "python_rng_sha256": "c8d1d302b5226d326695a87caa58c03dfc4453eed92b3e969bc2c65b49a90146"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Use the left arm to grab the red can, put it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "76b1777c5e2f637fffc77100b0a15f8aeafe6f6d6fc6c1afb56114eaa139e4d6",
+      "python_rng_sha256": "03d1b77deb6ed1a10a3e7d2c07d620a8e420a5af3e2a255515ac745aa40aa0a2"
+    },
+    {
+      "scene_seed": 4300137,
+      "instruction": "Use the right arm to pick the lightweight cylindrical metal can, place it into the oval basket with medium storage space, and lift the basket.",
+      "torch_rng_sha256": "b8796f9d16ba9ee8262d0d84cd7bb81c489fe9a8ff67de77a0e1917fa802d6da",
+      "cuda_rng_sha256": "af3f7063802308f05fe5d3f8e482ef50c55a915c23258b3999786ae7c33badef",
+      "numpy_rng_sha256": "4887dc56615d8764fd709d14c4980b7aed53b233bd87c22509ea1c8ad5b3e0e3",
+      "python_rng_sha256": "111628974bdb45aa1c3b8773fdf2b48ff2b0b68f71a4b31d6fb73f72f295e2eb"
+    },
+    {
+      "scene_seed": 4300138,
+      "instruction": "Use the right arm to pick the cylindrical brown drink can with white markings, drop it into the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+      "torch_rng_sha256": "9e431c2f868754c5186e6a5642ed688fbbcab62f371cd19ca8322e1085c48fb5",
+      "cuda_rng_sha256": "d8011999df0f98456525cfecb97ef5a78e493accb02d95e931eb9334354b0fbe",
+      "numpy_rng_sha256": "4b728f38a02a561db5ed425d5363e73c80e05450ac1b85e466dc29d6ebfdb1e7",
+      "python_rng_sha256": "9f611872591b77c62f24279bb164ef91952d82ec50a9aef7cab40ca872f732db"
+    },
+    {
+      "scene_seed": 4300140,
+      "instruction": "Pick up the lightweight cylindrical metal can, place it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "08e62c895a5228ed6235c0a0e513b95ba40315f236812abf0ddcab53ab64a0a9",
+      "cuda_rng_sha256": "dc983b701a18e6024849f363be7c2362fdf477daa2bc5dcaca5e6c5a7ec94176",
+      "numpy_rng_sha256": "288a80e5defb71c9ff37c7a3ad0355708853ab2b7b292671d29b2f18334a932f",
+      "python_rng_sha256": "e8236d5e3ab17e3efa0d7bd01891bf8c4a4136537e9920c6a8e36f0f41a6bd14"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Pick up the red can, place it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "c71246380f0b207532c0d540ca69092e1d7bf00d2dcd756d5e689ad60e9681a1",
+      "python_rng_sha256": "b6d371b1830567cde0a4ceabbcbfbe5eb34dc182da904e976b55d7939d2867ae"
+    },
+    {
+      "scene_seed": 4300144,
+      "instruction": "Pick the cylindrical can with smooth surface, put it in the basket with rounded edges, then lift the basket with rounded edges.",
+      "torch_rng_sha256": "9a2a33255d1b66c67beea6513b027f47f46705cc24903915815cbb23626ef8e4",
+      "cuda_rng_sha256": "07df066dbad49eb1d1c5d87caf26b5e596bb85f508998a5090374ba977a45847",
+      "numpy_rng_sha256": "71282eb9e53990dc33d1e956cafcf70475b7205d72fcab1f9ed80f55704ecdfc",
+      "python_rng_sha256": "8ad2b88440589f2d117abeca4ea7bc6d0006bb28b33c6c0879b02c3ee9a82e11"
+    },
+    {
+      "scene_seed": 4300145,
+      "instruction": "Grab the red can with white top, drop it in the medium-sized basket with perforated texture, and lift the medium-sized basket with perforated texture.",
+      "torch_rng_sha256": "b683e66766a9b5d4dea0d31730d6673534b8b5ec3d19136efd1198d03ebadbc7",
+      "cuda_rng_sha256": "fef39e2d88abfff6e14b4581cc68cc2ed94c87872b83aae49f9c1cb74fccbf5b",
+      "numpy_rng_sha256": "8c4a87c58e871f8bd80a60688ec8e525effe07775b65a263cf7a7f18e0180685",
+      "python_rng_sha256": "df1485f58dfb468e8a3d0350455ce520cbee59ea1783aa8b29a2460ad8920639"
+    }
+  ]
+}

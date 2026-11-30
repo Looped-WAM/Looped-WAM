@@ -1,0 +1,805 @@
+{
+  "task": "stamp_seal",
+  "episodes": [
+    {
+      "scene_seed": 4300001,
+      "instruction": "Pick the small slanted-edged brown seal and stamp on Black",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "81d914b3568dd2c294933524d4fd4ffe5ca5bfd9a2dcf3eae86370af923f096a",
+      "python_rng_sha256": "b6a94a2915ba58c9cf1d3cdfaea4f84b8128f182541659d5b40bfecfa84fb998"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the stamp with beige handle, press onto Indigo",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "e5f3f8fbeff56cf16aa02b833324d422547411425113cfc2970359303520553b",
+      "python_rng_sha256": "9def8c3d5d7d5fd338a196b9d3497b8c12db30415640252183506a279ce920e5"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Grab the small slanted-edged brown seal, press onto Indigo",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "71fd0f022d49215a2fb1074a2f527cd27fbed94eeaca22c9d8e3ae66af4b061a",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Grab the stamp with beige handle using the left arm and stamp Navy",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "fdd148243e903a49d47c11744a9e5d85466211eb9b55a7de47b0bd62fdc99dc7",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Grab the brown seal with leaf carvings using the right arm and stamp Silver",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "5acf98e0e0bef478785448d593efb5b1a4f2d12b7f3cd1f59f72d5f8f8f7189f",
+      "python_rng_sha256": "95cac360a045feb25ea50a2cf46a1ac039e927968b063fcba1b023b434928794"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Grab the small rectangular seal for stamping, press onto Turquoise",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "10b43fe653ef56b4fb9010f9ffacadbd115c02664ce70eb2c6e1313d9483a486",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Grab the small slanted-edged brown seal using the left arm and stamp Silver",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "21cc441459840941b90a585d9a1d52a9e9a1c5e524658a649941b894ae626618",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pick the solid brown seal and stamp on Orange",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "d88d473dac29888e148971e1275bf7fc2ab989f31aa17f7ef95c39c668c26be8",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Grab the small rectangular seal for stamping using the left arm and stamp Tan",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "9d469a019dad3a16b1ab3c0298d705c95308f218148ca8bf5b0e2eb98ec74c49",
+      "python_rng_sha256": "1fb863b84837cf6f3ca2d885f352d223027103fa6b63d12e1e36e95c4efd7d6b"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Pick the round base seal and stamp Brown",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "a1d768137a90d059180d38cf4dc9b5f54f4024bd1441b1509735f4c4625b1c72",
+      "python_rng_sha256": "c476f253d4007f17796bede687cead3d343762ccaebad28f89a96a2d73778172"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Stamp Navy using the small slanted-edged brown seal",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "3daa64de2ebbceeacf5ea8857ba7146b41696995f831a5c7e5380b26da00b1f6",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Pick the solid brown seal and stamp on Cyan",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "a8ca9b534493356d6cf93fae4ee6c9ad50de0be03c61adf12fee53e17aab4834",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Pick the red seal on rectangular base and press on Teal.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "74ad9f30101383e70279e6b395865e401fa37482f4ab217e4f3d91bd839d80b3",
+      "python_rng_sha256": "3e5417f51d342e538611553bdd8afbd6f96c3f9f1aedb45bee337088c2b224cb"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Grab the seal with smooth texture using the right arm and stamp Coral",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "f200ec33b199b0d0f91d26a316cb100e84079bb7f3de059a612be925fbdcb304",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Pick the small rectangular seal for stamping and stamp Teal",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "36794afec04adc6331d15a5fa404eefbe9dc9567cc6a0ff0e0f057b8b0fb047a",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the small slanted-edged brown seal and stamp Brown",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "99ecf181c0fb3ec0353eb81d8f9a0acb9ff2c46f396ff681aeb1651d167f8d57",
+      "python_rng_sha256": "703ceb06474c5fd094718c06f32ba7d011336e4dacca9cf26426826477d36ab9"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick the round base seal to stamp Gray",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "8708611c48c3c5d6c526dc91e82f9a1b776cb7b96b1510c397a3d8c757b1ab43",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Use the left arm to grab the solid brown seal, stamp Coral.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "be23198f42d7ebf23e08652b1ea6651e5611afb08871adffed5aa0d061556a4d",
+      "python_rng_sha256": "b6e3f9ef812f74fcd3f01ebca252ff8f294c21aafc8006e4c402dfaae4734e57"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick the small slanted-edged brown seal and stamp Red",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "57c9bc0a8cd2fd9a4b5fb8110b21b9f6f6b15d06796d5ee159ed9ba7e62344d5",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Use the right arm to grab the seal used for pressing stamps, stamp Yellow.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "a71f19060d293d90179a0a26396a9a0e8a933f149a527ff6f44290ca842f0006",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick the solid brown seal to stamp Pink",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "0c4a5f461f0647cb0b6b8989275f96e71d689fc34adfe89c84c1b6e2155879f3",
+      "python_rng_sha256": "90dda8cc0e8aea4ac737c5ddc129bddb0ca78a29e8eeae8f9d2824275c255042"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Pick the small carved seal and stamp on Silver",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "13857eaabb73e081fd662a79e2e8bf19cdc20a6b405711d16497c832e1daa989",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick the brown seal with leaf carvings and stamp Yellow",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "1d0e9b8d805baad2fda0584e30b33814acec4d039344bcac784c07f85324800f",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Stamp Cyan using the reddish rectangular seal",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "ad940199c442c9705d730a755c2a6bbfcdc1f7b4ca70f0c8809d45295f61eb58",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Pick the brown seal with leaf carvings and press on Pink.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "a4a9a0ef99a842d3f3fac0708455f106378acee021126568b691b7027dba75f3",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Grab the brown seal with leaf carvings, press onto Green",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "2df387c3c5e1f8838f82f247d309b1d03b982fba496bb963ed090e00dd87c7b4",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Pick the seal with black base and press on Silver.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "eba8285e01403cda045892ffe828bcf3c13b904daae1f4a8a2a1ccce7e9054a9",
+      "python_rng_sha256": "9f8d5f39344506d0cb015323da3e6975cb4a22bf6c8b19f3b8ea1ac280efa2fd"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Stamp Teal using the small rectangular seal for stamping",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "44a392a6f3770f5b43af61a0279aaef09973d8f577de6da33a84d91c3194bc34",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Grab the red seal on rectangular base using the left arm and stamp Pink",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "9fcbe91f88364ce3d3fbfd071d3d7e43280a9fe0929e6a8562dded1e622ddb93",
+      "python_rng_sha256": "ff011cb01ae778162b9b77f6b19c9a6dfbf2abe65510d9ad81ffbfc8525219f5"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Pick the block-shaped seal with angled edges and stamp on Magenta",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "65acdac5c04569effbadadfc8b139df80eed77a02a372fb955c7753f060cb2f4",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Grab the stamp with beige handle, press onto Red",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "fefcef5af946a4ae1e1333294198c9a769b27025c1f657942dafd3b81a121e9b",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Use the right arm to grab the stamp with beige handle, stamp Red.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "cf631961e7be7a71062508c072958a7fb467d4b9874469e7a9e3b74b8570715d",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Pick the stamp with beige handle to stamp Black",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "865bbc491b01275fa520cf1779210133bd3ad727450f9d32bbbf13296488456a",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the round base seal and stamp Silver",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "58d927a0818f57bff12cc042bf98cb6d75717e9033d2037dfa5e4e76014ca598",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Stamp Magenta using the solid brown seal",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "1d736c516dc23c4822498560fd776595ba42de6931606b6be7a78dd30eeefea5",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Pick the solid brown seal and press on Blue.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "1870497cc72c097861620f1be4de76f7367fba0294a7c3db4911aeefc61e4274",
+      "python_rng_sha256": "a1ee9ac1be90e146c14a95d77e0e782e8c4edb367b68797c87ef42c17d34d246"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Use the right arm to grab the stamp with beige handle, stamp Indigo.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "2724e56461f282d9396ec46ccf41590216ebf5a285b2d971069d06d2861a6f36",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Pick the small rectangular seal for stamping and press on Black.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "92f4002796f2835e838ee0217fd038e0c15e1dd7cd61a79f0f9d71f3b3e76d86",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the left arm to grab the seal with smooth texture, stamp Orange.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "e368150cfb98fd98b073ffa30991476f0867e848526f647a15e431856ec3f662",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Use the right arm to grab the smooth stone seal with writing, stamp Black.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "e9b84294f32c7bee24af6ff43c41a6a0240f468cc108f757406dc814dea8efb9",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the seal with smooth texture and stamp Orange",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "024c67d01fa213c4c75aa14f6fe430b2e423c3fbaef38e0c31f3a0caba6e91d9",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the small carved seal and stamp Teal",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "b83f9e8f86dc9f98cb113a142257cb0727b8f3650bdf1c56a41b028f7086c5fb",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Pick the seal with black base and stamp on Teal",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "ef1f96b90e667b07c6fb0dae68ee034850d36d8f8ce7c46611090a8bac800af2",
+      "python_rng_sha256": "0c0621e78ccd9e98c32555300d03d499411db4a702af99c9180d397261a72245"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Pick the brown seal with leaf carvings and stamp on Lime",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "687003cc1d1fb4616ef84e4c3b83f6005f3b80900abdbf7b489d80289aba30f1",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Use the right arm to grab the small rectangular seal for stamping, stamp Yellow.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "6c4e51ad5251910848205ac84b3aa5936dc22a81bcfd03e78328bd0744cd367c",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Grab the smooth stone seal with writing and stamp Silver",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "18af16efe776f77edacd5462ed4af90a5bba078098452481c753625c8388e837",
+      "python_rng_sha256": "349d323490c26cb6ae486a4aa02ad72b1fe89035b833b30edde6943ebb6a0152"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Grab the small rectangular seal for stamping using the left arm and stamp Blue",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "4c485f26661af50c32f54cc109a421ec1b14d79f77c0d5ab5d15726cce8aac46",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Use the left arm to grab the block-shaped seal with angled edges, stamp Coral.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "ea2b1fbc4b82265b2ea19371656b2a730972255930985158b9b979425b03cfd1",
+      "python_rng_sha256": "9b8d153a97efa535cb6bbaa2f4030c69aebabaf68d643fbdda91c169ea1e5db4"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Pick the block-shaped seal with angled edges and stamp on Lime",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "bb4212b81a74431612b87719c493b74d0ffed4cc18f125e9b3593dc1df615487",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the seal used for pressing stamps, press onto Yellow",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "66a52f7f211f47da8733e099a1fb3e33ae877bf4e8b0becca8f7315b63424320",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Pick the smooth stone seal with writing and press on Pink.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "50645dc3215c562e978e813542bd00e83d17ec8cff62dbac382944f3331106fb",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Pick the smooth stone seal with writing and stamp on Beige",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "d03abe826c03579804afc283fe65aad0cb84330fdbfe4b678f033ae3f4bc9c80",
+      "python_rng_sha256": "7662161755f6e355fd784a288bdce1a024890fc3c434e3d95672e5895eacbaad"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Grab the smooth stone seal with writing using the right arm and stamp Beige",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "69d9bed48c6bb72151487d582fda3ad35bdb9272b4c90cea24593411905e539f",
+      "python_rng_sha256": "2928df65d57aa92f3244b8dec0863be4919c853e35dd68dd1373e5dc3c236c51"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Stamp Purple using the small rectangular seal for stamping",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "a7a0bbf6c042229436d8f915b7d39cc541686771cf3e5a0e32f4586a68efa6c2",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Use the left arm to grab the reddish rectangular seal, stamp Green.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "85974fc2034476235a634eaeaedc746d51ca4cb4c627b0510cd0cc9189d10d58",
+      "python_rng_sha256": "a1a2ca200ee45e6d96fb723dc01f8e5867fd108e6fef0780d20f8c81516b3f39"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Use the left arm to grab the round base seal, stamp Black.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "e972a350019818d01e017eede8c2cebf19ae66283400920da8606306bf9eb818",
+      "python_rng_sha256": "afd6af3986698b4884b31a5b85afacd2af4c61622198b119330ad72093d38a70"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Use the left arm to grab the seal with smooth texture, stamp Turquoise.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "d51e0de454354e48f9c0ad7a4e67d2a4a3f0f10f6dba152119e5a9c2f084cd47",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Grab the small slanted-edged brown seal using the right arm and stamp Lime",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "b18ab88bca5af668582302a8c668cb6cc85bdce473779bfbfd3f2672e7a5224c",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick the seal used for pressing stamps and press on Gray.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "780a0b2bbc1626bf809bdd908abed8595a86270873cf6c3cd1f38f4e3a54f94e",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Pick the small rectangular seal for stamping to stamp Yellow",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "b715f8a3b90f53ddeb5315c74b80dca4060a198ab81802783eb6d351dc55116b",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Stamp Lime using the small rectangular seal for stamping",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "ca384fdbc7a1827b2f73dcb3debb5f772ffd9dafb7ec6b9ad657b2508ff0626c",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Pick the red seal on rectangular base and stamp on Coral",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "10a850945cb930ee2b71a6e375bd4b6c103609812e13059e16734439bcfbdee4",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Use the right arm to grab the seal with black base, stamp Green.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "d5e5e598d821595758b0cfed5e1bcae98a0acef54f12d7606126f09b35ab2dfb",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Use the right arm to grab the small rectangular seal for stamping, stamp Maroon.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "25b247d4d12a3f26675bd9f1383aa49a431b32af696350bfd9c9eba63c428919",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Pick the seal used for pressing stamps to stamp Blue",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "22d8b12d9b07dd032effb962ea3eda8e1a25c5e6104a7366f08f93933a5d7edb",
+      "python_rng_sha256": "3ed2aed823132ddaef29204e5afdcb8052ca487d89e96e78637dcb4af9fef797"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Stamp Cyan using the small carved seal",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "e3bebdb7ee84fbe97360e7471b2d1bb1106c7cf243b34668852e9e0bea33af34",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Pick the seal used for pressing stamps to stamp Yellow",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "6a8dc8eaa6376893a9a51659566c068f78f104cf873ba6c93cd1edf287daa61e",
+      "python_rng_sha256": "20e50b2baef9731c256e857d47e74b054a5718b08f1bb00bf80be6745bdb9fd1"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Grab the small carved seal using the left arm and stamp Purple",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "c8a5777542a223f2def7850583bbf1b6956b524802b384f843b871af755c04a3",
+      "python_rng_sha256": "19f38d265968959ddcfd99c54aa998a2215151fef0272d8bf569a05a959f9d9a"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Pick the seal with smooth texture and press on Orange.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "1b10b9d3aa37ea7f96eec591b686af04d840c39ac12c43951e1ffb833bdaf605",
+      "python_rng_sha256": "057f8bbe35d49c2357fce7b635cf713fcc5899af4a80875f63bc99a50e04fa5f"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Grab the block-shaped seal with angled edges using the left arm and stamp Coral",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "fa0b1366e08e1f562a809205f2a5cd73b2a6b26bccd94ddce1afa49e7dc7e322",
+      "python_rng_sha256": "bdda8952cd6f1cc1d33e8cecc6ea9980439e66c8d894a5d2092e8fafae094894"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Grab the smooth stone seal with writing and stamp Indigo",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "9269677c3d93eaf0bf2a01ff25093536579f771a8567f2e4f9b4f08bf504b845",
+      "python_rng_sha256": "4ba466d3a560b01f43e896209cf2676fed57ea49c64e47af9ef753734c18b564"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Grab the reddish rectangular seal and stamp Yellow",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "0505dd8594f13c49227629fe4f9194c72b3d62f95ea32d706702f5ef655b98aa",
+      "python_rng_sha256": "921fa1a0c6cea6223381df99865f64e06fcd5194e6870998778709a0a7188f14"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Grab the small carved seal and stamp Tan",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "ad0f2ef2d147bab083c735544c81dd9bc2d9d9c66a48ed25294e03151508a5a1",
+      "python_rng_sha256": "6818715f0cf6d22ace281170e0aadf68286acd86b124f9671d8cc87035114c06"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Grab the red seal on rectangular base using the left arm and stamp Red",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "dd12ba5cbd97cca1aa6b0ac149d8e6e4fcde7a4aa7119bf6c4136abed34ca0ea",
+      "python_rng_sha256": "b1a5571ceb9193c6e57592cd50d522ac12d88e6b0ceecc9b8f87b701f16f6e11"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Grab the solid brown seal using the left arm and stamp Beige",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "b81e34feff985c969e4daee0f94e14f5f8342d4150dcae723d72756a2f6d8ae2",
+      "python_rng_sha256": "eabf3594b6c74dae5fe6c64d35660ea8c4f1d6c1e8799c0fa5e5f2a12c7d00d4"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Grab the smooth stone seal with writing and stamp Gray",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "33505803293b6447fd4231786c66926fbe658500f398f8f67f08888046ddbe5f",
+      "python_rng_sha256": "6c0985b5117dc5c589cf63a4d5e161c7aa525646533a5a3a3c3db8b4389d4a5a"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Pick the reddish rectangular seal and press on Lime.",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "6515f6e76f0cde9cac3088362b318a52ac19999255805bb8d4f067fc90e4eeec",
+      "python_rng_sha256": "9942c8d3b838ca533bb64cedb2d8e0f7e3341d266831ac673116bbb77c531615"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Grab the seal with black base using the left arm and stamp Coral",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "c6baf323abdc0accf328f21cfa09d4ff13e6ad8f172b7c4d6b0183d5648e3b88",
+      "python_rng_sha256": "beee05e21f841265e389b9fd271847ebb2abc87dcb3058ca7eb67c606894c3e3"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Pick the block-shaped seal with angled edges and press on Orange.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "349d1a5a960f5a5b33045891b5fc94aeef8558f59382540ab0f30020a81b3f3e",
+      "python_rng_sha256": "69ebec19d5d38b2fae7b6baec2729e5f059cda8bbee328e6587e294df125e63b"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Pick the round base seal and press on Magenta.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "5d15a1aaf1aeba2e66feb213d3b4f22c76d0ce6e7765fc070a3abbd3c3564136",
+      "python_rng_sha256": "f5720b38631a62d8c2ac212a3bf0fff3d3278e136d00ffd02af80f91a02031fb"
+    },
+    {
+      "scene_seed": 4300138,
+      "instruction": "Grab the red seal on rectangular base using the right arm and stamp Indigo",
+      "torch_rng_sha256": "9e431c2f868754c5186e6a5642ed688fbbcab62f371cd19ca8322e1085c48fb5",
+      "cuda_rng_sha256": "d8011999df0f98456525cfecb97ef5a78e493accb02d95e931eb9334354b0fbe",
+      "numpy_rng_sha256": "9a1ddf42c47f35a5dafcf972b39ded2fe7ab24dffc04bd487ac7be7c02daf1c2",
+      "python_rng_sha256": "0e927d98474dd0b4c64163ac0fac3ba4c6dea3d96fd80e760583c2c8c1240d7c"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Grab the seal with black base using the left arm and stamp Cyan",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "56db9838bd90ee31e4862f9861fb95f472bcccc0ac8d9f44223decf8cd93ad99",
+      "python_rng_sha256": "2a14caf6b2a252d1d59b3cb32b1294b8134f6380a8fea0602d2fdf6d9399361e"
+    },
+    {
+      "scene_seed": 4300140,
+      "instruction": "Pick the stamp with beige handle to stamp Lime",
+      "torch_rng_sha256": "08e62c895a5228ed6235c0a0e513b95ba40315f236812abf0ddcab53ab64a0a9",
+      "cuda_rng_sha256": "dc983b701a18e6024849f363be7c2362fdf477daa2bc5dcaca5e6c5a7ec94176",
+      "numpy_rng_sha256": "e7603bd6e52bd23d5c97145d538bc474a6dadd1c21b0c9ce9ecdb7c4bb31452c",
+      "python_rng_sha256": "ad4f6fd6cd34eac20db1c00dadaf5144a12284519cff42d7ee3e7e09421c0eab"
+    },
+    {
+      "scene_seed": 4300142,
+      "instruction": "Pick the round base seal and stamp Pink",
+      "torch_rng_sha256": "a3871e9431e5dc3cf8a5b53aa3d66e4040a9c3e0a801d9b0e3d5fb888e4b13dc",
+      "cuda_rng_sha256": "70d8315a7d4eaa2da4328d4fcc5663cf16498ec0c12d529547655e87332d23a3",
+      "numpy_rng_sha256": "ddda1beb9cae99afa03e1b8edc58b58c8285055ce217ee665b467da096f3353f",
+      "python_rng_sha256": "e2628712010ef260d5248d6035b1f40471f146da85285c12d26b130cb2792c63"
+    },
+    {
+      "scene_seed": 4300145,
+      "instruction": "Grab the small rectangular seal for stamping and stamp Lime",
+      "torch_rng_sha256": "b683e66766a9b5d4dea0d31730d6673534b8b5ec3d19136efd1198d03ebadbc7",
+      "cuda_rng_sha256": "fef39e2d88abfff6e14b4581cc68cc2ed94c87872b83aae49f9c1cb74fccbf5b",
+      "numpy_rng_sha256": "a25e1881f27f7a7359494f81bd22ccf5418fae91e8b155a3c07eba6ce1059a97",
+      "python_rng_sha256": "bbc2d472b6a787669dc8d9d9aec7ff356160c0baba373685174139ece3cd995e"
+    },
+    {
+      "scene_seed": 4300146,
+      "instruction": "Grab the seal with black base using the right arm and stamp Blue",
+      "torch_rng_sha256": "9029b573f59fdb7bb0eff3637836e57d82ab7671961ada6c575e51fa25e5343b",
+      "cuda_rng_sha256": "5e74c832057e7098935f77d59092c9bd50ac28e13615f0e0b81a08c4b650b6de",
+      "numpy_rng_sha256": "942922a96a73e41b573cbec54e9b23d4ea384ce60e8437bab856cbfbb1ee48c3",
+      "python_rng_sha256": "2d32a3c2d8b26e3f05e1c13adf2a55dfd2a5a857111a089fdde0c5f675bf569c"
+    },
+    {
+      "scene_seed": 4300147,
+      "instruction": "Pick the small rectangular seal for stamping to stamp Yellow",
+      "torch_rng_sha256": "504e12686e64e81f42e947b8978ab99c9bfb01f6e13c486fcc9b0daa74612c50",
+      "cuda_rng_sha256": "0ca42f2b4b85b5ea23700b6c154156e3288cb8719d2d86b383d5887dd4dfd700",
+      "numpy_rng_sha256": "1dedba108722967e1f61461d2ab561d10c788beb8b7f0958cac3cb6730e27bbc",
+      "python_rng_sha256": "5899b144335f59ff5579254662a66e7ba668d5c41ef7977c5def49a2f8a03c39"
+    },
+    {
+      "scene_seed": 4300148,
+      "instruction": "Pick the small carved seal and stamp on Purple",
+      "torch_rng_sha256": "c6e2e370b9e81d9e1f1c9955a89f3317d772bb80033c16e178f3d2ac6d48e007",
+      "cuda_rng_sha256": "744b180f6074ae53be1515a9762514a7924985233a04f65e095d8f5c1a28ee3d",
+      "numpy_rng_sha256": "893eec4171192440daa4698951a8edce9cb8f07a34d9f97c3cb20624a7dad9d0",
+      "python_rng_sha256": "0ddaa7e017c42999ff4bf1e391ee7548a09e0929797454ca2485c6b255912205"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Grab the small carved seal, press onto Teal",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "1ff741af28e2c0f080dae9a89f4699672341d94b47aad690feec5d5c14095238",
+      "python_rng_sha256": "681a9d67b24747000f8259efd83f90a840b05d6543e701c4e2bdb19348858763"
+    },
+    {
+      "scene_seed": 4300150,
+      "instruction": "Use the right arm to grab the block-shaped seal with angled edges, stamp Purple.",
+      "torch_rng_sha256": "94d6754195ce8eb8f4d70abe0b25b734004ae099ca28405446724b1fda828517",
+      "cuda_rng_sha256": "246b4c619ff8b572a14120a278a646b34049b11f3dfda8e37dabd673f3a784de",
+      "numpy_rng_sha256": "0b32df151ed8c907ea8df693cab3bd86e235f298247657e6224fa6f245318965",
+      "python_rng_sha256": "30c3b9bd19781213218d45b70123c0b6abd9437d48bd3b44b7e16f97204dbdfd"
+    },
+    {
+      "scene_seed": 4300152,
+      "instruction": "Pick the seal with black base to stamp Tan",
+      "torch_rng_sha256": "c35e9d0e050a186527079923e82c8638863e4ef916cda4d3376e627d0e15b80f",
+      "cuda_rng_sha256": "5176cee83286e95595ccd515ce48e8673ccd657cfbda7dda2a2f78f6fc35b968",
+      "numpy_rng_sha256": "23a8b96164fb6ec99154ee6e0316360f3bb40895297bba75f68a7d4187ca043a",
+      "python_rng_sha256": "6ddaa09a1168cb913a7ed2f28bf37c66397191c2d8498c54e20ad6d34ddd2575"
+    },
+    {
+      "scene_seed": 4300154,
+      "instruction": "Pick the small slanted-edged brown seal and stamp on Cyan",
+      "torch_rng_sha256": "80037ca12ed9b7d866016ada5a8af9f15e7d6fbe48a1ce63fdb8a8ecf1810318",
+      "cuda_rng_sha256": "9435b921fd44a9e63f23beb4cdcb9ffd43521bdc49138f7aef17facb02f9a334",
+      "numpy_rng_sha256": "9c782b64b0a74a136e225574c7260c48fb0761c1fa0274b9c0ab61db8123270b",
+      "python_rng_sha256": "80dbd4aaf30e3073786a3f99469989afd18bb35e36a096ed0b9d6b7ad60aac32"
+    },
+    {
+      "scene_seed": 4300157,
+      "instruction": "Grab the seal used for pressing stamps and stamp Maroon",
+      "torch_rng_sha256": "56f4d05a99060955f891b3db3cbae774c64f9d9f399b60e863ea1c5f56c9fd29",
+      "cuda_rng_sha256": "346a34a0e11d40c3862a23ccd96529ec10c0faf1b88bbf96ed858b2891af3d9f",
+      "numpy_rng_sha256": "54f7a457934174cda4e08c3d532f37ac254b6ce90a04854ef867379fe9a368be",
+      "python_rng_sha256": "0aabeca92597ce5a9e3e556223ed0961b6a877b568a884c0715108699383b80c"
+    },
+    {
+      "scene_seed": 4300158,
+      "instruction": "Pick the seal used for pressing stamps and press on Lime.",
+      "torch_rng_sha256": "a8e19e9da7a455d60326fe0ca5e82ca893bdc6e90b7549b140f5899fe3c96cf9",
+      "cuda_rng_sha256": "2d396904fe6e25c007ef3706d321633688ad5ccc8f8ac70bd974847a2027bb46",
+      "numpy_rng_sha256": "106802d33759eb3e451de9b51354ac28225a56bfe5412db15405388cc22ff1fe",
+      "python_rng_sha256": "2298d5c90c2fd6594611dbee5f1fd87472b45218c4cb7708c8490efad2a5b944"
+    },
+    {
+      "scene_seed": 4300160,
+      "instruction": "Grab the solid brown seal using the right arm and stamp Blue",
+      "torch_rng_sha256": "476d10bdd9c02eab677006ba7af05b7cb0ec76ea926a44c9d0b77993995ec73d",
+      "cuda_rng_sha256": "2110a79bca68dbd5ede5ac228bdbd7df453adff81619b022bdd8a3fa4fa7ee71",
+      "numpy_rng_sha256": "d32e45b708bef5dbd440f7aa675cb386cf716edcbcf186e539835463d4880d5c",
+      "python_rng_sha256": "f78cce1be75408e130dafec40eb671e011e88b0158a1310bf7538b57071fb1a6"
+    },
+    {
+      "scene_seed": 4300161,
+      "instruction": "Use the left arm to grab the round base seal, stamp Indigo.",
+      "torch_rng_sha256": "451d3bde33fe8922892f39895d6f9e6d4fdb1325f69975315fdc1511e750bbde",
+      "cuda_rng_sha256": "3e1bb84a7583a121305784551b7366ef11da5fed4546e07218a8fa94332bc85c",
+      "numpy_rng_sha256": "db9d31fcb7edf696a4e668bf69c65128919782fba6296e507d8bd829c509d6ae",
+      "python_rng_sha256": "e16c3ef25df6a40350b0acfd6b2f9cda9a848cf2b4edc9a38cfc839f06e96ea6"
+    },
+    {
+      "scene_seed": 4300164,
+      "instruction": "Pick the seal with smooth texture to stamp Silver",
+      "torch_rng_sha256": "c8ced894b693e86a25e0b0bfe4787d6d590a7b88e6ca469503c4ed8b96592b1d",
+      "cuda_rng_sha256": "0ca53a1c0833fabb5332d8ce518378f8afc7f094b6e61cf7487061e75a2aebde",
+      "numpy_rng_sha256": "efb7cadc2306dfd9045f279ae4a5b05327d94f318b145e8c33ed68bbad2b3dbc",
+      "python_rng_sha256": "24ed28c4c2f12e7b12220a988492f6dca4fead8c72e0e087ab1efb30e1e77381"
+    },
+    {
+      "scene_seed": 4300165,
+      "instruction": "Pick the small rectangular seal for stamping and press on Olive.",
+      "torch_rng_sha256": "d70a065e1875316ae78be4c60c91488115f0aa91b49bc2fabfe79bcffa75d44e",
+      "cuda_rng_sha256": "c2d607bd8f9471e78c57d3af2f137d653ae7f61082e0cbc1c36cb10f8c9484e5",
+      "numpy_rng_sha256": "a9574a3272bfd440e5b3a0bef68ce73a8180fd7bd33735b14952550a6e3eb92c",
+      "python_rng_sha256": "e2e90523f922e6ff5090779e044d4bc5e04e3a0e233fc0d19122c0b9d7d0a701"
+    },
+    {
+      "scene_seed": 4300167,
+      "instruction": "Stamp Gray using the smooth stone seal with writing",
+      "torch_rng_sha256": "6720ba098edc0abd09b1bae1fdca7ae99ab71b8eec0591e9ef0cd38a296b0b98",
+      "cuda_rng_sha256": "349a9db7712b4bbcbc70fa35b9e6f24df830611fa21f9064e602b73fd90ba611",
+      "numpy_rng_sha256": "23e3820fd8dccf39e7a8d8cacde8f84ebf898bc763f736c33b2731a1b3834096",
+      "python_rng_sha256": "cb9b3a90b1f06f4e8ac9f312cb85fbeee5920da29f7dd682788338f82df8a819"
+    },
+    {
+      "scene_seed": 4300168,
+      "instruction": "Grab the reddish rectangular seal and stamp Pink",
+      "torch_rng_sha256": "8fc4545d7906fbf7de0b562466f976a80dae774952f9a537e25be353dd0ec687",
+      "cuda_rng_sha256": "3a6e794842f5a2b5caae08d30db841b1a7f4eaff7f65409e2a02aee06e27345b",
+      "numpy_rng_sha256": "40ea8a11c3722ccb8cea74f0bcd4744550028205a21d4466b2eb64fad87e628c",
+      "python_rng_sha256": "c6883e7d3a967cc3e39d9dfe6ab72a70415c7f708d4c0dcb4598876f782b679a"
+    }
+  ]
+}

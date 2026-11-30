@@ -1,0 +1,805 @@
+{
+  "task": "place_bread_basket",
+  "episodes": [
+    {
+      "scene_seed": 4300001,
+      "instruction": "Grab the rounded oval bread and drop it into the white basket with beige bottom.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "74e3e00df4402d64391ed5eacc6584906f238fb6030302840ab80241b1796adb",
+      "python_rng_sha256": "52b59ef5cff1ce11c8eabfc105520f1fae6320dc5b5eccb62a6482c6472f6b56"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Pick the oval bread and place it in the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "d00480aeb89ed4f653ecce9411aa41a5f3e613228da3ed9b80bdb9533c52caab",
+      "python_rng_sha256": "e62e9a72e1b4e6a5a6c22b852e0d5505da3d68e572be683f1fdc5062457dbd9b"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Use one arm to grab the bread loaf medium-sized and the bread loaf with soft surface, drop in the beige breadbasket.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "7e772732886dc1bc7a6327c5b2562b2ae1929640f9c6f552083e4f9e9f027f63",
+      "python_rng_sha256": "124e5d0c42a41b3a1e858c7ec4c0bb297f3f543597cfb11383cac49228518c91"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the rectangular bread loaf and drop it into the beige breadbasket.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "09dfbb0a4f4545e69439cb9f04e15f5e6c7b15371e65bff5e2c998c74c9bdc0a",
+      "python_rng_sha256": "afa2b1c62312fd3c876f24b7784af667f034f54c23acf089910f43a8d68873a8"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Place the palm-sized braided golden bread and the bread loaf medium-sized into the medium light brown breadbasket using the dual arm",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "45c15bd24b377b840a5e3a825bc6577a20f4106afc958b0ddc284fe95b036adf",
+      "python_rng_sha256": "1850dd36af9e5d1e8906d3aa83371980bff38e5fed7e1b273fbd1ff981b5516f"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Use one arm to grab the braided top round bread and the rectangular bread loaf, drop in the round beige breadbasket.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "1a8c71502c6d1e517f55751cbb00d4ab57d51a3d2ae7f7f4b2aa2f8a2fbc238c",
+      "python_rng_sha256": "2d7036da3dae5575baa6f5a75f63f41e6fd3e5e374d7bb278e31cbc685878130"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Use one arm to grab the soft rectangular bread loaf and the square bread with light spots, drop in the woven shallow breadbasket.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "74ad2193180702cc0fe9d40a404dc8437ccd048e0558d269f5d123e7f4d5a538",
+      "python_rng_sha256": "881cbcdd12800beb8fa2b4d9e2da2b04c5ad5cf22762879fa453cfa431626bb0"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Pick the bread with golden crust and the square bread with light spots and place them in the medium light brown breadbasket.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "849e3cb20cb1fd426402ce684fa91555b4f7a5d4cc6b5614aca853c98ac7803a",
+      "python_rng_sha256": "fd3f3f729490e0a5d0c6ea2c249dc1c8f42d9bf273b0b6064be3653e32e00968"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Place the palm-sized braided golden bread into the breadbasket with ridged texture using the right arm",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "e07f4c33807364f970737de4d9a077c3ba0d01fead9adb5cf76923ded7bee3f9",
+      "python_rng_sha256": "411f5ecd1371c7e6d5d23701a2a43d06450cd070173538638bed89bda8306656"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Place the palm-sized braided golden bread and the bread loaf medium-sized into the rectangular breadbasket using the dual arm",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "8c977a5f58d213cc88f384d161a893c924c6835aa57e4af206bbbac7b5189164",
+      "python_rng_sha256": "36c59902ae7c501f6f2ca8cb05cb320658ea4deb7332c66989ca528fcfceeb7a"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Use the right arm to pick the oval-shaped soft bread and place in the light wooden breadbasket.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "bacac7a5189bf3718cab49e88e7a87178ac35e6eee2e14f8ff6ca6217ee7ac48",
+      "python_rng_sha256": "d0f35ccd63fd78e6ec83bf51f2872f598262c21ad8aa0f0775bebbb34e39fbe4"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the round braided loaf and the small loaf-shaped bread with two arms, place in the medium-sized breadbasket.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "1c508d75c483c74eb73127466fb07772c106facd0e441deb2db5fa15b3a52cbe",
+      "python_rng_sha256": "b7c6ff6a5e45962f43b06e640445c575c3b8ea80e5f0cbef25d6792fcfeec441"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Grab the braided top round bread and the bread with golden crust with two arms, place in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "14be5ce695b4b1ff0bfecf5108c07788b626ff8002c38b0fd69a016f9d7e9bab",
+      "python_rng_sha256": "146f1b707bef87e195c2304a2499d86e71136adceabb029554b50407e5b5b4ec"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the bread loaf with soft surface with one arm, place in the medium-sized breadbasket.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "ebd2de6cfe1a6a26e746de2b592d65e85f5ee2cab8d9e0c50abe97eb364eeff4",
+      "python_rng_sha256": "c66f628de60a22983c4e988d4c8325a7ad5560f408ad54ff429c40a4500e304a"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Use the left arm to pick the oval bread and the braided top round bread and place in the breadbasket with ridged texture.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "95508b10a7205abfb55d7359180d32efd03aebc953fb832df999ddb140c205f9",
+      "python_rng_sha256": "ea16c908b31ee24ea392921858af180b295d66a6bc9137352a8a9d57d5a5a771"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Use the left arm to pick up the soft rectangular bread loaf and the small loaf-shaped bread, then place them in the woven shallow breadbasket.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "d28e5d225d09c67369fef260d3fdfa506815293f759aa331f6dd64afbbf0578b",
+      "python_rng_sha256": "fa8edc168bff554b6238af1b9e68a2009362f0599e2cf4fdbf21984ecb902e26"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Place the oval bread and the soft rectangular bread loaf into the beige breadbasket using the right arm",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "7e6fec9e67b689e8c52217c77fb4b86684507ea18a4aec2e491908ee66051bf1",
+      "python_rng_sha256": "35c2bb5d51cf81a7579343d6210ec19d5550d0c913a7048dd5aa65899ada51d1"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the spongy golden brown bread and the bread with golden crust and put them in the medium light brown breadbasket.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "20b12614668dc8b8c915918b7a76d313c921a8bbf3e75cb0489541b7b65cfecc",
+      "python_rng_sha256": "724c215de21ac231df3ec51d5165845888dee7f4a131eae81631211916a4eee4"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Place the square bread with light spots into the beige breadbasket using the right arm",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "b5f5699a8ae7418e77512d1066e6193bf94bfbf50330febaee0d94604383bb1d",
+      "python_rng_sha256": "5ad0c0e7a5c94e1292f855e464b09a649969a2caf95bd9b4e72e9f2e15d50a81"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Use one arm to grab the rounded oval bread and the square bread with light spots, drop in the medium light brown breadbasket.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "a87d7950a6581a78e67015da9209af4a9eb5c36a2d016b8cd8fbea29fcd51712",
+      "python_rng_sha256": "a72ec220b41d0fa709fb5e0762cfa12d46627866d7fea993bbc29ca5ad5894e1"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Use the right arm to pick up the oval-shaped soft bread and the braided top round bread, then place them in the medium light brown breadbasket.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "ed489a215ba06157bdb7654ef33a0b30f2e29edfdb6665aa12f0c342fd00b8db",
+      "python_rng_sha256": "e617632c8c792609f433aa35850f2e52915501f118ccced1f8a8bc4912765bcf"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick the rounded oval bread and drop it in the breadbasket with hollowed white walls",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "f24e22b79a6fd27cf7238eb6a1ccbd884261aba6f0332c39b47c93fc5eb03ab1",
+      "python_rng_sha256": "1aba4f3d7b66683b4827c9fef3f8089cdb601dc8ee356f6078fd0c3a620f5258"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Grab the braided top round bread and the round braided loaf and put them in the light wooden breadbasket.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "75176edee30907a7b1e04b015193f63d470516add020685eb8d8702dfd5d166f",
+      "python_rng_sha256": "0ec760fdedfa52fb8eefa5fbf37f65ed4cf14f81493aeeede9c37c2b1ebca11f"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Use the dual arm to pick the oval-shaped soft bread and the soft bread with golden edges and place in the beige breadbasket.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "379c44c27958d548ac03fa2dbe595da95669862f364dbe9c75c92bc9971f459f",
+      "python_rng_sha256": "2b9f49a8162bd782ee1a1c8ff039f120b6dbd981ff6b52e1ede37447a2c64579"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Place the rounded oval bread into the light wooden breadbasket using the right arm",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "193df6ae59b84d97182f4f95a2de8b05d5d8d22a8a9820f27f70a865a106ed40",
+      "python_rng_sha256": "adfaae835db8f492d6678d127483d7d3ac8735cc8a12a8bc1980695d55c6abbe"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the palm-sized braided golden bread and the bread loaf with soft surface and drop it into the woven shallow breadbasket.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "acf1d3ee17b581610d18200da198a9d636ac9fb24f258b31a6d11474f8eb7b0a",
+      "python_rng_sha256": "ad3960a70ffabe7358a1bacac30a4932cf8372f66581e84d1a3dce22ad69cb30"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Place the spongy golden brown bread into the rectangular light brown breadbasket using the right arm",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "348becf17520993f3b1dd05310b1c10c8bac1bca48a47e116239e7c749ea0e32",
+      "python_rng_sha256": "dc8e5dd78aaee60995e31d24e1557c3ced651b08351dacf8877fbebae201c63c"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Grab the spongy golden brown bread and the bread loaf medium-sized and put them in the white basket with beige bottom.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "87f85104bae62ab0197540e030646c89ef4806a43cb129919821fc97d2194727",
+      "python_rng_sha256": "10501cf53ea2fabf168091dded3346a221e80a77265ff7d4eb0a072002f5b584"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Use the left arm to pick up the palm-sized braided golden bread and the oval bread, then place them in the rectangular breadbasket.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "d01f385048cb2a677ed75d0efa0773ec5d0f7f07b69938ec59656469d7bdf1c8",
+      "python_rng_sha256": "7ca34f2ba42523aa98f8bc11c99a6ca669497bd876d82d026549552b489a8d22"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Use the left arm to pick the palm-sized braided golden bread and the rounded oval bread and place in the rectangular breadbasket.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "069eefbf3418172877cb5d129f77265b88d373b8a9e95a92b652075f4964938c",
+      "python_rng_sha256": "ec8e1189d3ddfef2a175607cb705d95d07c242c1231afa4e4ecb663f6839102f"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Grab the bread loaf with soft surface and drop it into the medium light brown breadbasket.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "3da906abf7cda44747a5611a4b316103e776ca45646621af4188a7151b1554c5",
+      "python_rng_sha256": "1d07dc06dd02f4b7782510fcfce3089e55ae4c9514ce211b58e8b7de60728d21"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Grab the spongy golden brown bread and the soft bread with golden edges and drop them into the white basket with beige bottom.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "dbab9c558ab2c226925cbf7ab0de084c5facc12bd6166de39918f5aea484e8ff",
+      "python_rng_sha256": "05e662c0d07aba89956825aeb53b115646ed7b41e8f6773c5c0cc3c6f7c41ba0"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Grab the oval-shaped soft bread with one arm, place in the breadbasket with ridged texture.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "d3b4a5af7bb93d55d15a0b789b9f72e4f9b90152f81e2a3adf282ffe45b2192b",
+      "python_rng_sha256": "77622e29d2521eadf9a5feee98f3c1518ee61449dac4ce5f8c13ee3220ba4382"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Pick the bread with golden crust and the oval-shaped soft bread and place them in the light wooden breadbasket.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "84994299776ff2588ba79bc0c80a887f8b7064c84e88857f2c112097179f3bb5",
+      "python_rng_sha256": "a71b2342794a148413e8ea2edde5548dcbe0ea5ea1fa11a1500be6bf35cd54d3"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Use one arm to grab the square bread with light spots and the square bread with light spots, drop in the beige breadbasket.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "43004971e54ec67127f8b6761aab04e1864eb47815955e522f6f0aa9030d2441",
+      "python_rng_sha256": "9929bb278ae221a2dd7bd3a2b7a6df1215fd7433fc2174af5b23f636de841e47"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Grab the oval-shaped soft bread and the bread with golden crust and drop it into the medium light brown breadbasket.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "443a78ea9c0ecae2e3e49499f417b100199c9a292d6b00af0fe0a8eb7722fe74",
+      "python_rng_sha256": "7bc333475f406b839b1fb04a6a95df28438aff8a639c0e1debb6107a14c321c3"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Place the oval-shaped soft bread and the bread loaf medium-sized into the breadbasket with smooth bottom grid sides using the left arm",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "943d59240a9d64871be213e31a45554446751319166e786c538d2e02c0fa4454",
+      "python_rng_sha256": "7c80e318fd93c17026725aafcd01f03fb089fc21d26333fa0763b5fafef17837"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use the dual arm to pick the round braided loaf and the bread loaf medium-sized and place in the beige breadbasket.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "95e25f7f7dc0cf212143b560ed09eff2a37714b911b09e429add6173f5d6f770",
+      "python_rng_sha256": "d7196716fdcc820342ba7c76b15142bde26553104d5feeec04a41570068fa387"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Grab the rounded oval bread and the small loaf-shaped bread and drop it into the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "947b1b7aeb1830f175c8ed19ae4de3ff1036708ba0a26fe991a7bcc80003c349",
+      "python_rng_sha256": "4345e7e04dbe92c2170b1606fe6ead6a9ff811dd75c18e494370c0d27caccc08"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Grab the oval bread and the bread loaf medium-sized with two arms, place in the medium light brown breadbasket.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "9d518e305affa5a571e5e5d18e92525ef9fe6355ba72d66309d35d0eff35ec8f",
+      "python_rng_sha256": "7b77bfb1bc6dbfb8ab1a0c4baf9eed1c2ef8c3c61f804f9755f80f9dfdf776a3"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Grab the soft rectangular bread loaf and drop it into the beige breadbasket.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "9141c6325876d7805043bba6a75132e3d05457b7da697c2a0e602b48689a8498",
+      "python_rng_sha256": "ebb3da7dd2479efa9043a662060d48224d9b077dcb1ecfb010dbb53b4177a6b4"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Pick the oval-shaped soft bread and drop it in the shallow rectangular breadbasket",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "ba6eb55662242012f905ade860274723c34325bb0b6ce36b4474a5dccc69d6fb",
+      "python_rng_sha256": "f0b356b9e634c7fe843628b96a56d314d11252236ee90c9a9b1344b2cb975bd8"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Use the dual arm to pick up the small loaf-shaped bread and the palm-sized braided golden bread, then place them in the beige breadbasket.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "dde5662d8c6bfd4c3cd97628cf0ace51200d6b57fd0eab44f9eb78a1ce0a6157",
+      "python_rng_sha256": "72d1ab22bf03931fabdcc5b406826146f1142fbaccac658022779e9ad61bf731"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Grab the rounded oval bread and drop it into the breadbasket with smooth bottom grid sides.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "74e49740a39578bddeff039e707abdef7d8a2468b8431b2289f7a98bfea8f899",
+      "python_rng_sha256": "6a1fc1d08bd3b8cbd9d8b7ad54e649f06a9334bc649026d3e5a2f126b9530b1c"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Grab the small loaf-shaped bread and the bread with golden crust and drop it into the white basket with beige bottom.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "df5be362945a1942e7131d4e038c18aa56b5fadf187402fab70e8f82cdb2a829",
+      "python_rng_sha256": "644dba1fcc894c73ec91b7437057476be8a58bfaad0606a1488cc8aad83826a2"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Place the bread loaf with soft surface and the square bread with light spots into the breadbasket with ridged texture using the dual arm",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "e68b8db01313706f977fbc9ebbb5641604d86be7ab72ba42ab496829fff3233a",
+      "python_rng_sha256": "a5f776fb4167cd4d5253f3abd1a5fa7552ac95aae040ac1d0e8dbf34402a8cf8"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Grab the square bread with light spots and drop it into the woven shallow breadbasket.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "4d5ebc55e0f9727e835a2fa07f972da5f5d8564bdc4dd6b728903167cbf601a0",
+      "python_rng_sha256": "fa6c540541ec38d4d88400a93434cd6ecf6b7943e85eea4ecf18fed73db3c018"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Grab the palm-sized braided golden bread and the palm-sized braided golden bread and drop them into the breadbasket with ridged texture.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "27ab5ef3c46b478399488c8607ef56ab7786b390ff8cf0deaaa2ab7d4aa41602",
+      "python_rng_sha256": "0b6a9b320b023bc58b5baa8f95b689dd3325a7245edeb13166731c1ff8b0c6aa"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Grab the round braided loaf and the rounded oval bread and drop them into the white basket with beige bottom.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "59b3e7312757cbf20f7f26e19260c615018852549924e8caea11850301182737",
+      "python_rng_sha256": "927aa444d78ff1a06cc0e2c31aac731e95ced56622a5298c4f7c7fd1ab897eb6"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Grab the oval bread and put it in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "6182d39bc328705af35169e9728da3c7652960ebc930775302bb0de7b729a473",
+      "python_rng_sha256": "85e338e74b7c72f511ab7cc899a6c5f355ad024a3798f409a1ae30ec0c384666"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Grab the soft rectangular bread loaf and the round braided loaf and put them in the beige breadbasket.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "04b57c7ac3678046e724d13078888e1246faeefa9c783f9c73d083ef9496a604",
+      "python_rng_sha256": "98759fe5f2fd4efc20f816d11ed8a8c6f49580a60bfca1dab6e42e72b24039e6"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the round braided loaf and the rectangular bread loaf and drop them into the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "0558986d71ce071499ad782ed3f481231ee0670a08166cc95175fc2e071021dc",
+      "python_rng_sha256": "152ffe6342896a45ccdd8d86c7ed86167acfd845c4f13cf49f93e25bafaa73af"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Use one arm to grab the round braided loaf and the braided top round bread, drop in the breadbasket with woven pattern.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "faff436174b6397f16819046699078f90a0930a417b0bd0d76e125783f17412e",
+      "python_rng_sha256": "983668624d4530756593e8bac32d24939d444518bf493dd5071483f99ee71b22"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Grab the bread loaf medium-sized and drop it into the round beige breadbasket.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "d6f91e5284531679a1860fba2a9481c7575b07abe5eda4c58b6ec6eddd569f25",
+      "python_rng_sha256": "99d92fbbfdbc0b82b19cdad74fc07950a5ccba797053702dc0d89d3193a0723d"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the rectangular bread loaf and the bread loaf with soft surface and put them in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "b671495dfd087dbcb277cd53577dcc09c7f2e4b5636c0d34e25b7ae2b5f01d77",
+      "python_rng_sha256": "8376cf5375a6c2677f61d041bd2a2bad20411ae0c1367b1d4704b9b6f6c0fcdf"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Pick the rectangular bread loaf and place it in the white basket with beige bottom.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "10fcbdc2e55ef6610b5787e268970ceb04265aa93650a3ce02a7cfc0d869864c",
+      "python_rng_sha256": "e91f599a158b9a543e21d1893e2f00ce31f3ef42097bdfb60347a1691e69db81"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Place the oval bread and the bread loaf medium-sized into the white basket with beige bottom using the right arm",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "f54ce02c99eff37f20d3a074bb444b3189b61cf39216c7959ee9691f5460bd3b",
+      "python_rng_sha256": "ba3b7e9c6655833ec97749edca66a253c41165720f6bc241a822d4b19e432798"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Use one arm to grab the bread loaf with soft surface and the bread loaf medium-sized, drop in the breadbasket with smooth bottom grid sides.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "3fcfc98fcc7ea44547a5cace6e9ea3447e45c4d25f1f295a231494880df3bdd4",
+      "python_rng_sha256": "cc92927804d596ea18233cb5cc6a741cca770bb7161a2a471647e60382a85148"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Grab the braided top round bread and the braided top round bread and put them in the rectangular breadbasket.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "3791cbced485498bc3c0ca658a60ec1d4fda1e3474a6f7e332175c2af25e9bf1",
+      "python_rng_sha256": "c09f4f10c20f03978fb2e695419b7cc7542d9d26b01202136d57730ca7a69fd0"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Use the dual arm to pick up the rounded oval bread and the soft bread with golden edges, then place them in the breadbasket with smooth bottom grid sides.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "61d44c4730b988ca991318f1a3fa89f3f11c74795d6259d6b4c431a5dfa7e9a1",
+      "python_rng_sha256": "dc6651c99c9310bb89b3373db345aef2ec0fd1035d063a6e29e451c148bd3452"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Grab the braided top round bread and put it in the beige breadbasket.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "3ab4b0b4e404c4f1252cb3e8f1e72a6b4a738470bbe1687af922a81c3a1652cd",
+      "python_rng_sha256": "20f3bed60f8def5f2b88dc16abefc2e24dfc617ede57c660a3879f51facd0cb1"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Grab the oval bread and the round braided loaf with two arms, place in the beige breadbasket.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "cdadea44fadea1a4bb2cb58019e83545903417a214f3405fa187095b5e0fa819",
+      "python_rng_sha256": "6ad628f4920143ebd270246372a34064ce0a39342bb6d786caee176e4c89527c"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the soft rectangular bread loaf with one arm, place in the medium light brown breadbasket.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "f6ed6ba7d67205d45853d7e3ba543888e2f2b762d8a3de4b0f6cf1f08cd2691d",
+      "python_rng_sha256": "7a46be25535977c2054929bfd8fc9258c8cd5bc82c6fa4ccf67c51b1aa7ba446"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Use the dual arm to pick the soft bread with golden edges and the small loaf-shaped bread and place in the round beige breadbasket.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "93b102c3b7c038bc5941e6aa5d35903d85bb7cd5749bda87d1ff492f5d56d15d",
+      "python_rng_sha256": "d9c0281e4d2cdd88e1a355555502ea6cf3843965a7e5b447890f352ee1715ae8"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the spongy golden brown bread and the oval-shaped soft bread and drop it into the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "f75a9eae918123dccacfd3afb3235885c61cc20d1e88801386345ff465658036",
+      "python_rng_sha256": "be10c2e69df228cd84e4c07c3d40d3c391df94fa79c13a944f33214f7632f7fa"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Place the rounded oval bread and the spongy golden brown bread into the breadbasket with hollowed white walls using the dual arm",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "1ca7eb8f074113192be3a32eda6ef6a470f72c4390e2989a77e4777169fe325b",
+      "python_rng_sha256": "f9055772a4b820a6a9a69e1d80f35e58058c866f3268cf3f963b5aeac1bdcbb3"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Pick the bread with golden crust and drop it in the white basket with beige bottom",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "94d4da450b32cb3c9f44f39139c8f29106450db73c18861dbbea531942baca6c",
+      "python_rng_sha256": "10bdc361393da6d62d70cdb095f2ce6170f409dc1dfd7849658c26a93b5233e0"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Pick the bread loaf medium-sized and the braided top round bread and place them in the white basket with beige bottom.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "fb3a0c41946c56159081bac7dcd2dc6043ded6dd2e70bdc94fca4fc5e83f6ce5",
+      "python_rng_sha256": "727ce5588cddb67152954606ab7c0fed4247a8ff363bbe3d188a69c4c7fc1dd8"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Use the right arm to pick up the small loaf-shaped bread, then place it in the breadbasket with hollowed white walls.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "c8fe5587434d8dc72a67cf8112dc52f9c3b4f4bd1574a7657338d4c1ade29cd5",
+      "python_rng_sha256": "0871099b5018a7b337f9d5a38a60f47dfe9c991961d916215b7d99742a828e97"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Use the dual arm to pick the soft rectangular bread loaf and the palm-sized braided golden bread and place in the light wooden breadbasket.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "77fb2d1c01bff3146a808f191f530e9ad81555da58130df01ef7adc769d67a5e",
+      "python_rng_sha256": "a9bebd9cf2aa0f30f717fd864f7922b012403d8cc3d3f4881c1b1d5c54d91f84"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Use the right arm to pick the spongy golden brown bread and place in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "4721a459dbaf07849680a8e2aff13c3e2565280f786721c4794fead7d3118ba4",
+      "python_rng_sha256": "d826476ad9081bfae7d803b5ff4f417a9158e7e059814cb03cc4e3e32a7bf4f0"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Use one arm to grab the soft bread with golden edges, drop in the breadbasket with woven pattern.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "efe967cde813a0b699be815e6c30d57e1ce55fcf9eccf4d3e5cee6f27adefbc9",
+      "python_rng_sha256": "3faa835d908913a5effe98dc69954c41bf7a850ba82bb85e8e7970550082bd02"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Use the right arm to pick up the small loaf-shaped bread and the round braided loaf, then place them in the rectangular breadbasket.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "2649e200b6935d12b2dff41c6e035a765fa6b7f677f7160e4d7ae706dca45bae",
+      "python_rng_sha256": "e105c9248800c70490f3899fcb36ddc1806801e06974cd236d7004263e745734"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Use one arm to grab the bread loaf medium-sized, drop in the rectangular breadbasket.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "9e852a4a549b8c4f0e9ccfde9a72a021dd6d12fb87531751e6f26367822fadfa",
+      "python_rng_sha256": "0c7e50fc664d0d1958846b8c482653e5f34c4e28d2bdd852b6eb59abd4bd3c8c"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Pick the square bread with light spots and the soft rectangular bread loaf and place them in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "8082ea452b47808f48b7efe012e9018ca4735b90a554744b82a3d7fcdd057c3b",
+      "python_rng_sha256": "c32db33d4ebe622f0f38198470e3787ab289aca080d1c53797e69b8cee92d804"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Grab the spongy golden brown bread and the round braided loaf and put them in the medium-sized breadbasket.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "dcfe47dc0932aa191693fafffd95d94413c1a9636925ec33af11f00fc1fec9a7",
+      "python_rng_sha256": "8befb7e39c561a6d23cf6a5c88298de3863b86f34bfeb3e3e2dd4556784242d4"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Use the dual arm to pick up the oval bread and the palm-sized braided golden bread, then place them in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "d55dfd9649cdace06d16516a8a990bbee6f30e3035aeb5e06842d139437f6947",
+      "python_rng_sha256": "cf58850c75b92cd26e16b727bfb66da68866ba618cf3140a9b397f8d9f83bf50"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Grab the rounded oval bread and the small loaf-shaped bread and put them in the breadbasket with smooth bottom grid sides.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "01e62f73e38df47668d0955b635a89d858bc4e93aeb67e6c35a99e545161aaed",
+      "python_rng_sha256": "3ca4bcbee096287d3282395026fb27c1b3c5c08021b760ce389d2540604adc00"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pick the soft bread with golden edges and place it in the light wooden breadbasket.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "12f1589bfa3b9f5c13f50266e04da0c0d2060659987fad9fa4b2556c614a45ee",
+      "python_rng_sha256": "e0d5805a9e88ca947b8c3b79eab491de35fbedcbbddd2a27a8f7eb80ec87941e"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick the bread with golden crust and place it in the rectangular breadbasket.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "c3999298ecd563b634d7e7f6cdf49b4a9bc9239787f36947eb167217765f0789",
+      "python_rng_sha256": "422ad171b411f2c319560146c187227ff4d3e7b27c6bff905fa7ee4376f5de1a"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Pick the oval-shaped soft bread and the braided top round bread and place them in the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "fa8442c9eafcdc6a2b3e81c52357312883b1d1c9d73f575a36392676977d6f13",
+      "python_rng_sha256": "23f3402efe1285e25a87e92dd48ea208ea60f6dbc2f4a9319dda5b12db07ec87"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Use one arm to grab the rounded oval bread and the bread loaf medium-sized, drop in the beige breadbasket.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "0ac6e70f62461f6b3d116142d73f84faf7efa700431d8e5624737c05713254bd",
+      "python_rng_sha256": "7aa7a6aad45b1663b3ab6260712f7039d6e0bf9a229e05d28ea6d28a94e77184"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Use the right arm to pick the soft bread with golden edges and place in the round beige breadbasket.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "365b1c7a59aa83fea7889bf14301c6994341e199beda3b0d9f488ac8bb431c22",
+      "python_rng_sha256": "738a6f6dbe803e67faea2cc0d7e33c12372ee4f600e55d51b9fdea26a9614647"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Use the dual arm to pick the oval-shaped soft bread and the soft bread with golden edges and place in the round beige breadbasket.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "4d9cfeba82a58be5b085590cc21d8848e647878b8789085c7e59fd2dd857570b",
+      "python_rng_sha256": "4926fe572e75dce5f9f2d7718abb55342bd0af11e320b22602d3545cdf02f071"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Use the dual arm to pick the bread with golden crust and the soft bread with golden edges and place in the light wooden breadbasket.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "c6200bea94335a9a5eec166d7a8252ae95080dc72183ed7b04a0daf8bb167a9a",
+      "python_rng_sha256": "f94109bc782924cb2a7a9c1d46ba697cf351df7c599b5ad22c454ba589503c8d"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Grab the palm-sized braided golden bread and the oval-shaped soft bread with two arms, place in the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "bfc072ae2fcca804ddadb603bf1fef2268b615ad2d890d755337a32b7d806584",
+      "python_rng_sha256": "b355e714a0b0a561f534582222fc6f30dcb8ce684349502c568896238c713d97"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Place the rounded oval bread and the oval bread into the medium light brown breadbasket using the dual arm",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "4aa7a99742d7e97c5a287bf23dfe4c5ac13e74327085efa00786a6c1c0b0d0a6",
+      "python_rng_sha256": "18d106e72b81afb22cbf2553f9408d07a50078bbebfcde3dad78a0e711c78006"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Grab the braided top round bread and the oval-shaped soft bread and put them in the medium light brown breadbasket.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "5214ce81b3d2d789cb0025d7df3bd572c184cc48330cbfb1a86d2417d26e5aae",
+      "python_rng_sha256": "3164037d46328fcc55847fa46f64f828522d2560e4f77888ef6d15feca1672c8"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Use the dual arm to pick up the soft bread with golden edges and the bread with golden crust, then place them in the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "1e7a7f0a809e87855f8ecae80708c3f5a6bf93cbf52622d63b0c2be5a8cf40f7",
+      "python_rng_sha256": "dc778f07f5b3a6f5b35db20f3b21074cc0fff4b5a1df4322f9e79b694fe8c0ab"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Grab the rounded oval bread and the soft rectangular bread loaf and put them in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "b55592d8aa79d0f87fde2d3c1c24c13e3d0bbd37944336001f8fe4afeed45261",
+      "python_rng_sha256": "8333a48e848168796f70e7b1939f82f58c0a9abb6ce11e371a65a79463c834fa"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Grab the small loaf-shaped bread and put it in the medium-sized breadbasket.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "6272e620f2f0a39490d3652b9fd9df8c367bbce72218f69ff3832dbc2689899f",
+      "python_rng_sha256": "f787c5afe27963baa7188d397ea6f09edef2f7da5069e9a449fd7aab5020a965"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Use the right arm to pick up the square bread with light spots and the braided top round bread, then place them in the rectangular light brown breadbasket.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "2dc5c10266890f6b6e46267d626584395dccc6f735218ced3d9eb307d132490c",
+      "python_rng_sha256": "80d19299d4c1342ebafec3beb3cb27046ce5b28624a48765c345571a1786d062"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Use the left arm to pick the palm-sized braided golden bread and the soft rectangular bread loaf and place in the rectangular breadbasket.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "bc9d19e708be5d4984a733a29366ab1c0d2f0b5c6feb4bf53502e1a1a7daa5bc",
+      "python_rng_sha256": "622cc4b0b68940a899ab07cc69abf31eae9d656178b68a5de9ccf3be73d2571c"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Place the bread with golden crust and the palm-sized braided golden bread into the woven shallow breadbasket using the dual arm",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "8d95243685207484c41ce157ddf64adb89eda28d48de7cf5fc78e1a794d43e97",
+      "python_rng_sha256": "24c9bb0ccccd5424991390fb513ed6ad661110d07f3e446432417d319d6ad227"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Pick the oval-shaped soft bread and the bread with golden crust and place them in the woven shallow breadbasket.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "6f3d9e4b57a57fa3adb209ed72331e761300e681afeee3ddd438ea78ae142f92",
+      "python_rng_sha256": "79acb3fcd8a9382bad4eac0b66513abdf78eab13c8e0b9b97ed7aa208ed4bb64"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Grab the spongy golden brown bread and the rounded oval bread with two arms, place in the round beige breadbasket.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "b7fa904a3e1d6d36d01a86bc1fd88b13b0819af00fc3fdd3f38f013c5b387da8",
+      "python_rng_sha256": "84453b6f9601a30ab07a0c935d8c20fd13afa994251ce2a0b4e7c782eff62d06"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Use one arm to grab the oval-shaped soft bread and the bread loaf with soft surface, drop in the beige breadbasket.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "b823c743e4e773d3ad8f5596d0b00996386066bdc6314cfebc13002b993c2881",
+      "python_rng_sha256": "6157066eb56570b2975e96b064f0cce181cb57fe35dd15f4d5835d82d41368c2"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Use the right arm to pick up the bread loaf medium-sized and the round braided loaf, then place them in the breadbasket with hollowed white walls.",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "f85484a996884e91ee38fdc5c51c6b6c86968b6b7ee680db7e972a2c609a4a1f",
+      "python_rng_sha256": "c1d990d3957b8b4cf5b96d6c8d4add77307b15caa0bcbcb615d1058c5c06af60"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Place the rounded oval bread into the breadbasket with ridged texture using the right arm",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "3720f8a326e2bab07f19123eee77f15725c3290e22c4440757bc5e1cce491493",
+      "python_rng_sha256": "7acd86e12c835fe2cf8a7fd8ad52049ad10e2edd3e56a15e8e88ed98373a7df0"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Grab the braided top round bread and the round braided loaf and put them in the shallow rectangular breadbasket.",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "dd36c597ed7126473e5a8376a675c697e599e50d86bc7607381115ab0b44fa7f",
+      "python_rng_sha256": "4ec71e40669edb862a58eb4e3af43dfeb9568eb733078b63db1e91d63abbe3db"
+    }
+  ]
+}

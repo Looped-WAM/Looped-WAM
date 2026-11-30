@@ -1,0 +1,805 @@
+{
+  "task": "handover_block",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "d98254ace02f38082408ddd7a1beaec83f6c7b1232852d9c53f0b36442f53b71",
+      "python_rng_sha256": "ddb6e2e2a417e892939f169a57438f99cf1883203c8b1eef970c92b075259d99"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Grab the red block using the left arm.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "877302ff25e4ccb5aac69f1f710d8572568ba3933414806d4d27a22c330377b1",
+      "python_rng_sha256": "ee377a2828e2efa949ee8c080f329c42d89aefdbcb7b19a6e9141124674bd112"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "03ea62313e8ba9bf402129c9849b200f2cf95958e348526c96d98240464685c9",
+      "python_rng_sha256": "3c0bde1545ec387d2cd17a4523cf94f84dc34ca7c595360464607caccd9616aa"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "fb38d3f8cea18d964d2be73532241c14187319aaf7d96c64d2691c207699b7d6",
+      "python_rng_sha256": "7bc24f4d1709834ad5933bb4a856eb773a2e4f92d96cb9e9172a42d4a746aeec"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "1dbc1d2ca0b6cc9a2e66228ce584df59d577d0334a47f9b22e2156066bf5f3c0",
+      "python_rng_sha256": "fa945814d9b4b8b93af2324c2edd1decb6d2436539faf76a0408e4f868582125"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "255d746df9e132cec9ef033d5389eac57c5591739904d88899c7095e0d63cf98",
+      "python_rng_sha256": "a481c644a182cddc744196e341c47f0657ee6c775fe384627241a2ac90f78365"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "303aefcc869cbcc6283d5bad02687e989d871de5b9d68801f721c26c30b28eea",
+      "python_rng_sha256": "0d83ba22945e028658431164145a41298f8664d7e643372c5c06ed3f46a0cfe8"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "6fa2abe8f40d96ca5d0bb3e0ab3c4a9d27b6f5a960e2492b0f7fae5a2af74bdd",
+      "python_rng_sha256": "67651546289c743fd526c8e9bb452a017e16f064ee2ba030ff9dcf611e6b7245"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "7a52187304a01305f8622719b4e4e2d49a91c76bd827eabb04c99f2dca82d93f",
+      "python_rng_sha256": "d95d8ea543011a5a7feebea3a7821ec8762d33a43a52aac08e488e80357b574b"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "06e5c49b41b179e8cbb7405ef21b01e5d451dc1a5fcb174541343eea38521c40",
+      "python_rng_sha256": "0bf8add3f8957a10a840c4975f81ff4bdb8a3d9a71784b5a0f058704fa35366e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "c9b96486e5d8337b90638d5c51546382e7b05e32cc6dfef4e5c1219a72b08e78",
+      "python_rng_sha256": "64779faf28ea515f40c8a265e485ac9874040089046cd50f76b485b1062ba578"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "841105708c5dd5dd76d741e1a32452e55ddd7565f3da5d4c83ea354f52dc04fb",
+      "python_rng_sha256": "83fa9eca4bfa246c74b961facfb9b688ae37928ca678a1a0a14c0d82a818b91e"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "e14b7c8400a699d511fb372932cbf5c46a8b346cf000f79b52ee75acf627d70d",
+      "python_rng_sha256": "8e80629b95490a609547f4fd91d2a9617bca3577af879c04185e85c972e6fd19"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "59d497dc6769ff30448870aaca21e76a6cd657bf119e401f2b8d39e46f09ce39",
+      "python_rng_sha256": "ee4d15d3f114e2413dda7c50eaadf56fa29790c7266562704277a79aa55414ab"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "fac7431d7a33aba46c03efa2359cf545b212a546d03c63b8ad14b6497e9f9666",
+      "python_rng_sha256": "c7f32289dada2d1335826cc7df281723105ce6e2ca6255f7874c9e37d8620447"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "e249628742bbffa3d4dfe63d616e9e93938c3fbaffc36123e090bbdecda27250",
+      "python_rng_sha256": "bb96207856946407634555cf1f824f74cda24e9847048d4d43c541024c7e2639"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "3c30716a2c457d7601c107bac987f9994125b10aea03bce96860dbcafeb74657",
+      "python_rng_sha256": "02d82c7d65210bf96abb2041a85dff04cd3d881d378e8058296f4e70523ffca2"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "90f3677acc3a01719539cc9120472a4b3d1f43ce82a4ecf22eafec848c26f8c8",
+      "python_rng_sha256": "2457bfc26e1badfffdb3d6640e70a78d0ed9c31123448bbcdbd3e0bd3b1c5339"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "711682128c8b9a33982f5fd0fb8a5597db33ae93fd98d598ef9a796102b78da4",
+      "python_rng_sha256": "c6befa6abda2b758eea65985bd135dba396678c111abdde7936abe68c8b3797d"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "4d3b07500fc163381457ba73c837b5556a88ef1747bdd01f98e3a6a696abef70",
+      "python_rng_sha256": "4069172b3bb8fd1a64ecac53907fb4b5314a75481fe9d8980540a45b8e8f1a7b"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "5bba414302c67ddf74f5a101531eb2ea69e543d456014c062214f756dd9c7606",
+      "python_rng_sha256": "0084d79406b2cb76f107136a423053972fd6b170cfbb42b22d51632cc4f6362e"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "fe249e6ffbca8a096f6db8866e6030c0c9e58ffedd2bac615f54a9752ca08288",
+      "python_rng_sha256": "af055d0ef86a95ac06b2f3c7a8b41d156825ba77bc8d550dbc4eccc8348f54d2"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "9ae4063cd18c478c09a22f4f297a2d8a6f2d356d515b011af85edf5985dbbcec",
+      "python_rng_sha256": "d002928a1a40e62a3c192f251d6a51250f7573e526677c930734ce828820af96"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "d2bcdf334c8ee72125ebbb58cd316b5785c374a0a91905e91f3ee24e1cbe3b4b",
+      "python_rng_sha256": "3f80836af811ed459bf7be7f92e75fc39764ee3555a1f970092f0f0b09333827"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "0c405e761a52fe2864f110cb43e63d3237698bfb650d2c2e377864c0ce4e6891",
+      "python_rng_sha256": "badda1aec88d64e337792279d47b74a05f114f978a1d9cc8518bd2f81d726b24"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "e1ed661750e00e73ebe5a96fc82be17b8d30a194e6ead95b6490fe17b7c7003f",
+      "python_rng_sha256": "e35fdba50037dba623f0f642ea0ff1fba42731e9753ddd8d020cd518755b6d94"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "33cebaf5b3d007e6834b0817932f551dc2a480b44f0f643ee3fceb7bfc5fa0d8",
+      "python_rng_sha256": "429707ad2989c3ce9e6efc9c894bd7c84541002af2e004c23c9d56641131f9b4"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "76e95aa06fbe582d2f6c89ffb1cc95b0d0b969c91664d1063dd7957b4472df22",
+      "python_rng_sha256": "396f200a3df1f675b8da1f3fb16e8da92131a76de67008d110007d3e119ad815"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "d79f91c79732dd13416171eb02cd7a0ad0a14d33b4d7eb7f5b20c5c70dda2794",
+      "python_rng_sha256": "e330f325c3173537e2c31c662a3fcf0d0c5199b3e180203c2d2581c6a4af2294"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Pick up the red block with the left arm, transfer it to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "763e775cb265f50bd63f205aacdca9f68d40765c9e1d9dfc1f641c5e35c4d54b",
+      "python_rng_sha256": "3278112dc3a226f5324d63cef8db106be6423342d0a8110a227e541b89705bd7"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "00098318d272cf4b376af03c112e75468122599b008da4c659b00d2fcbe52624",
+      "python_rng_sha256": "1df3fe14df9eaf8b65c9c62f22b7eb6f540e44dc05686b2e5bb4c4d193efb5a7"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "99e5dc8b3557365be12ddd35509e81fe54f29bdb9684b0f5f775cc4c01f07bad",
+      "python_rng_sha256": "0eed4a3a5be48aba38f5a315035497a14c5fcf0eb686af845afa8f535c82fb19"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "02d4b4a82b4797bb041b3ba49c85ea9d3af6ae68e0a58658800447b7f81625ac",
+      "python_rng_sha256": "df0ec897fec7c1ea51e10c7fcfff9ecb93992bf39181a50efff044944ff4c590"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Grab the red block using the left arm.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "83b51b6d21a016084d3f5666d58b262740f3a039505aa82947b87f264e030030",
+      "python_rng_sha256": "529de9fd2eb11b3db2477fac5d316de4072fc530b4de609a181c5a44fc1cbf75"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "03b46ffc629cb38965e9fd8a31f43d4be9ca11e478c351ee035d0b10fa95386d",
+      "python_rng_sha256": "c7bd179573611a93ab7fd375e83038a6404e6203674ef570383f915a0a576904"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "62060c852da6a94a87691cc49792ae65e540130a69f4075ee09f6c35d8b8918f",
+      "python_rng_sha256": "f4ae299ada76016626c9ef72afc8bc48e142b917f98aced00d57b5196bfabfb4"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "3197b30661b12cfc8dd05e16854a1c85c6715c4172b1a585ea59a7c94504bd29",
+      "python_rng_sha256": "a8d3fd5546aee8847e4cf6a8916ffbbaecc6b603b17beb239e3fcf2f3ff69b88"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "d2dfe5bfb8a44d112b00eec23146ef0d246b74681f18dd02238e220019acdd67",
+      "python_rng_sha256": "6ad3aa8f49e85e46e519cdc45dc3e3e7cdc27a24b41824de7fea5e487f959c57"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "c65a6c88f0c3c88d5ed28f5d84cb67b5f0f2d4c6f7c89860fb50c271e6d564fc",
+      "python_rng_sha256": "947ec092eb2fb7107212fe81e44a76014c87a986167cee4cc5762b7f11941325"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Grab the red block using the left arm.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "30d41f276b1202e2a6677eb745b39ce568626355ead5613479ad21769ef52ff0",
+      "python_rng_sha256": "9820136e5025c6bd6492ea4ed8ca1284bd0ffd0393a1ad055803ebbe7ed20e02"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "88614ac8cf58335f4d3f00587ce3ec510b09dc23726b11ec42a1fc172e45c034",
+      "python_rng_sha256": "6c77361fc7c50cd63b5f8d7ff16c9ac814c192da152e767b14035b20564155ac"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "39115dfa4fca003d198526476b9cbbd07de0317d8bca0db6fb60c94c17e575cd",
+      "python_rng_sha256": "c0432f266b66483e449304f29f264c6e9a45ae180c3dfa84d2c32f9f532d9867"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "ade1ffe869cfcefbc37b5ba5e907cdc2d0b7b30f0b2fff55904236c2553eaad4",
+      "python_rng_sha256": "2aa0ed9ffe92cc9a46b0c28047ff9166080fedff7e6d467e19bf4bb9c35dd3c0"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "a9b97338c4b8b8034fa287be98d4c6ae41d66d468f69b2ea9aeca2c8fff22010",
+      "python_rng_sha256": "864518201bf424f44633a77444190247e8a2f0656d374872213ff5e34343dc68"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "3c78ae74479b72e7f88598d8168fb4177a0893a91cc01d7395c472e9c444e908",
+      "python_rng_sha256": "630097baa9822279cb446271f3940d1569e6ce83efae63a21a90f5f28762e199"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "a1d9a5df134bddab03db54cf2434a0da7b465c2a1607cba4aab8b1ec9078c04c",
+      "python_rng_sha256": "84735278a3d99682dc86ee0df5ef29af475ed434abae75e97ab855a841b16893"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "cc20aabb1f8c02ecfb725133ba9fcecc547e0a43a6fefa9ae973f9d7c096ff4d",
+      "python_rng_sha256": "9c0b50f0016e1cc74147f41e3c1eb9e27747f4d2b72e824231c2c78327fb9c1b"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "cd285dd8b460a584efe5122c82b63ae5dc154efb66b790c0662a9cebcfc4e081",
+      "python_rng_sha256": "9fb54221eba0aaf315bcda2e7f9b49770a613b4869d2789d0fea75f08077177e"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "96153036553b0695b14b6534fd37e56dd03cad7b31b283c30d8b8e5ff9c7d733",
+      "python_rng_sha256": "51f31a288072c3f2b7751b7756177275d8fcab0e27604e289a70a9b3328a80a4"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "6902a54f22e4a2d303fc2f59d333f4270fb32a8baeba685f1cdb83b99193c9db",
+      "python_rng_sha256": "302a7fb083f7510028feb38a2cae7928e92bec14c0984a2198c9600a77d3d35b"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "0d2953c79f596b91973a11c9ebef0ca90c8f724224f352177dcda340872f1a92",
+      "python_rng_sha256": "cb0f99956fffae857f671b98172d87ce8cd677d4242398eb413e5bca88bfcc92"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "2398336b34d16b0606f9da752a38436b43f921089329448ddf6a6467e36f1808",
+      "python_rng_sha256": "4e47a064ea0b5594f3a13e7f616d0463e783025c598ecdc530516af590764fc3"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "41ada813825ad0927e3cfcdedd34da88c9355e5cabf2cf5dfc03ce25ad7914a2",
+      "python_rng_sha256": "60790f4334f650b641c3cfba277f10a415f704118fd2bec23ba2660aa589e21f"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "a1601d703b83bbcf445297004e7ae493547c9cfdbfb483383ceb881d29c98e5c",
+      "python_rng_sha256": "c3c19de8bbe0280713406f26eed4db98f01f0118a63abb73200d72c677ef51aa"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "c579e3938c983c951526ddd571b34188013af6fa493397ee7f6923202053585b",
+      "python_rng_sha256": "973c06396aebbec3e51828a1f23625951ef0687f560c835552969c10e6e044eb"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "eaca5bda813bff43d1e66dab029f28bb651c126b32abfd2580634fcd020a2e94",
+      "python_rng_sha256": "574e42b88f5b521568111f348494b7987c35ddeadd3f4a00a188f7d01891c76e"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "1a06956b75e75069778bd3fe9a62dfa95a170aca60ec348013257842a2606d3e",
+      "python_rng_sha256": "e9d5efbeae51633e7487bcbb8c9bf3c4563323fcf1e026a9896ca85bf0c42866"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Pick up the red block with the left arm, transfer it to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "6a3c2ec82c2046651cdac50ce15721b2b354867baac90cb8644872de7f0af036",
+      "python_rng_sha256": "c58530b94a0831db85da2c69c7a758e72ea91ebf9b6a9a870736bf418efbfb8d"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "93cc9654608aac8fd663ac304032cd4c8302260e6c42e6dd92010b207a1d9bc7",
+      "python_rng_sha256": "a3af8db9becf1c3cda8a2ec3f8efe4795fddba1c1de9e85b92ca108cb39c12c0"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "e11f72a951d790e909e347c52bcbe13b1ca9e4151c462f33ed7bb78b8995818d",
+      "python_rng_sha256": "cd929de3b63e943caf2be6cbc4e1e52039d3b76080a97d3b9293f24f22a07bdd"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the red block using the left arm.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "cfe5e609ffe178d92428cdc4e9063a9b16afff996d6e026eb51b4dcbab5d8c21",
+      "python_rng_sha256": "6c1ec47c0f5e30d69a90cae9b64064c7453ce7e5cd3f73656fad54c979917bbf"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "79a322748c4ea27a31ddd144afb7d52a46e590e934f3f79e5c38271b7063d637",
+      "python_rng_sha256": "c801a76d949cb741087176ab457830278ec828489a6016303bd6f01ae507a29e"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "f6f088d63d6b133bc89cf1214a454f0c2b85b853eb75c7980c93744eeec5ae67",
+      "python_rng_sha256": "48b9e4c8747b1aee24bb66ae61666935170c951a8afdf42d3007c18c36334f6e"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "b51f7645cdf4355f07a42523bea060d6a4306b0d695eb9124d1bf23b058ee2d1",
+      "python_rng_sha256": "94b6ce91d0384177da7b3e785d5e4a9bf21d637375067a9d18ee14b62b9dcfcf"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "de99f0e099f8c975278ef98da3f169d4aa463e6ff792c921be9e3d4cece484ee",
+      "python_rng_sha256": "a1077b7ce518e3a44bb103bfcee17e9f63bbad3545817a2f0f2c0dc188a8c9f6"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "90aa5ecc49264f19b59d24a55d29dcd5199c1c1cf14a241f52faba3b7aeb76ac",
+      "python_rng_sha256": "eb48bdd5874d14bf1e9ca2fa4f553d3e51e4479354120957977259a82f662c3b"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "20ace2de764ae7f87e810fdb642a444bba4ac2dae59f11c0226826463ad97508",
+      "python_rng_sha256": "566aee70e199e663afbde10c46aee559a46f6a1ae7a268b62413f2494e2ec2fa"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "92cfe91b23a18f18c45de3cf7850a86c3c26a25408ac820ef5b069b909d04c08",
+      "python_rng_sha256": "9ebbf8870dde12f588334ebc9fc6d73398d8d4f6a5543354f4129ac06966c22d"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "3885aa0514c4637a0b487ea345aa60da4f6f50f908743edd239c79a20138de8f",
+      "python_rng_sha256": "ae580730632b45b4391603a697e30acd902674b9df04089231cf6bc859a1cff7"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "0d34e37e9f4ba10ed130bc7bd05fe3849ec0ae5f3af929ef8b27d77e0047b92f",
+      "python_rng_sha256": "63e84291d01b7982f92ef1c1c3b791b942beae5796e014545a48c1965d91f27b"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Use the left arm to grab the red block, transfer it to the right hand, and set it onto the blue pad.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "e7549b159d0cadb4955126bbf659fcdea28859afb6d4bd1567ab94688dcfb923",
+      "python_rng_sha256": "70df0e88fff1cd560f585fc71b0739dde326f9e1e7a1201d0fde9cea735eab9c"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "e64ab1c5957010de1716c0e6e2b961aa562aef60b740420434e2088672fcd290",
+      "python_rng_sha256": "b8851b94fa29237b75b52ca8238bd6bb18dcd43e2729253dfcaab98276d23942"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "ccf87cc3bff0a5496023dadc4b6991c57e90815819cb0f02f6c64f9c6d15ae20",
+      "python_rng_sha256": "b4bb73e6f21338dc0692139313e7d41c2a0257a27a718969f2a9f2ab6da7065c"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "4cb810e055844f5c87e65284af31f5b36c1b7983a4bc1039b2fc5fe440a969d7",
+      "python_rng_sha256": "ce9795196fdbf666870c2e1ae39300a4696757b2413bf9c1150e395c15c25100"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "3b7deed11dc50de8eefc321de5704f2c064db6a64c9d0e63c54ceee7e0257368",
+      "python_rng_sha256": "1dc4b0452c007234935932abe5783a4ef5a2539bbba379def42be4ff0d061d3b"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "db678adc0a0224d1dc3c0729b448123713cb1e06443e275ecb9e88f440d09461",
+      "python_rng_sha256": "dd6db709330320c8c25840d2ed77c8f6c466fc4445966328c7ec89636df1df39"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "a5e65ba75e37b98b671819fb89a5d8ae9f45981d2b198368439c7359a5818ec4",
+      "python_rng_sha256": "c6c96e01d25bb2087a7c3c482d1114b9af0200621c2ae06e9cafb7dc3898f0a2"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Grab the red block using the left arm.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "44da151b50a2de4ed1971804d987d58a60ac364c0f4207fd3ffae2943650dc0c",
+      "python_rng_sha256": "7ebaba60fda562a7435a4156998e55bee28586119255c7d8647161a0620b7141"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "9ccfd9fcb7e1a3f7667ab71ae6d9ade3afb863b7657002a4d0dbb40d619b9974",
+      "python_rng_sha256": "ffd7e081cfbe200791e9f2147339e9be0ffbe8c1265360e7f217427b67971540"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "2f868933561f4dad9bcd4c379acf5b314c5fb6aa51540639bc08ce196cf98478",
+      "python_rng_sha256": "49594f7fa02f1fab697df863bdf06b489909c26d615fd9c12864c67c9d3dbf7e"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Pick up the red block with the left arm, transfer it to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "2d2ed046533d6372c9cfb3276cbf18cb8fa042a7f8a0b401549343e725f84552",
+      "python_rng_sha256": "ac5b65643ee3f63b2c39e900aa47963252e13d2a4dcc5103f4a13f699804395e"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "c8ac4e1846dbfccd73a59658644cf6cb55c0a9de082403c19a956a690e97c968",
+      "python_rng_sha256": "db73a4f08cf052406c122164c6307cf48160ebbc778b6972e75cb1593ba9157c"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "915064f279198948eb7ab082b405fbd6c0aeabbce282f20520bb45991bff349d",
+      "python_rng_sha256": "ea5438fc583e486cd22c2cb5ab58db3ab05dfd3e74830a8a89e0c299003c780d"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "95d73b85ef5253c1ff6bcc060c852efc2148078d669d5ebe2577f403226b31d6",
+      "python_rng_sha256": "43d4e283c3ab7b1ca1b8fccb1996a52cd587144e176df8d615ea2759d61576af"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "f71504511db250c0dcbb4e8eb8e1f63a0f2090a58bd9b36da9956849863c2516",
+      "python_rng_sha256": "faa187c40efcd19283e5a16479a79f31bcfbacdf1d801c3dd416a89bf5ba46cd"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "da90294916d4ecf9d3f262c5387d3503add5e4aa665ffeb5821206ea998b64ff",
+      "python_rng_sha256": "b788187d0dcaf682a6aa87d4575faa19d86dfee92bc3f014f20a09aa3d57180a"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "d1828b52e4722a06e4d3b10dc6822e88e3af397717180005af567fec812db82e",
+      "python_rng_sha256": "1b505e33aff7882519ed29e848f94ed090f67284274fcdda25d1417252c073da"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "bbde724089c7581033edfc22e729fbcbe97ddd6e14af0c0ce00411c1c132217b",
+      "python_rng_sha256": "5a60a4bf2582a8a122f471d1d61e514531915f80f1c04636a0e38ba82eedd41b"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "62d7d43baf0d5f83f9b73ba95ef63d59daf6b598038ab060ea9d3a3b5a4928da",
+      "python_rng_sha256": "550be15624c3ee76015cbb08d25d7c0cbb3e2306670000f74a79ad36a35fc0d6"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "bb62fc25f3f2ae033c341f8369c69bcc38c0f244d3a11a2fe7f8b3b350ebe5e4",
+      "python_rng_sha256": "55de4dbb1c98da8801894bdb7078b058a12fd8d4785772cf2f645b98bac237f2"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Grab the red block using the left arm.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "8667adad40ec64f629a7511cd8c6e8b9feb7b8c15905ad9a1c32697f9fd25d66",
+      "python_rng_sha256": "e41659a60699a2db91089d36f52c2262176dcf1ab7e42fcdc39eb5730f845e54"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "f8426201c642eec05ad71487fb143450476036738637602968210d71dd5445e5",
+      "python_rng_sha256": "c1a47b2187d014a25d5b461032b687eb9b44c812246a88602e4e6986120cd138"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "4f2e93b47fea3de19a2f4d85bf96f0605f56fc83fdaaf43af076e61e47025ae4",
+      "python_rng_sha256": "9c5faeb4f923b39b423fd70ef1a1039619f7fc11e59873bbda17dddee47807a6"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Grab the red block with the left arm.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "8f8249a4836a1d56e41b7008136a5898fa9cfbff8ff41c177b970bd853daccc8",
+      "python_rng_sha256": "059c93edd4e319cf52e33d51487dffbbc2c8e62b00c9153c8059d0dd2d6f9c30"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "a801c48ca16fb7b5bd3c59bbbd7ef90f982bc6eff2dcf64b7bcc3577c7f0537a",
+      "python_rng_sha256": "4f9a440857b96b884eaa889981dab72ee45be5f4a40a5c4a39fdced8116127de"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Grab the red block with the left arm, switch to the right, and place it on the blue pad.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "592cf314054f5ff6165555bbc5a7f45b222acdf361db980f416c1e8a59d4e0c5",
+      "python_rng_sha256": "c47ca7af75cac05bfedfd43bcdd22da0ad5e3fd03d07e7aa3e7c48e8b05c3013"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "9f925c0bfc0de3010262a707426b3c785194e7f3e238adce7053c041887a646a",
+      "python_rng_sha256": "ca9042c57f50ac3bb1e84d88e53b1eadc6522539bfdcca9fdda172bb82588413"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Pass the red block to the right arm and set it down.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "a40fda2ff5836b5c5a79c36faae18ac403c32eef46ba13e64dc6b607d8adeab4",
+      "python_rng_sha256": "420d833e1eb66b18fa4744446559d517573d0d14c6263e145d55b9e5e6bdd92d"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Pick up the red block and switch arms.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "6f81235a151acd3abaa9e312f70803f88db40756c74e55002445a35faabee5a1",
+      "python_rng_sha256": "e4e5299dd793d11abbbbe37de8bc4efd734c8758f1918ebbe7fe4903505dd775"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Use the left arm to pick up the red block.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "bb7c5e03958149c760fa7c0140315ccd9f3dbdb61c13ee7f1b1adc5be7ec67b4",
+      "python_rng_sha256": "7f95974876b097c7683811215ff9ca0261be954e50824acc7fc2d0bfe62612fb"
+    }
+  ]
+}

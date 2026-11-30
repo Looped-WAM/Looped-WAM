@@ -1,0 +1,805 @@
+{
+  "task": "rotate_qrcode",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Catch the paymentsign with black metal stand from the table and make it face you.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "3b75b693166f6c7a8efa485662aded9619893a170bfd9763c768f1ee469bc757",
+      "python_rng_sha256": "999f23b7cef4677adaaa80780c1607b4f05f4b513a0e10870d678c35d4ad26a9"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Pick up the sign for payment processing and rotate it facing you.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "45f2eb4246aca5d2868a4f0a68706a8b6030b7b0a95db580a62ba9b6952ea31f",
+      "python_rng_sha256": "b6a94a2915ba58c9cf1d3cdfaea4f84b8128f182541659d5b40bfecfa84fb998"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Pick up the paymentsign with smooth base stand and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "c22f992a8d303274df550334f2e6fdf9e26fac83449c0868520eaa219f0f54ea",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the paymentsign with angled support bars, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "0a20635ff4ff72f9e868720e422df1fd45b6a3ab58a1402527dbeeedfe4bb47c",
+      "python_rng_sha256": "9def8c3d5d7d5fd338a196b9d3497b8c12db30415640252183506a279ce920e5"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the black triangular stand, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "a3978c71fd11a0b1fa336f9c2c6839821b8b8e7165609bdf91b8a06a793a39c8",
+      "python_rng_sha256": "9c2b6ed5fe96f20a249e343800245274fa6a95fc87326ae12355dceb8ebae1b4"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Grab the paymentsign with smooth base stand, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "ae07931a505e6066555847116f89af6b8fbab542c3e64b3863a833b6cccd95b7",
+      "python_rng_sha256": "042fa365fc3c2854b96231c9e0bf602c34d2b6a84fe35b44b58d50d06bf286bc"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Catch the paymentsign with angled support bars on the table and pick it up.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "05cb95a9d75eb9a8dbadf8efe62e817f8eb79180c564eae27d77978236d65107",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Pick the tabletop paymentsign off the table using the left arm and rotate it.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "2a49cc2b214fb67a0a6f1ce3db4f144f70b4ca4630efeb43c03bf5784742cf4f",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Catch the black stand with angled display on the table and pick it up.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "6d4d82293e89d32925b51c5317d3dc1ce4f5131ee4331897561f89e9e8d9b228",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Pick up the sign for payment processing and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "299697d5725b4d0ffb8f2410e16700abfa8cc09df490b2cfecb37b06c8cb49bf",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Grab the medium paymentsign with QR section, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "9f0dffffd945cf1fc4a60370f56d032572bc6c6382f2167127947d14ef4e155f",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Grab the tabletop paymentsign, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "ffba493cc84245e3b9390a62e0280ddd4e53e645918f0702d9e7c327e58a1dce",
+      "python_rng_sha256": "82d550040559ee118e057cc55420521ae2ba06e85c5af143c7d362c2886c6759"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Catch the tabletop paymentsign on the table and pick it up.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "bb7dd9993c062efbe9721d8bbd7ba179ee2690a6ae7224f4ac2402472fb45747",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Grab the tabletop paymentsign, lift it, and turn it to face you",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "31e3d15ad2e05b75b0f0ea44af7943959a707ff030f42b3c21656da17a8b853c",
+      "python_rng_sha256": "1fb863b84837cf6f3ca2d885f352d223027103fa6b63d12e1e36e95c4efd7d6b"
+    },
+    {
+      "scene_seed": 4300015,
+      "instruction": "Catch the paymentsign with angled support bars from the table and rotate it",
+      "torch_rng_sha256": "ec4980f69c48e27eee46a86acbdf8443ffc9bd4b379f52159dbf37b599bc29c3",
+      "cuda_rng_sha256": "55c6656437a9ecf142fcfede0b46f7277e38020c72c94639bf9905e11ab13171",
+      "numpy_rng_sha256": "059973eb8bfd357a10a5ed7a0dec018ba10e32ad0484b0083bef51d13cc12fec",
+      "python_rng_sha256": "c476f253d4007f17796bede687cead3d343762ccaebad28f89a96a2d73778172"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Pick the paymentsign with angled support bars off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "cbe52d45b5287902efcd1eec7051ad65765de145aea85e8dfbd76b0581d63dc1",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Grab the paymentsign with smooth base stand, lift it, and turn it to face you",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "af265e301a4586028033ed1071458eb5b973c447448f325bf11136f7bc7485b4",
+      "python_rng_sha256": "3e5417f51d342e538611553bdd8afbd6f96c3f9f1aedb45bee337088c2b224cb"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Pick the black stand with angled display off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "e759c043feb5b36f32f3e658abc6650fc1881a6725e6d917adbfb45075625be7",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the medium paymentsign with QR section, lift it, and turn it to face you",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "e508a9dc1f58602624cd7fd3f5f7183f79c9cde7076379f084a19c51b166a53e",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Catch the medium paymentsign with QR section on the table and pick it up.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "7e11737bb3edd502546a0a40976185a770d9f3fe841e22bbdb64fb7289f7f909",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Grab the tabletop paymentsign, lift it, and turn it to face you",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "08a27629cc9086fe8bf2ee749a01023e8eb6cae2508af15349055c837c14a835",
+      "python_rng_sha256": "7cb420c9c254707cba6c818f2ce92684fa35480b6098a41c2cb7fa3653f21c45"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Grab the black triangular stand, lift it, and turn it to face you",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "d83df482e1aca8bdf7a1b71772b80a7c87b88d5487b9a47035d4d7bad7095925",
+      "python_rng_sha256": "c489cabba90fe8595847221c79c63a4350a410342d3c98fea5028b6bf9e030f3"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Catch the paymentsign with smooth base stand from the table and rotate it",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "d6ebd9f1da22cdf636d5a6493ef6b12296dd4fcf6ee79735638414306b4a7e65",
+      "python_rng_sha256": "2aadd2ce4adff45894c6432ad5adb636e26cd019d5f8950ee706c392a24c7756"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick the paymentsign with angled support bars up from the table and rotate it.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "49842d8566da57caa29fa4b890a35622429bca62c71eb6f3b45404f48cfbe554",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Grab the paymentsign with QR code, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "0c0d20977d198c77d12ef96faf285ee278ed120bfe5b30f4ef0cbf499894ecc7",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Catch the paymentsign with angled stand from the table and rotate it",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "2e9cd49bbe3814c52ce4166a853556fc9ccf6f72c36bc8f0a412911f2c8629fc",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Pick up the paymentsign with smooth base stand and rotate it facing you.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "7905411aedc05fbf03bdb71acaecd311e1b0963f8762afa8d30378bb829dec57",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick the paymentsign with angled stand off the table using the left arm and rotate it.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "65c138d6f605a15af93a06c575bdf44adf4f2e08764146c32479372c1471c713",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the paymentsign with angled stand, lift it, and turn it to face you",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "af3e64f4ffab4d83b873e57789efee80b0a3c4533a50dd86a939b0f4001ef07a",
+      "python_rng_sha256": "aedd980cccaf31f67b22e13d098dfdb9de9a2bf980d722f36886e5893b1a93e5"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Grab the paymentsign with smooth base stand, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "59f2f2a382f74cc05fd7bd7e37e44aa0d391fb7ef62bbb0803e7e4b7814d1737",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Pick up the paymentsign with black metal stand and rotate it facing you.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "9115ca7ab4121f47364e79017c0231fb98cffb675fafe8c866f6c5c3e5c2b0cb",
+      "python_rng_sha256": "96d3101eca09e3ebc383fcb83c813887a58b2ad01e51aa56ced20f8753bdff32"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Grab the paymentsign with smooth base stand, lift it, and turn it to face you",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "5c0794334bc528e6552ca060b9424503a703a480465adffebc1909bebed225f6",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Pick the black stand with angled display off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "29b18ea9f6a1b938c34fdf2c875cb6592aecfc115d43e448bb461a1e6676df1d",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Pick the QR code paymentsign up from the table and rotate it.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "1cb7882c024cabe8beaee2b4deafe27ed2153c683f04f3d4a8a77c3bfeaca639",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Catch the paymentsign with angled stand from the table and rotate it",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "a9d62effb286a4df64dbf2c82a9ad29b8d398942457eeb4927eb131514e29d92",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Catch the QR code paymentsign from the table and make it face you.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "60b2238d6dcccf41146e233358e5df28569dd43c02680876ab16a45c52efb63e",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Pick up the tabletop paymentsign and rotate it facing you.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "fe4700b887bec5e0dbcbc94f78f306b13e85cb5a12cc506e5fba6bd4edb05f5b",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Pick the sign for payment processing up from the table and rotate it.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "0df1be32db8a7189c98ebc5977521e9bba3742b5d566e70d88079b589cff06b2",
+      "python_rng_sha256": "90e81d73b2a220a2a7ca7463b5647e785ab4d2a7882315b7591fb9ff854ac84e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Pick the paymentsign with QR code off the table using the left arm and rotate it.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "ed32e22efe644cbeb514fd037e9185e48af9b11316d31dc972ee3d4559693f04",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Pick the QR code payment sign off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "65ad81954f35e40edde04a961a5b86dd7623ace201800c80e76e7708c9c0ec60",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Grab the black stand with angled display, lift it, and turn it to face you",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "5ec0c7b33f263e257452fb1e6e5240530d17a6a28807971bb74d3cdfd0606f31",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Catch the sign for payment processing on the table and pick it up.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "de62b908a47b9d1763cf3f3835ff3ad7a450c57b06c902b4878dab77cc64b7c1",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Grab the medium paymentsign with QR section, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "e454c7635939ffc1497436f867e3b441f5c05e4242cc59b54abe4fc3e1e93029",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Grab the black stand with angled display, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "372b72788b62a5eaf97fa145c88a1b9f0e374238bece802da5c5ae8267e2f912",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Pick the QR code paymentsign up from the table and rotate it.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "f8ec6e224fa444220cb1e4dcb7f5f2af1539a42ee9cd98cfaa0b61b4dab11e92",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Pick the black stand with angled display up from the table and rotate it.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "872759f73ea36cf94838757091d28f6dce202aed6d2e1cdf71b428305a079a73",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Pick the tabletop paymentsign up from the table and rotate it.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "e2567a4c6dc501dc67f62972775e97b8c26c73a84d09fbd1dd418a4b94ed93f4",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Grab the QR code payment sign, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "fb1fbadfa8618fedf2de696a45bffc747226685014cb0dc32113de2b8afd3bd5",
+      "python_rng_sha256": "04846142893e40699881dce60f6e7df37387a94733ff99a4cb2a067e69902c26"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Catch the medium paymentsign with QR section from the table and rotate it",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "c4251ffd75cc1db60bf284238126fae24560720326c52eb1c12fc0bff071e4cf",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Grab the tabletop paymentsign, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "8a0f7d1036b6f2263178bfa1b5e41f91d2af5ec72d366ffaa31f53a78630f8e5",
+      "python_rng_sha256": "641f101336ed62fcb90e2d5f33a7727fef71fbe8f1d3bee803603279c25c7d68"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Catch the paymentsign with angled stand from the table and make it face you.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "e286a6b8f73ac035d69bd7ce6fb8f8d389055e2547c5494545e5ae1cf2bc2795",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Grab the black triangular stand, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "7200a8e15abe5f2ccb2d590cc5d7fda8d4556c9606a453be11897559f109b4c4",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Pick up the paymentsign with angled support bars and rotate it facing you.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "f4423a3272f6449a5078b9e2d567a2af5c3b28ec5c703be043ce57526d11e13b",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Catch the paymentsign with angled stand from the table and make it face you.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "e89d7344f741b3853e25bc9a87af26095c8b8f8490dea274eefd30a3fe43fcb4",
+      "python_rng_sha256": "6ac21f02050cc27442b257ce281f0ae2d59be60511ded9cac3a69963080adea3"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Catch the black stand with angled display on the table and pick it up.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "14e540fb00b925074074cc86d5a5dbe246abaab5c9ff6814cd0bba12ddeeb95f",
+      "python_rng_sha256": "349d323490c26cb6ae486a4aa02ad72b1fe89035b833b30edde6943ebb6a0152"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Catch the paymentsign with angled support bars on the table and pick it up.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "5b8a22109c16170e87ee6be85352dec1a44bfa7b6ba5ec06f3769e3ea58b0bdc",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Catch the QR code payment sign from the table and make it face you.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "2f09f25c5b5bdea92e1dfcb39ccf436247e9d7fa13f774c26e38f995c7622e7e",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Pick up the sign for payment processing and rotate it facing you.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "478ff193f4f095598592f13886399f5c78f3f679f6e5037071a0344c11e401e7",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Grab the paymentsign with QR code, lift it, and turn it to face you",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "48bc10c669560b2819183cf2b57009ac6920ca130edc1900597310ffc8643b6d",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Pick up the sign for payment processing and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "f330b100c58574a8d7ec9bf216c2be583e10ba8c50a781aa3551759681b86ff3",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Pick the paymentsign with angled support bars up from the table and rotate it.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "d528e114f20a2787ad70ee49fffd9e275bbc7d84961fc15d260a453176a426a8",
+      "python_rng_sha256": "7662161755f6e355fd784a288bdce1a024890fc3c434e3d95672e5895eacbaad"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Catch the QR code paymentsign on the table and pick it up.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "6b2c25c65e04df14a95eb42a9cc4a30084b4ac797ccd1509e42c1710a9c3934d",
+      "python_rng_sha256": "fc635adb1232fe7c812549423af66b7243c5cc948a6c08f9c52791e86adecdc0"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Pick the paymentsign with QR code off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "39510f9be8e1d3f09efa4adbb8c19e00def5f2f4cfa12a16012c7d4e9c448a66",
+      "python_rng_sha256": "c0f3d1fd12ec1417cf428434ed4f83aa31aeced2ae75e9d446811d736719b55c"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Grab the medium paymentsign with QR section, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "7a8050165af837d8b3cabd38fa5bb756d87249435027b957c3bfa4737686e1f1",
+      "python_rng_sha256": "955481ce98b894cc9e1ed06377a0b80702d48d30b0665f414fc2fcf933daeb62"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Pick the paymentsign with angled stand off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "f5e3c77e06320ed38b0b8d232964fe8c28ef6e99f6d03a667a082952931fe84b",
+      "python_rng_sha256": "e50c6ef0fc3ccb05b4d751b554500efe7d6f14751cd76f175493eea22b30879a"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Pick up the tabletop paymentsign and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "19566f8851da7298f74d399d98331279444d624c60c9e079743cb4cff219b5df",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Pick up the sign for payment processing and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "5821f530197899c2ed8401b700d8889f5d24e0ef160caf287b31a2732e785084",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Pick the sign for payment processing off the table using the right arm and rotate it.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "db459c855a3167092056a0455c5f8b6d42a538845b01244f83ae0b910c3314f7",
+      "python_rng_sha256": "8c19465fe00985d649d070e27b15da480d178e6fe0b771c0fcf706e313971396"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Pick the paymentsign with angled stand off the table using the left arm and rotate it.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "6891ad17c9f7416202bd05cf3a9c57c25385570c895f0d356eadb82234323cdd",
+      "python_rng_sha256": "458d0e567e64b0df97562514d5ab8f21527825b973fe837244a3f84103bfb939"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Grab the paymentsign with angled stand, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "64bbaa82e7af2d83b67bce20aa76b56c49a3ab15aba88759bd8e7513b1496142",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Pick up the black triangular stand and rotate it facing you.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "db33d04cc170cf3f35d35d26abb943c1de863c99e0f4659e1f5167098b97bf95",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Catch the medium paymentsign with QR section from the table and make it face you.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "d3b26228028eededa61daa428d426597a12206eb84b126bb5daa9557c3976d48",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Pick up the paymentsign with angled support bars and rotate it facing you.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "0843688c9fa1c727ec577136a6c80912e2acdeda2708d2b6bf6a81a0d5e89902",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Catch the paymentsign with angled stand from the table and rotate it",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "57f8ed4f8cb69722f49d9bae50e95cfb580e69ea58bfb72d67d1f8cb85e6a03b",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Pick the medium paymentsign with QR section off the table using the left arm and rotate it.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "b0cd56bb9aec4bc20c0371345a961db81dc88268330e57275fb60547c95cc66e",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Grab the paymentsign with angled stand, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "135bad51fa37f582ad3b98f364b26bef61c2ea0b2defc216573635b7b1de70a8",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Grab the QR code paymentsign, lift it, and turn it to face you",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "58709dea2033b712a12bf9d5761f50e282398d34dcfc3f10d6ee3b07904d3fc5",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Grab the tabletop paymentsign, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "d19ee5f2a39377b49c2e4cda65040bd4458ccd718b258e9f93a780d3842d5dcd",
+      "python_rng_sha256": "3213adfba615c638e08f30022765397a1fa0f161cf5f2b91c0d75f8e0679e2b3"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Grab the black stand with angled display, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "7a1b0f1c1cca9389dbb67eb60baa29e8507ebdfaf7641ca319e670d5b068009b",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Grab the QR code payment sign, lift it, and turn it to face you",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "f1a1a387945352c52192c7dc2b9fd40f967968cd18807369d58049b42e1023d8",
+      "python_rng_sha256": "6572acf82782257dc6a0d975acabf1301edb168107a3f36b619a84f5946103bf"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Pick up the sign for payment processing and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "4e372415446158a4e02c4a923c652168f8f07d0a4537c028b59d8bb3cd7e2c17",
+      "python_rng_sha256": "3ed2aed823132ddaef29204e5afdcb8052ca487d89e96e78637dcb4af9fef797"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Grab the medium paymentsign with QR section, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "c11e35af070ccbdbc71481c1ea5d6c8cae598532bb1890aa73e909affa6c3dec",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Pick up the black stand with angled display and rotate it facing you.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "b0a0f80871b41a11dbf4411aa9f7d7b4765b43a991b8d9f901bebbf1a13a5260",
+      "python_rng_sha256": "4ba466d3a560b01f43e896209cf2676fed57ea49c64e47af9ef753734c18b564"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Catch the medium paymentsign with QR section from the table and make it face you.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "23b1923ffeb18a34d7907ba523451cf72febcc687ff0642a96caeb180ed7fd5c",
+      "python_rng_sha256": "8e6c04b8bac5acc1f6f5656bff721649854e64480b8d8a0acb8f82d2293addb1"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pick the paymentsign with angled stand up from the table and rotate it.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "3d9001b99dc3a147b49cb29fc63d5b6935d29b2d4c49179fac0c2e0d4a45fc73",
+      "python_rng_sha256": "4ecf99768d1e921206f4386b31d79228d48f5c997737c48320cb39bc12deaece"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Grab the paymentsign with QR code, lift it, and turn it to face you",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "737b9b838fdb93a8bd1b2b51e6cd3fd4d33699b3665ef5605550fce758a9093e",
+      "python_rng_sha256": "58e7a0980858547604d84d223831d29363cf449a58f651ab17b9f99507587542"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Grab the sign for payment processing, lift it, and rotate until the QR code faces you.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "f7ace7a49ddbfcbc7640292d2050d6dd917a4338006a33eabbae749628ae968d",
+      "python_rng_sha256": "b97835f964eddba47caf3d6c14ad383d788bf5c6867cbdf8cd7749870acc0710"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Pick up the paymentsign with QR code and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "d3f08b5ce1c8275faa3220e2c3f385ebfa5a0a100c2363c7b52350b8d5afbd30",
+      "python_rng_sha256": "9f4472316f3e3887c203a65b18c966b23928452441047b30132caf552c20ca89"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Catch the black triangular stand on the table and pick it up.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "ab5ab8d4d8399b4c8745e7803678eb965114a388c8a6f1abddc048a8a3907eae",
+      "python_rng_sha256": "6818715f0cf6d22ace281170e0aadf68286acd86b124f9671d8cc87035114c06"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Grab the paymentsign with angled stand, lift it, and turn it to face you",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "d65b52b3bf27cfd672b6e163ea788e890df934ec58fbe20b94f1af7f63fe1394",
+      "python_rng_sha256": "051df9d9ba7276526269499efd5f5bf7f896c89cecc60ac127d78fe1cb5eaae4"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Grab the sign for payment processing, lift it, and rotate to see the qrcode.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "1bc19a6999be1253f3b7cbffb7d8686c4145009ea06ebb1812dbff7a7a7e7240",
+      "python_rng_sha256": "a628c7686232afc4b46963af196be2b69e016e642214ff5f24e756234f7423ae"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Catch the medium paymentsign with QR section from the table and rotate it",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "83ef30319aa638976571dcd84d8dad28173ebd795931039a1dec25414e1853a7",
+      "python_rng_sha256": "b1a5571ceb9193c6e57592cd50d522ac12d88e6b0ceecc9b8f87b701f16f6e11"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Catch the QR code payment sign on the table and pick it up.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "d7d3564449c99d4e5248ded8f8c2cae1977b0a5f1eb9d6c414efad3a273b3ff2",
+      "python_rng_sha256": "bc97c4510e2b7940216364cc335dc99f25e015149054759ebee321d5d0732908"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Grab the tabletop paymentsign, lift it, and turn it to face you",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "dd8056d72017f7dfe2f1382dd9a6213650b2eb51a5eac541898c07440aa9b17c",
+      "python_rng_sha256": "eabf3594b6c74dae5fe6c64d35660ea8c4f1d6c1e8799c0fa5e5f2a12c7d00d4"
+    },
+    {
+      "scene_seed": 4300131,
+      "instruction": "Grab the paymentsign with angled support bars, lift it, and turn it to face you",
+      "torch_rng_sha256": "df92080a3d8695dfec59cbd9a68a7d71d656a908efb7be440ae988928628ba2a",
+      "cuda_rng_sha256": "4cdb1ce46839ffab521d482aa9140ce7ec8299ce1ca6c6d3b1c4cf2eeea40800",
+      "numpy_rng_sha256": "4705bae7625c884ec4650b723af9be55a61b48a87626660cac2c27f0c938bc10",
+      "python_rng_sha256": "65d339751d37344f806d0fa5e3b2b49e3d24a7f4fb9786a01b207ecfc84f55ba"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Pick up the black triangular stand and rotate it facing you.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "b2a686d3d1df9ec5092b1c8f9e9e4a89cdd021ee4333f66fdf3425abd774a122",
+      "python_rng_sha256": "03fd1b6ad7119402e70961f711a1833a6c7aa36c1f8b30cdc846c2adc8bdcc55"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Pick the sign for payment processing up from the table and rotate it.",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "ee6a29177eb359206169e77061cfa6c6980d848ca227355bad5ecbe61264c20f",
+      "python_rng_sha256": "beee05e21f841265e389b9fd271847ebb2abc87dcb3058ca7eb67c606894c3e3"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Pick up the QR code payment sign and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "f130ad3976cd88483a59d7e705da70aaa1e1d267d0e5875e729db781c4b598ef",
+      "python_rng_sha256": "69ebec19d5d38b2fae7b6baec2729e5f059cda8bbee328e6587e294df125e63b"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Catch the black triangular stand on the table and pick it up.",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "dbb680fafc86b46247932967bfccd9f2df92bfc347bf54341315084ae4a876a1",
+      "python_rng_sha256": "d2ab8b3465d077be94af272ecf91eac711b806320c2ce416402b5e6cc5a64fa8"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Pick up the paymentsign with angled stand and rotate it to face its QR code toward you.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "8d63ed30806947307f0300715610fcdb7a6ac92d2df130b309659ff5caea31aa",
+      "python_rng_sha256": "f5720b38631a62d8c2ac212a3bf0fff3d3278e136d00ffd02af80f91a02031fb"
+    }
+  ]
+}

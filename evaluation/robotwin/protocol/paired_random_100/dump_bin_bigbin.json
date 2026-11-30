@@ -1,0 +1,805 @@
+{
+  "task": "dump_bin_bigbin",
+  "episodes": [
+    {
+      "scene_seed": 4300009,
+      "instruction": "Take the tabletrashbin made of plastic and empty it.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "09c823d79b03d36970363d5ab1873a508f4f33a778d8a6f0e94eadd01dcbe8a9",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Lift the small bin for table waste and transfer the contents.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "686d5ce97d11d726410e11b9c11f50bf817f1eb4ad5671437f981a79b0132745",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Grab the desktop tabletrashbin for small trash and pour balls.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "644625bfb5dcbf205094add9e7387a227593f6eba8c19c3f56aaabfac91136fb",
+      "python_rng_sha256": "82d550040559ee118e057cc55420521ae2ba06e85c5af143c7d362c2886c6759"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the lightweight round tabletop trashbin and pour into big bin",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "b747826e703aeae239294c3afff054334f117d3b99eaac03b371e211774e7d8b",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Take the small smooth gray trashbin and empty into big bin",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "f72dec1ae9f3363de803684ab4afd24863c705b735001b99ea176019a5bc4be0",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Take the lightweight round tabletop trashbin and empty into big bin",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "321d23528921df4a5fb2d111096a3fb0b9d8746e142f949abfa56efc3221813e",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Lift the tabletrashbin for tabletop use and transfer the contents.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "c83fdc38cc43ec6f4bc4c96977a626f1399b44e4fa306f546e38cb6b7cc2a614",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Grab the rectangular light gray trash bin and pour balls.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "6993a92e98d7fa501befc3ba537871e323c302034e4598e5bc4b850cb922b878",
+      "python_rng_sha256": "703ceb06474c5fd094718c06f32ba7d011336e4dacca9cf26426826477d36ab9"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Lift the little tabletrashbin with smooth texture and transfer the contents.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "6179669db2d80a1ab8c38e2aef80ab344d33c4f9fe67adddebb6a800c3bb9f5f",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Lift the plastic tiny trashbin for tables and empty it.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "53beee2411521741ab3e14b24fd203cea8859990fc7ff133754dba8e72790d43",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Pour the lightweight round tabletop trashbin into the big bin.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "87d901ff668cb805bdc3ed552675187663a1f01419042b6ec906feca1021ad7e",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick up the lightweight round tabletop trashbin, pour balls into the bin.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "c7b1816f01a7dc9e6b90db040c9ad736b0a8fb521f99856f150153cbe2546eb3",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Grab the compact tabletop trashbin and pour into big bin",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "cc22eaa31bb0ad471dacd020e05dcea2ed593493b3c0147b4bff2dd8851352bc",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Take the gray trashbin for tabletop and empty into big bin",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "aa52fafc925eeaf6079def402679cee2a425761620d834d29d9f4cb5bf4bd891",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Pick up the lightweight round tabletop trashbin, pour balls into the bin.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "b10160a7969a661ab9b9457e36cf2b5d645bdd7997f660bcd5437cfd508d855d",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Take the lightweight round tabletop trashbin and empty into big bin",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "62b64ade6cd0520c57bb521e2be1f0a80bea96a49065dc09d20640bbcb6d78e3",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour into big bin",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "98995f9107df41e9865550d89ef644230de2b140fd46c3a6a2b7df927c56e505",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Grab the tabletrashbin made of plastic and pour the balls.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "4263509d804f0b3ca02ed748cabba32114d91478b2e32358d52d3aab35d2cf87",
+      "python_rng_sha256": "93453c31bdced51d85ddc8f38f8cb4cb68d7740fae11a6f68a4ccdd94f3dfad1"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Lift the small smooth gray trashbin and empty it.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "19e631aa70206f4c81a70ea169b9ef8c223281cbd8e1023f24d001926da6d7fc",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "9335eb54ca83edf7c87ba843e07a906b447d2710da11ae551b2c1bfa4b9f8ffe",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Pick up the desktop tabletrashbin for small trash, pour balls into the bin.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "f3642a12b26881d2307a936b05c7bc8e3b199908a36de6424f51600220f98642",
+      "python_rng_sha256": "641f101336ed62fcb90e2d5f33a7727fef71fbe8f1d3bee803603279c25c7d68"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Lift the smooth plastic tabletrashbin and empty it.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "c929b70039e76c20ce86a0f6d58c7577f14c0eeb5ab4ba202994c18107314df2",
+      "python_rng_sha256": "724e23b9bb3abbcb04c84fffc2fd61d9085acdbe5f14dfa28e3020e0aff82a7f"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Take the lightweight round tabletop trashbin and empty into big bin",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "e4ef4552cca233f1ca6f0f7c62f0c142c8c4458510ae0b875ad806769afe1180",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "f0e2e1163ec6d1a80498464240c14ba8692a2b1cf672f1f6b5300bf11d8df9de",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Lift the desktop tabletrashbin for small trash and transfer the contents.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "5e856b79b8928eba7bccb67846341c1ccc6943492c02a901ceb9de0fe0f1f852",
+      "python_rng_sha256": "9b8d153a97efa535cb6bbaa2f4030c69aebabaf68d643fbdda91c169ea1e5db4"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Pick up the plastic tiny trashbin for tables, pour balls into the bin.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "184f2c7d0081cb288d8574ba1db5769780a1824b6382c30449af620699c376a9",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Lift the small bin for table waste and transfer the contents.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "e0a539544e343d4917c9c22cba0aed430d0b4a9ff53dd7740c93fbd868634a9c",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the rectangular light gray trash bin and pour balls.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "5f80f2d21c23d92875bb831c0127c9152110f33f05fb96eadc6efaac5a9a97f0",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Pick up the plastic tiny trashbin for tables and pour it.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "ff73294268bdce69d445223b0ce30cf6a07006cdc8c0328de0be742c081a2a43",
+      "python_rng_sha256": "afd6af3986698b4884b31a5b85afacd2af4c61622198b119330ad72093d38a70"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Take the plastic tiny trashbin for tables and empty into big bin",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "7ffe2b82ac2753d2e13dff364609d634ed623ed9259ae1322b6422a3f1d06003",
+      "python_rng_sha256": "c0f3d1fd12ec1417cf428434ed4f83aa31aeced2ae75e9d446811d736719b55c"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Pick up the small bin for table waste and pour it.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "9061484d2378083a22c225e599774304560316e8c4d6bceef5953bd46c91563c",
+      "python_rng_sha256": "458d0e567e64b0df97562514d5ab8f21527825b973fe837244a3f84103bfb939"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pour the plastic tiny trashbin for tables into the big bin.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "646906221917f14f9da5a33dd0777a71e6a35cb2c8bec3400de267c28006aacd",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Take the desktop tabletrashbin for small trash and empty it.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "2a895f708a4ab044b6f44e9bc6babeb268f2e34f2a1c15fdd912a2a4e0414390",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "1e9db1f4bac35cbf8a44f52438a6c6311de1c68aebd1be8eea42ba1d5ec36569",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Pour the portable gray speckled tabletrashbin into the big bin.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "b6e70f76581e17154e44d88ffba170b38101a9398f64584185effd52d8173743",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Grab the small bin for table waste and pour balls.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "ac181a351f4c6080f10bc25150e22170dcb89968ade1efc180d5d97aec63d79b",
+      "python_rng_sha256": "3213adfba615c638e08f30022765397a1fa0f161cf5f2b91c0d75f8e0679e2b3"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Grab the small bin for table waste and pour balls.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "961cbee291aee84e87995e49ecf3fe7183305b76218d5fee6a3ef652b7e05b98",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "237d09b5bf5e2850b657393c8eb23a088be191ec1184fa05dbf7af0d1539832c",
+      "python_rng_sha256": "6572acf82782257dc6a0d975acabf1301edb168107a3f36b619a84f5946103bf"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Grab the rectangular plastic bin and pour the balls.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "51878df29eaad822c07a29e6468cb24ca76ae56031d99a3d44ff654e0ae102a9",
+      "python_rng_sha256": "3ed2aed823132ddaef29204e5afdcb8052ca487d89e96e78637dcb4af9fef797"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Lift the small bin for table waste and transfer the contents.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "f63dabdc8c995e2b11487c04090dfdf3b6182c0a9ca0124e96fbc2241a700626",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Take the portable gray speckled tabletrashbin and empty it.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "a56f3e9b0e77f1b625f36e6cd72a82222c13efff28c4ead3f6d6105cd54b572f",
+      "python_rng_sha256": "20e50b2baef9731c256e857d47e74b054a5718b08f1bb00bf80be6745bdb9fd1"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Take the tabletrashbin made of plastic and empty it.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "3c0ac64ef85edad73f2d05835682f979369302ae9e30372e5adf30f2b7a3ff93",
+      "python_rng_sha256": "4ba466d3a560b01f43e896209cf2676fed57ea49c64e47af9ef753734c18b564"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Grab the small bin for table waste and pour into big bin",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "eff1713f9f4deb2539b6fd542fcaf18bd79382678767552618500975bfe79019",
+      "python_rng_sha256": "4ecf99768d1e921206f4386b31d79228d48f5c997737c48320cb39bc12deaece"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Pick up the rectangular light gray trash bin, pour balls into the bin.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "735abdab471d3444b2e76bd359c6392fcf085933354e98dddf20a3a70bdd128b",
+      "python_rng_sha256": "b97835f964eddba47caf3d6c14ad383d788bf5c6867cbdf8cd7749870acc0710"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Grab the small bin for table waste and pour balls.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "16c1d3c96e0ae15ad6be40a1ae2471db9ed3cd19e9bf02ca5644c6c1f77427a8",
+      "python_rng_sha256": "4e7a970413cecc1046d625d3e59be9db7d14574835261a8c110d35d7999661ea"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Pour the lightweight round tabletop trashbin into the big bin.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "9a995526a49c1fd250ca100d63b72d291fa1cbe8b40a459c5c5fe62ab3425c93",
+      "python_rng_sha256": "051df9d9ba7276526269499efd5f5bf7f896c89cecc60ac127d78fe1cb5eaae4"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Grab the gray trashbin for tabletop and pour balls.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "c68197eb1209551c78f55afb8806c68f788148cdd823100181e9da5267ecfbf0",
+      "python_rng_sha256": "a628c7686232afc4b46963af196be2b69e016e642214ff5f24e756234f7423ae"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Pick up the gray trashbin for tabletop and pour it.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "080644ad520351a09b3e27eac38a0508e62781196e4d0e013b1d336d15615c27",
+      "python_rng_sha256": "69ebec19d5d38b2fae7b6baec2729e5f059cda8bbee328e6587e294df125e63b"
+    },
+    {
+      "scene_seed": 4300136,
+      "instruction": "Pour the plastic tiny trashbin for tables into the big bin.",
+      "torch_rng_sha256": "9b704d71bccb81d4bda96ca2edb59a437ae1fe133b8ca31ac464397f02f3f9f8",
+      "cuda_rng_sha256": "e5d838fd32c14600eb13aec7f51eb221b3540de5b24a6b8e2735f9e563c24391",
+      "numpy_rng_sha256": "5fd701d88b9ab6a431041c92531111c63b5a37fdee53cbfc92a9dd6f96f70f2e",
+      "python_rng_sha256": "f5720b38631a62d8c2ac212a3bf0fff3d3278e136d00ffd02af80f91a02031fb"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Pour the lightweight round tabletop trashbin into the big bin.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "2942bb590a6ec8fdf2ddae469b9890284e96eade55e3bed11e3924db819373ea",
+      "python_rng_sha256": "2a14caf6b2a252d1d59b3cb32b1294b8134f6380a8fea0602d2fdf6d9399361e"
+    },
+    {
+      "scene_seed": 4300143,
+      "instruction": "Take the lightweight round tabletop trashbin and empty it.",
+      "torch_rng_sha256": "5ec9621e19047af235d34a976eec492288b1bff77a4de78df29813dd94234dc5",
+      "cuda_rng_sha256": "42b78f37d506b508c2d2c8deaa5e085bed012e6dc151168cc3786157d4a6da4c",
+      "numpy_rng_sha256": "034806ea3ebbb7c6abda6681977bd2e22f40df10fed809d6f2955510e6c924d7",
+      "python_rng_sha256": "17ad351a6be1ee83d137d71b5fd17fbcd22f1d15f2bdbd20f9f0abe8333f34e3"
+    },
+    {
+      "scene_seed": 4300147,
+      "instruction": "Lift the small bin for table waste and transfer the contents.",
+      "torch_rng_sha256": "504e12686e64e81f42e947b8978ab99c9bfb01f6e13c486fcc9b0daa74612c50",
+      "cuda_rng_sha256": "0ca42f2b4b85b5ea23700b6c154156e3288cb8719d2d86b383d5887dd4dfd700",
+      "numpy_rng_sha256": "003f6b40abb912c21aaaf457db853db7fe7713d1f2d1fcaf2849cf19335eefb0",
+      "python_rng_sha256": "5899b144335f59ff5579254662a66e7ba668d5c41ef7977c5def49a2f8a03c39"
+    },
+    {
+      "scene_seed": 4300153,
+      "instruction": "Pick up the small smooth gray trashbin, pour balls into the bin.",
+      "torch_rng_sha256": "c2df1984d9897f1b21bd2d7144ff9df7afaed0f2793a98294bd2c9b2ec72ad72",
+      "cuda_rng_sha256": "17d8c56a4fbad5344bffd52962adb54f80546c642a1d280ea63e716b24667d81",
+      "numpy_rng_sha256": "a654b38830095df76ab802303059e80effccaffae1306e54215c6052d1331bb8",
+      "python_rng_sha256": "1e4d19e46fcc742f95fa4a87a905e23422a44185790539f35ce9da020fc841bd"
+    },
+    {
+      "scene_seed": 4300156,
+      "instruction": "Pour the plastic tiny trashbin for tables into the big bin.",
+      "torch_rng_sha256": "e67b8e5dc2a04ce5cf1866360e2616b0c0c2076d67d00ebffaa42085a9262ae2",
+      "cuda_rng_sha256": "0d5dcab90c77f54acba9f015b280ea2949e6af2a27ee4c9d846ebf4c131b0d47",
+      "numpy_rng_sha256": "ee0982061227ad623f83f7e78c9a663be9c66c5e0867a3a68f8d3f8051d675ad",
+      "python_rng_sha256": "7e8804c65b4c15860a94d142d5926c5e9eded4bf8222cc723553227bd7f858ee"
+    },
+    {
+      "scene_seed": 4300157,
+      "instruction": "Pick up the small bin for table waste and pour it.",
+      "torch_rng_sha256": "56f4d05a99060955f891b3db3cbae774c64f9d9f399b60e863ea1c5f56c9fd29",
+      "cuda_rng_sha256": "346a34a0e11d40c3862a23ccd96529ec10c0faf1b88bbf96ed858b2891af3d9f",
+      "numpy_rng_sha256": "69c63ea2e64d4238acc9cabefac54b165b647090321088c100ad2e0fa8111254",
+      "python_rng_sha256": "0aabeca92597ce5a9e3e556223ed0961b6a877b568a884c0715108699383b80c"
+    },
+    {
+      "scene_seed": 4300158,
+      "instruction": "Lift the smooth plastic tabletrashbin and transfer the contents.",
+      "torch_rng_sha256": "a8e19e9da7a455d60326fe0ca5e82ca893bdc6e90b7549b140f5899fe3c96cf9",
+      "cuda_rng_sha256": "2d396904fe6e25c007ef3706d321633688ad5ccc8f8ac70bd974847a2027bb46",
+      "numpy_rng_sha256": "c59079529f0063c017dc65cd714014e23f521efdc98b4b911b9dbcae810b8552",
+      "python_rng_sha256": "2298d5c90c2fd6594611dbee5f1fd87472b45218c4cb7708c8490efad2a5b944"
+    },
+    {
+      "scene_seed": 4300162,
+      "instruction": "Pour the plastic tiny trashbin for tables into the big bin.",
+      "torch_rng_sha256": "dfe53a7ef230977c2e20b093f3277d2db3e86ddc371d6f48efe6d17207d08679",
+      "cuda_rng_sha256": "82b3684cb72a06fe28c72c6f63a79993872c897cf1053053c7a36d9a05c838e2",
+      "numpy_rng_sha256": "1e9c864f75587e594cb7caad7041d7e99e95f3a7d50848f95b2f0f1309009837",
+      "python_rng_sha256": "0e03c3b49af554d8352833e0978ea83ecb8ec1803c37963edec9df9b252e3851"
+    },
+    {
+      "scene_seed": 4300165,
+      "instruction": "Grab the rectangular light gray trash bin and pour balls.",
+      "torch_rng_sha256": "d70a065e1875316ae78be4c60c91488115f0aa91b49bc2fabfe79bcffa75d44e",
+      "cuda_rng_sha256": "c2d607bd8f9471e78c57d3af2f137d653ae7f61082e0cbc1c36cb10f8c9484e5",
+      "numpy_rng_sha256": "21b3a3c3aee0e6f72a5bcf6d582c32131465512926108900e0361856aba9f069",
+      "python_rng_sha256": "e2e90523f922e6ff5090779e044d4bc5e04e3a0e233fc0d19122c0b9d7d0a701"
+    },
+    {
+      "scene_seed": 4300174,
+      "instruction": "Take the portable gray speckled tabletrashbin and empty it.",
+      "torch_rng_sha256": "ace5602c8194ac4b54d27f1b1a97d6951f27c599a63c56efcb17ee1aeb38d1b2",
+      "cuda_rng_sha256": "9e98529db88fdbbc07c828b32f0678b24b90514557d1634e9e13bbc3305ce880",
+      "numpy_rng_sha256": "3f3fa6ba9972feccb6dcd55cbb0c00b51f1bf02663d22d8c51367cbc6872a102",
+      "python_rng_sha256": "787948035f56cd8461d0864ceda6be7fcf0816ea63ac1a76ed64cf923dacf633"
+    },
+    {
+      "scene_seed": 4300176,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "c8326b435650091782f0c5e90093f2293de8030cceae5461bc5c799b75977ae5",
+      "cuda_rng_sha256": "b6607ae2aed3b586da8298c02c7f02709412b93dc4788441964983bba06f5212",
+      "numpy_rng_sha256": "4cd196ed5ed25708eea994cca459fd886a83d7f975771d71eb2afeeb0b4d16be",
+      "python_rng_sha256": "a985cf861738b2f9cee3c4db522fde5116c1c5f86193ebf1951cc1b1e2b0c8f0"
+    },
+    {
+      "scene_seed": 4300177,
+      "instruction": "Grab the tabletrashbin for tabletop use and pour into big bin",
+      "torch_rng_sha256": "1bf69713ea38bccd8847e5d921e3cd2eadbd2a04fd90482b65017674beba9603",
+      "cuda_rng_sha256": "6dca0f3182623ad4c81ef93427814e59cc31d9b920207e2fc288cf4e4a34b1b0",
+      "numpy_rng_sha256": "4cb7c2ad002c596bc9170e8db61b2907de41f9734d15f19186aa39f6629d1286",
+      "python_rng_sha256": "8455525124abc6123b8376fe62ae66da070c36733fbbcd46d33347fa8e1834a8"
+    },
+    {
+      "scene_seed": 4300178,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "d6260850b6db10316f6ddec1ea0fff5cb8923f9ea0147205c07ad483395bb514",
+      "cuda_rng_sha256": "05e7cd0da4138ef901d7b9c910c037abc8c331ec5a35e3b5a9fefadfa6381053",
+      "numpy_rng_sha256": "8ac1a9fcc47d34843769effd0bb7732ccd2bf1b40b80fd8290d387a6f7145a2c",
+      "python_rng_sha256": "07dfc91b22e05911fd8e17617d7cced64b8cc62a64ae4126d19f18d8995eb377"
+    },
+    {
+      "scene_seed": 4300184,
+      "instruction": "Take the smooth plastic tabletrashbin and empty it.",
+      "torch_rng_sha256": "eae787e8f7c62d7276ec0cfa2f2f04c321db1814c49059a97ec71b6375216ed6",
+      "cuda_rng_sha256": "3e1493280be7e2a6bfaef58ffba9cd9025f4eddae40c6602cf5495f463a08f2b",
+      "numpy_rng_sha256": "d8fdb279bbfbcd25b079038d96456fb62afd1285462f7a88f1e8e3c9aac154ff",
+      "python_rng_sha256": "e13a365607ebaab2843add2f08fdd08bb97820b947179c12a4ef8a7da26bca8e"
+    },
+    {
+      "scene_seed": 4300191,
+      "instruction": "Pick up the lightweight round tabletop trashbin and pour it.",
+      "torch_rng_sha256": "c52e92c304eea99560744b5da6968464747d3e468030104551a321901d413cc6",
+      "cuda_rng_sha256": "c958d7a1605a730408654be44d5f2176a98d733a11da5fe90820d92328c9348c",
+      "numpy_rng_sha256": "8f2f0e89eab99efe18e6e07df6fddfd60dc71873060d51c86ffd8b2cf41a878a",
+      "python_rng_sha256": "c39fe6b1c7a2a46b4600bfdde922756bcca37411046d857b4d54fb328ccfc4e5"
+    },
+    {
+      "scene_seed": 4300197,
+      "instruction": "Grab the tabletrashbin made of plastic and pour into big bin",
+      "torch_rng_sha256": "e110b4fc738a82036bfad67de0aacf83bbc55d2726a45eaca1f7f6a2da4ee414",
+      "cuda_rng_sha256": "9bc8f99fc5b0fdea76ad15a24ad342294eaf1578e68a68dbe86dd862e3da3f64",
+      "numpy_rng_sha256": "26a2d894194e1c83d7de6e966a224e204c8c12ad84b6fbba66798c0bfae105e5",
+      "python_rng_sha256": "4fc2caeadad139f4b54b9c340bb21201eba0aa20294dd2b1f9c5009169bff688"
+    },
+    {
+      "scene_seed": 4300199,
+      "instruction": "Grab the lightweight round tabletop trashbin and pour balls.",
+      "torch_rng_sha256": "c1985c69497602e02916fbe0e954c3664fb2295762e1062a4160e0ab1d9fb442",
+      "cuda_rng_sha256": "5c351b7f16b7d01d4997d4077ebc401061726411a7c9962c3c3e624b17aeefef",
+      "numpy_rng_sha256": "5a4208b707f801fd70691f620832f14c437d2e3bc848844aa54a374796803866",
+      "python_rng_sha256": "eaa233058dd08281c6747ba8572ab4756eb6cf5c74b49a77b50c342d8e1684a2"
+    },
+    {
+      "scene_seed": 4300200,
+      "instruction": "Pour the rectangular plastic bin into the big bin.",
+      "torch_rng_sha256": "84fb8a7ec367538541b2fc141afd7ca02805cef913ca42c18bd627bb10aaa624",
+      "cuda_rng_sha256": "d0c5dd05bb8c08322c0643d1cdf1f2aada9d578cd6d5b08c2d60776d3ef565af",
+      "numpy_rng_sha256": "d3b237c958e7c9e3d680d9516962021d795850d7060c56497b9961b6759a83d2",
+      "python_rng_sha256": "a3a0241f327dd186b292cf9c9d0fa816504356288d6278994819aaac5d10e2a8"
+    },
+    {
+      "scene_seed": 4300204,
+      "instruction": "Grab the little tabletrashbin with smooth texture and pour into big bin",
+      "torch_rng_sha256": "0ef889b9eb0b294d048e2e51a48209757bec7f7f99072cade407e725d0cf4ad9",
+      "cuda_rng_sha256": "36c9abc2e2f5d015266287b2229bb14faf3f526fcef9ac3b0cc191a406233757",
+      "numpy_rng_sha256": "25e57cfcca829317a2788ee64ac7b90dbbffef9b34b99bfa9e16fef1824c0723",
+      "python_rng_sha256": "18da1cbb9a79e029ac1384058894cea54cdcf89a84d26257b57a9664e4bf1ecf"
+    },
+    {
+      "scene_seed": 4300207,
+      "instruction": "Take the portable gray speckled tabletrashbin and empty it.",
+      "torch_rng_sha256": "d6abd568cc5b4011dc69a6de923ba49d78319155b38c5ed34cf4ddce6ecb57e4",
+      "cuda_rng_sha256": "9aa227efe7f96187d63bd3108a0340730c99c1bf4fe84949c138c033c99a3cf1",
+      "numpy_rng_sha256": "c375e9c0c600c2432232f1ccf41a56c6b8baae054ed2f682e6268aff4f29764f",
+      "python_rng_sha256": "5e92c24f750a1a26bc1b82d9b16860f4dba31fe08afa88cb59ab3075c55d2037"
+    },
+    {
+      "scene_seed": 4300209,
+      "instruction": "Pick up the rectangular plastic bin, pour balls into the bin.",
+      "torch_rng_sha256": "32f5bebb4fd570bc2a8e7a4e99b82f944eea8d023eebc7b1bf644a2a6716ac9c",
+      "cuda_rng_sha256": "f47ac709d49be6c82666eaef91396ff6f7a7c5e16ee583014af564b666ff7e6e",
+      "numpy_rng_sha256": "3a3f20b8e5c963a812629739e61130bff11ed4a31c710bc29688f44cf9bd2d27",
+      "python_rng_sha256": "b7710860e0cea2f9c392bddfec4a3f8b92168817366878dd289d0854d00719ec"
+    },
+    {
+      "scene_seed": 4300210,
+      "instruction": "Take the small bin for table waste and empty it.",
+      "torch_rng_sha256": "e5dd22c5e9b473a2279e7cb5502cb56e52549d9b268f32ea80527d42891c662b",
+      "cuda_rng_sha256": "4958baaea192edd0c79f1b6b485f4b961dbc1cb25a82b63eefa01bc665c81359",
+      "numpy_rng_sha256": "1f461252ee8b914ce2a84944d80fddcf85b47e40995c7d0db7f5b2db07d37164",
+      "python_rng_sha256": "763f90d5fc6c94b4abd1684ce871985f47c1e668b9d49798acf32a97a67720c7"
+    },
+    {
+      "scene_seed": 4300211,
+      "instruction": "Take the desktop tabletrashbin for small trash and empty it.",
+      "torch_rng_sha256": "7e4799a4c3f87c615ff34124d84fcdd0d5e78ec78f233ecd5729f13bdb2ab6bf",
+      "cuda_rng_sha256": "0fe4e194723bf2ac21a5b65097a30c106eae2d8bef862bc0ba193b61c49af18d",
+      "numpy_rng_sha256": "2efe6a8a56f888f5c5d382147eaca2718a242df694b88e81771fce6145bb9ff3",
+      "python_rng_sha256": "3a9987c88aa9eb03099891d313445e41a21a382f03fef78efff9a3f7164618f7"
+    },
+    {
+      "scene_seed": 4300212,
+      "instruction": "Grab the small bin for table waste and pour balls.",
+      "torch_rng_sha256": "af9494d823a28e29e62390143f1f322f87b49b5595abbca09950ee2aefe24873",
+      "cuda_rng_sha256": "f7d94acf813b1bb01b8183e6b865286e0ee834320e7c2d5823fa178a8dccc50b",
+      "numpy_rng_sha256": "68af9663475a195ae15868a695f92104d5efbee6d788aaf86888dc34123ff563",
+      "python_rng_sha256": "58a2535d27c98881801b8f9cb1d65fd40e9fc4ab5eacc337dc730b960db676f5"
+    },
+    {
+      "scene_seed": 4300222,
+      "instruction": "Pick up the small bin for table waste and pour it.",
+      "torch_rng_sha256": "a666fc0cf796ad2a962a0e9ed7816b656335a928a2fcfbe6e197404426b3920d",
+      "cuda_rng_sha256": "c986b93ab502a48ab6c078e1731c6e08413fa429cd20e2624d38bc182354f7f0",
+      "numpy_rng_sha256": "131b9eaa1485825c109ddabd196c7917b9638a6bbfe63417c3a53cd4e233ee9c",
+      "python_rng_sha256": "6892bdcaf7a360059ccaa1ea91266f583f6cde46a1c18df647947d98098a2ddd"
+    },
+    {
+      "scene_seed": 4300224,
+      "instruction": "Pour the small bin for table waste into the big bin.",
+      "torch_rng_sha256": "b5f06f2e6bac85fb694ac03fba24075d88af02d381ac628463c1081bcaaf7da5",
+      "cuda_rng_sha256": "7b208a307559f70b821e709c738d855b52c6bc301b2a0b73bac85bfba40d1511",
+      "numpy_rng_sha256": "d054f74788a8246d1af3d24a1dca7ecd04639e2a42f7d769f2f49d642d82ff48",
+      "python_rng_sha256": "9181ed726d1b10a5aeffe605fd9a8bff8a0e13955a50bf08efeb8100d2858c7c"
+    },
+    {
+      "scene_seed": 4300227,
+      "instruction": "Take the compact tabletop trashbin and empty it.",
+      "torch_rng_sha256": "c88ac399313fb18dc639df5bc93b526825420a6b3f0781e02e098f95bd95ab51",
+      "cuda_rng_sha256": "752ac2a1bd5451ebd7f8a8280a9f97b4cabbec2661cee9e285d6d232ecc78bbc",
+      "numpy_rng_sha256": "bd8a76b7033be05670e6fcdf90045a578ef250f271b6fd3693973a98ea7af0b2",
+      "python_rng_sha256": "c6591f90f7c57e25c6e4c9d4e6c2a3918c79ebee46827a557def2bd3b7552175"
+    },
+    {
+      "scene_seed": 4300228,
+      "instruction": "Take the tabletrashbin made of plastic and empty into big bin",
+      "torch_rng_sha256": "847575255332c0a9dc8fb89e85d4682d33ff860a26378a76710af479a95baf11",
+      "cuda_rng_sha256": "75c1e44aa4375ca48c12dc2531e82b9b273a680e935cfe3e5f61b2721b9e23dc",
+      "numpy_rng_sha256": "73c5df4602e207f13ea3be85278264a0d2309a7bcf827c5cfd4a386344bcde0a",
+      "python_rng_sha256": "9b9b9171eb11cda8dfb4ef3d879cd844c3cecf0ef6c09f27c5d8113f444acf50"
+    },
+    {
+      "scene_seed": 4300229,
+      "instruction": "Lift the desktop tabletrashbin for small trash and transfer the contents.",
+      "torch_rng_sha256": "7ca6adceaab31245eef23dd554dfb50c4b702b5a90edd6882740fdd795f043e6",
+      "cuda_rng_sha256": "7fc665d9bbe441d6dc0cc845b362c3c75ba2cb151e20d05faa077505a4e561cd",
+      "numpy_rng_sha256": "8e78103017571a7ac6900160645da2fa768a324b9595d9c52e8c7303b23292d2",
+      "python_rng_sha256": "da03ebb9cb57a756d49febe4a40b16699702945d5bea780e49dee2771d1e9319"
+    },
+    {
+      "scene_seed": 4300230,
+      "instruction": "Pick up the compact tabletop trashbin and pour it.",
+      "torch_rng_sha256": "bff3ec2f3afe9f1719e2bd0fa54cc62c109eb0e2467e7bb681ab081a5ef6497c",
+      "cuda_rng_sha256": "c4475074213270d03394d60d18a2218943556cc0bef01277d1b34d054ef2fc7a",
+      "numpy_rng_sha256": "604cca3d4c4cd4b820857484fba45615b7f734475b489adf1da823c66a12a13c",
+      "python_rng_sha256": "ccfdafdda108200b6125f8d86200a6221afff2248a9027c7762a3b7c22f1d230"
+    },
+    {
+      "scene_seed": 4300234,
+      "instruction": "Lift the plastic tiny trashbin for tables and empty it.",
+      "torch_rng_sha256": "61070cf53addf023cfb085a3d090a2c57d1afa3f2073b87bd34db3111f9c0e70",
+      "cuda_rng_sha256": "cca8d4238f699afa98564ac4a1f58d075d93f2a0ed60d4d7440c836ad2b1f402",
+      "numpy_rng_sha256": "870e391678a07d3eb74964ff159de8e0b1a0794b5a311b9a529c75b6755f93e3",
+      "python_rng_sha256": "2eaa657ef55309739d1e079a7641fdf4ea366aba6bf695f2e831afc6a73515df"
+    },
+    {
+      "scene_seed": 4300236,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour the balls.",
+      "torch_rng_sha256": "124f3e975670e562b5db7e2b93e4895bd922c356e36c33276ccaf7a2e99e3e9f",
+      "cuda_rng_sha256": "8777fdd49acaf5c43efa48682d4ab40f4b25d88c5a56550fff7d4e607d3045ab",
+      "numpy_rng_sha256": "2a883259845819bb2b696944ef7e38bc07a603bd805c8b0e9ff6d768bddbdcef",
+      "python_rng_sha256": "8ecad5f86275dc1a655701ef3ab4905209c09666f900646e08cb1a009fe19785"
+    },
+    {
+      "scene_seed": 4300244,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "bc49c4afe582bcd642b9afc451a7d372d15e1f03e5168a1a51153b9938020b45",
+      "cuda_rng_sha256": "ae49d922d86748fdb87407bfb2d313850384cbf7a9b4883b2f45c1a56900f1ae",
+      "numpy_rng_sha256": "3005dc21031b822870a3a88c204f48cd1e50ad03b7daed1cacbdd99cf04d0ac2",
+      "python_rng_sha256": "720049d340df1667cdebed97d7d77a64e4e1fea4c9e53c3b0da75e232e5c6773"
+    },
+    {
+      "scene_seed": 4300249,
+      "instruction": "Take the lightweight round tabletop trashbin and empty into big bin",
+      "torch_rng_sha256": "c8b7382bf28c7bc88f1e36dd3c3b04fe1c41695a536d174a6fcf7547983b8033",
+      "cuda_rng_sha256": "17fe33b79da27ddb4f0498a9fdf1f509a8523b76edba1090309f153099f69402",
+      "numpy_rng_sha256": "9078265959383921a409e7a43fb730d651f19e2314e384f8a40578cc8289d873",
+      "python_rng_sha256": "0d7ee5e7091b7fb562871b9a7af57a595e4ee77b4453d690fb2b37435e862ad5"
+    },
+    {
+      "scene_seed": 4300251,
+      "instruction": "Pick up the small bin for table waste, pour balls into the bin.",
+      "torch_rng_sha256": "45311d55dde9cee07d39b4929f56c6eca39efb821548a44d12e0bcc9f2a28d88",
+      "cuda_rng_sha256": "ad5898a399171772c124c44969132c51bc03bf84f1fe27c0c581313553ca0d8e",
+      "numpy_rng_sha256": "b9c5bfdab231bdca7332f76bd35b25553a6ab977fef8e1681e6998670338215d",
+      "python_rng_sha256": "018553d8961489458bd6bbf4bc5870e3080ec3fdc842bdfe6edabb2db2544421"
+    },
+    {
+      "scene_seed": 4300252,
+      "instruction": "Take the small bin for table waste and empty it.",
+      "torch_rng_sha256": "ce3814777bd904b197216c11eefbfdcf50863f75f35081a33ecc9b13f17adc2f",
+      "cuda_rng_sha256": "1ce4b106e0e359c7c3dc7ff67c2f1c2338b0849617eaa69118653f60ec92a55e",
+      "numpy_rng_sha256": "df05b6590b738ace1541a993891285d1b1a89330a4bd84da9b66000bf423790c",
+      "python_rng_sha256": "63c417deb73ad23ce24a075471eaf209898e242cbfcf03beab2700edabed68f3"
+    },
+    {
+      "scene_seed": 4300255,
+      "instruction": "Lift the plastic tiny trashbin for tables and transfer the contents.",
+      "torch_rng_sha256": "7c2b3f250502c21d94ef2c4c9c8611671945727662eda70f8690975f6ed211de",
+      "cuda_rng_sha256": "2861eb07047f3735f4dd1a7673ca17083ceaa4eeefb662f123bea7aad839280b",
+      "numpy_rng_sha256": "71d6fb4dd2826e1e471d4473d9c81112a3cc9bed16c589023fc5497d392d2038",
+      "python_rng_sha256": "32540105af4b4ddac33393d1f79e7517f2f5b24099db565e6436d60e10d4e62c"
+    },
+    {
+      "scene_seed": 4300260,
+      "instruction": "Take the gray trashbin for tabletop and empty into big bin",
+      "torch_rng_sha256": "04561be7a722129fd3827f655a92f41d0c8ef4bf2a354c770b8e80161d4813e2",
+      "cuda_rng_sha256": "01a7e4894ca5b993806e2abd3896ff6756f4040297a65be30539c4888c32022b",
+      "numpy_rng_sha256": "504fea6cfb98553bb2c665c6b05f49e03df6ed5b8bbcbf5eb25dda29b26ed132",
+      "python_rng_sha256": "65de3e5d768487e9310a1357ea5e7c380830fd2840fc9a38d6b2b0309fb5450f"
+    },
+    {
+      "scene_seed": 4300266,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour the balls.",
+      "torch_rng_sha256": "c0d90f0be6494da9f6744e1d268776041f1e12eb430fb30699b0d13afbd897d1",
+      "cuda_rng_sha256": "127e35df4c3375a6661247489636f938b0b8346ed71ccae8c69b7513ce857643",
+      "numpy_rng_sha256": "acc9c74a55eda8b1136f6527a9ab0068b220d10681b9ec5f290e2d8c818d50b4",
+      "python_rng_sha256": "117a9fbc4c97f10f604ba4133ec77c5aa96b5e0c53eb7d37153dd6b2f20611ac"
+    },
+    {
+      "scene_seed": 4300275,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour into big bin",
+      "torch_rng_sha256": "44b7dd8e096fd87700f91fc9bf7fb17bf2773e9134934f8f764bb9a8053dc5a8",
+      "cuda_rng_sha256": "676f24ee946311b72b3a3588976edd2cc0f219d7438c3a972bd77a48a52d1269",
+      "numpy_rng_sha256": "0c905ebbda996245f20246b002ba73a2e5fdd333cf68e43976d6f1f15155741a",
+      "python_rng_sha256": "08dad377a477056d6190e1764c59525a8265b67bc2f88d4818b191f1c6f04a03"
+    },
+    {
+      "scene_seed": 4300278,
+      "instruction": "Lift the small smooth gray trashbin and empty it.",
+      "torch_rng_sha256": "611b8c24b97f8b8499e222ba19a04feccaa68a2412859f42a03ccd1f950672d3",
+      "cuda_rng_sha256": "17809aff5b3200608c859d4ccffa9f538e2bf8ff6d652dcd48c09844c18e367c",
+      "numpy_rng_sha256": "76c7b02da3556b1fc72505d81123277cfa7db8d4d907051edb9019087f41c171",
+      "python_rng_sha256": "8aeaa635138b960cdaf321cccdbb001b88d966ca5dc6e3e7b6830cd78f453bd6"
+    },
+    {
+      "scene_seed": 4300280,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour balls.",
+      "torch_rng_sha256": "94d687419a1b22592fb189fc40920987752acb5a576a04400af18d41219786c0",
+      "cuda_rng_sha256": "560e1b9bd3efc647b9d41bac7057de27702d64f4d2a059eb0f1c3ccfdd55ff11",
+      "numpy_rng_sha256": "f5159287d3cecaf62302605c505bcc774d14eeb628e19d5b7583ad9693a50659",
+      "python_rng_sha256": "cc3caf395fbee9e4aff0ae3442c41c975c55035618f746c3a430f9fc8d2a02ed"
+    },
+    {
+      "scene_seed": 4300282,
+      "instruction": "Pour the small bin for table waste into the big bin.",
+      "torch_rng_sha256": "41b5cc3f5440ac5291dbc1bf422425e49c914c078a33880994e2a6aef8cf7406",
+      "cuda_rng_sha256": "04f60a98b1f72f790b13585488b1d340dead0299ca73a87b70bd0e5f62c6316d",
+      "numpy_rng_sha256": "2b42bb8318d7cca13e4217387b82238bb3041c14ed819bc0cd1f223c91a00850",
+      "python_rng_sha256": "a7cba24d70f15e0bd82287a79b761fcebc17e9b52a4b00883f51896d2491e9fc"
+    },
+    {
+      "scene_seed": 4300284,
+      "instruction": "Pour the lightweight round tabletop trashbin into the big bin.",
+      "torch_rng_sha256": "6c1ab5b255c2e46d0b9b875b8aa7b5c8eb7b8202ffaca41529e8c0e16a4bd788",
+      "cuda_rng_sha256": "b701301d997c26ed08b0191fb22b917dfe909efb0f21f9ce31bc8caa393af732",
+      "numpy_rng_sha256": "3a5f1cc61a9d4d515abde2f5af4c66fb6678e266e1e2b49b3770e2a966eab1ff",
+      "python_rng_sha256": "616bc5350d4c0c439cd66072c41812462836997b029310a546035e769fe21257"
+    },
+    {
+      "scene_seed": 4300288,
+      "instruction": "Take the small bin for table waste and empty into big bin",
+      "torch_rng_sha256": "3e5c0e0f582f61b280bcb4f76d954cc0af9d0445a5d2295943085da570e5dc3f",
+      "cuda_rng_sha256": "2a7cb20b2225f25618292870f69ff716d0e0fc05ac4d789ce14e71a5c9cb9929",
+      "numpy_rng_sha256": "873402ec6593a7c57580c1b0fb0add0c98615670ba73de4f227ade2d322e9b53",
+      "python_rng_sha256": "d4a7d716a8fc17e99d061844dbcf3bc55e8be7b4c736166acb6f8455d01fa5a0"
+    },
+    {
+      "scene_seed": 4300289,
+      "instruction": "Grab the compact tabletop trashbin and pour balls.",
+      "torch_rng_sha256": "e56d886b94313856d2cc8398428db3c1f341b8bc19b428dc07e63398835b4061",
+      "cuda_rng_sha256": "995d95fbc417c41cae70a47af8a7db8f711a1d86051d9961df604629c8783870",
+      "numpy_rng_sha256": "18684816595ed540248139ee4e5aeda916764474ab38a13cbe5f87b6f23a57b2",
+      "python_rng_sha256": "a57e0bdc3f221b55160ee4ab891a5490e29f6067a70c1b922b1c0ca4d0a1d7e1"
+    },
+    {
+      "scene_seed": 4300291,
+      "instruction": "Pour the plastic tiny trashbin for tables into the big bin.",
+      "torch_rng_sha256": "3f2db63ef0caa53b14b09c65b1991d0fb7db8950d5e52984b2e3509c0e076c5a",
+      "cuda_rng_sha256": "b912817e22091bb6a2f88feff986dff24dde28b2deb64687d61b5056cb7ebd8f",
+      "numpy_rng_sha256": "26d914ce23ec68c1fdf38defa512ab5b95904a2291c8e61ae837d44adf0b94ed",
+      "python_rng_sha256": "45c2bd40d740c6d2a581823383e6fee2e4ba0580c1ad49742f84e64ef24dba16"
+    },
+    {
+      "scene_seed": 4300297,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour balls.",
+      "torch_rng_sha256": "57a06b9af235457ae933e8432216db79490a810859ff4e2dd5963f4a05067f3e",
+      "cuda_rng_sha256": "be66fe44baddc0874f7ac9fb713ca79ad3a3a767a8eb2aabe782ffd2664a9993",
+      "numpy_rng_sha256": "147f94fc2a75e4e204dcca20069e2fb57e7ff0c47b6927dc9ce5507ee98946c0",
+      "python_rng_sha256": "d21d6e8e2ed8ca1d89a80c58d60210f7c849a303a187619f79f134d774de425a"
+    },
+    {
+      "scene_seed": 4300298,
+      "instruction": "Grab the rectangular light gray trash bin and pour the balls.",
+      "torch_rng_sha256": "8b2be7f5bccce0566e406956f1efb7f1931a7a80190f255666c9e4450f767bf6",
+      "cuda_rng_sha256": "445353982c17ee8b3e9cddc26b93b3975dc48ad8a0c41a16b20477091accc797",
+      "numpy_rng_sha256": "ba30c749dc02b2ee514c9b1923c150bfb8da9a2d151f654dd79a721024586866",
+      "python_rng_sha256": "7e6d47895c8183db89f9b47b053a41093ade77d8f78c623f4f641954335b90fa"
+    },
+    {
+      "scene_seed": 4300299,
+      "instruction": "Grab the plastic tiny trashbin for tables and pour into big bin",
+      "torch_rng_sha256": "f8b5b47d3b213bf5143a1de0060d480e06f8b8e8e474603fc45430bc49ed7895",
+      "cuda_rng_sha256": "6c4f26980956760cab807c1cd722574c33a11c31b213107303e9454af2e21be2",
+      "numpy_rng_sha256": "140f6ee7d8ea994017d31f86cdca8070cf0a69e37eddd183451659797587b9ef",
+      "python_rng_sha256": "e6eff1d19bd1272c58050b7e45e93c902ca33f6ad85e6097ea595be26ffb3ba7"
+    },
+    {
+      "scene_seed": 4300300,
+      "instruction": "Pick up the plastic tiny trashbin for tables, pour balls into the bin.",
+      "torch_rng_sha256": "b6a205fb8a3d27cd725c8da3a0d4ffbce56565cc991adb22102528420bedfaa3",
+      "cuda_rng_sha256": "16ce44277b4d6e7eaa5b79e23c1fa0f2d9e35a109ed7dd9fe90847f1b4606a4e",
+      "numpy_rng_sha256": "a86350c1d63613c800ad2e71f791314305692c9791ef13d83fe7dd9a6909a198",
+      "python_rng_sha256": "dc7163aa2a4e328f38e5485da5bcb7ba9a64acb58b0f0c64ef76ba28a5bcb567"
+    }
+  ]
+}

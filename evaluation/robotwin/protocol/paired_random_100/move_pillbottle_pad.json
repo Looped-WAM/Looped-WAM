@@ -1,0 +1,805 @@
+{
+  "task": "move_pillbottle_pad",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Pick the hand-sized bottle with screw cap and set it onto the pad.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "3a3b6c071fb5a7835c9df96555ba028a966323dcdccc79c05dd3f7d87002f1a6",
+      "python_rng_sha256": "999f23b7cef4677adaaa80780c1607b4f05f4b513a0e10870d678c35d4ad26a9"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Pick the hand-sized bottle with screw cap and set it on the pad",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "a5b13961195e9b697815931ed0369bae362b7f102366118f79300abd39b5d213",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Use the left arm to move the rounded white bottle with teal base onto the pad",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "9ad8a6e9f1ad5e55f2d3fb5d588a0a148f49e7eb0be0cae43919c131d2f96e4a",
+      "python_rng_sha256": "9def8c3d5d7d5fd338a196b9d3497b8c12db30415640252183506a279ce920e5"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Grab the orange bottle and set it on the pad",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "5e2d29ef482d243864184469265f421f93decfb66a48d859af9bb81137b54e57",
+      "python_rng_sha256": "9c2b6ed5fe96f20a249e343800245274fa6a95fc87326ae12355dceb8ebae1b4"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Use the right arm to pick the plastic orange bottle with white lid and place it.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "05cb95a9d75eb9a8dbadf8efe62e817f8eb79180c564eae27d77978236d65107",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Pick the rounded white bottle with teal base and set it on the pad",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "3b6a844d0617c82c139b61e3a4b48cb2b4c5c627bc7fede9d8bbe1a3b935fb28",
+      "python_rng_sha256": "8bbd6cf6adb739ad40ccb463b7d1694b394bf660a32dcdb38d131236383d7b6a"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Pick the medium-sized bottle and put it onto the pad",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "d92c606fb177c4b054b30324cbc6cc85ef76589625e4c746a1b5573acb3cd405",
+      "python_rng_sha256": "7b56474fc2621ec8fc05b11c88f75ed8457fa3d13d9ef2a672af3b0b90c430d7"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Use the left arm to grab the medium-sized bottle and place it",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "966302697eb0d9d0c9716289b8e7e4586a20fb62741b0c4fc7c662a787eae379",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Use the left arm to move the bottle with printed white label onto the pad",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "dc04fe70a4bfd790e036b6d741fc0e82a896b6eba7eac2283f7217e5f1699ce9",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Pick the plastic orange bottle with white lid and set it on the pad",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "8c830ba68083021c490061fa360f467732bddf0286eb0821adb1f7c75bc9150f",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Use the left arm to grab the bottle with white screw-on cap and place it",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "0b55045aa1813155bc9110f618b5d0d2d981929e51f3aaaed9cb38de0d84729c",
+      "python_rng_sha256": "1fb863b84837cf6f3ca2d885f352d223027103fa6b63d12e1e36e95c4efd7d6b"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Grab the orange bottle and set it on the pad",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "b6de91bb68046673cb0415c4e1e7625b317cb43fcdb3442685ce3b7cf7af308c",
+      "python_rng_sha256": "2608956f6e95fdfe1f488ac33e9a6629685573a32bceb94f17e44d017ddc30d8"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Pick the bottle with printed white label and set it on the pad",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "77fa57482ff5f04fee8bc2a1f3eff6d2faac0fdc566dfb69650b49adc513527a",
+      "python_rng_sha256": "703ceb06474c5fd094718c06f32ba7d011336e4dacca9cf26426826477d36ab9"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Grab the bottle with printed white label and set it on the pad",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "7242f58f1112658241f706cb576649614f035ae7c0524ea8a40b9db311ee4d41",
+      "python_rng_sha256": "c489cabba90fe8595847221c79c63a4350a410342d3c98fea5028b6bf9e030f3"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Pick the orange bottle and set it onto the pad.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "bc6df824950d23e9374e0276a318259815d3dc3c778d3d750e16a0607c91140c",
+      "python_rng_sha256": "2aadd2ce4adff45894c6432ad5adb636e26cd019d5f8950ee706c392a24c7756"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Pick the hand-sized bottle with screw cap and set it on the pad",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "b3df60d9485648040c05152d82dc4eef9f7c5f8b416caf127f39e9817db16790",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Pick the white cylindrical bottle and set it on the pad",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "0f7a0612f845a781548caa8822006328e69c32db03ccc7b919596deda4366ce2",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the bottle with smooth brown texture and set it on the pad",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "3b807f201bd3fbe1622a04313d85ff481a0a49ee1524031462f02cfc07aa1d17",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Pick the plastic orange bottle with white lid and set it onto the pad.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "13065590a4d5a7c8a1c17aa8df1757df3c3159562f2d7b0174ecf71cb64a98e4",
+      "python_rng_sha256": "b6e3f9ef812f74fcd3f01ebca252ff8f294c21aafc8006e4c402dfaae4734e57"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Pick the medium-sized bottle and set it onto the pad.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "20500596f81192a997e7d8afd65381013332919a0586e5d8d0241e04ef4cc080",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick the plastic orange bottle with white lid and put it onto the pad",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "1f61f5f157d811997215d0d3ebee97266b712fc63f777fb9eb9ab74366e9d247",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Grab the bottle capped with textured white lid and set it on the pad",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "d79615f268461f76c6b02c259600c9ac2dbff03d043379098cd4a66431a39ae3",
+      "python_rng_sha256": "aedd980cccaf31f67b22e13d098dfdb9de9a2bf980d722f36886e5893b1a93e5"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Pick the white bottle with teal ends and set it on the pad",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "a10fdfdcce9c654ac146fbd012a728cbf2c825d997d3d98c463b854156a88340",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Pick the orange bottle and set it onto the pad.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "faa8ed0eb28cb0ae4faa808ea586299e4fd09168b5d6e09de42c58469ed284b1",
+      "python_rng_sha256": "90dda8cc0e8aea4ac737c5ddc129bddb0ca78a29e8eeae8f9d2824275c255042"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Pick the bottle with smooth brown texture and put it onto the pad",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "591b43ade4609cae668fa5cc081a1cb4071ebae80f8a85040cd7ce8d677b415d",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Pick the bottle with white screw-on cap and set it on the pad",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "b9b458c5474ce745f03f8b7076b279564132b8f03ee83a42d96f84d3ec327ce1",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Pick the bottle capped with textured white lid and set it on the pad",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "ac1f036cb33ad7af5881b5441df0e268745064ebd54a4ad73ff5c20912504dea",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Pick the white cylindrical bottle and put it onto the pad",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "5280bc43ed7abbcb58c29e1a10277a7c8c1f26690d4143b28da83475c2351285",
+      "python_rng_sha256": "9f8d5f39344506d0cb015323da3e6975cb4a22bf6c8b19f3b8ea1ac280efa2fd"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Pick the white bottle for storing items and set it on the pad",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "ec2b1de4df97d02e3d644f9ac170a4f96ab6ffa98816ba009da85c7796686e13",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Use the left arm to pick the orange capped bottle and place it.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "0b6f4c88e7b459fc6fbec646458341af2940b195a3a65a9619dff7a51bc0198f",
+      "python_rng_sha256": "ff011cb01ae778162b9b77f6b19c9a6dfbf2abe65510d9ad81ffbfc8525219f5"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Use the right arm to grab the plastic orange bottle with white lid and place it",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "bb060490a8ea546a2c6cdadef3cc050fa64b09b43a1cbfb0dd4336d890e1ac71",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300047,
+      "instruction": "Pick the orange bottle and set it on the pad",
+      "torch_rng_sha256": "f0a9d718f3e729631b7c90e5a0e8160ed382174c25191c740d8045c328c7b6e1",
+      "cuda_rng_sha256": "190b9d9692e24bfe638517ee238f4998f51f7225a660f185fd1249bafebb8515",
+      "numpy_rng_sha256": "bb46c5a9139440e0a3248f76501b61bf8c5d51ddeb63a7646a6299865d670466",
+      "python_rng_sha256": "38e5b1f43640f0abfa6dbb02ae0452827ead7116c13b6dc2249237b30a869213"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Use the left arm to pick the white bottle with teal ends and place it.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "6aea5c49ca0b7dbffa281269f8ee9f1328ef21fe7bec4b64c5a2617c346b0f4c",
+      "python_rng_sha256": "93e76f42b7225e01342ed558864226b95b1d44d82a998f80da3233c97cc22523"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Use the right arm to grab the bottle with white screw-on cap and place it",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "776e6eb5b54190b81da3293b6b29c6f9dc007e515306c4f35f0d58698b34eb29",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Use the right arm to pick the hand-sized bottle with screw cap and place it.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "6ecf53da332e5939a65ad9f6c4ce03bbbad0e7a335265f09f10a6ce718cc7626",
+      "python_rng_sha256": "cb25e7be317627b96c13e36c6aae0c275e4c450b5acb8912ea124a67a1cff07b"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Pick the orange bottle and set it on the pad",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "e9dfd8ca77c6bb0d403b164f8e081eb94b3798afd34c4d1aaecd7dceddd86ad9",
+      "python_rng_sha256": "90e81d73b2a220a2a7ca7463b5647e785ab4d2a7882315b7591fb9ff854ac84e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Use the left arm to grab the white bottle with teal ends and place it",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "4b02d5684b0182b803cde64ee25165aa27c7179f278de893d5cc2b2219dfe071",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Pick the bottle capped with textured white lid and set it on the pad",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "eeb2b75cbb7998cf0df00faf80c28d20ef25cf6f10d9279bdf6cc5a2939ea37b",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Pick the medium-sized bottle and set it on the pad",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "c33db1c9a73f9f5891e1731d744fdcf47db35605455b2e65e751955c4a8c6a47",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Pick the hand-sized bottle with screw cap and set it onto the pad.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "8131fc173a9c13f45ea3e9aa32604bb72d09d495e6d9f9dd84979b5d812a0dc3",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Use the right arm to move the plastic orange bottle with white lid onto the pad",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "891e601bd0dd1d07fb85927b5827f6a570d880f6f53438d56c2022988769cb31",
+      "python_rng_sha256": "a1ee9ac1be90e146c14a95d77e0e782e8c4edb367b68797c87ef42c17d34d246"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Pick the hand-sized bottle with screw cap and set it onto the pad.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "3fa82a6bec3c176662e6ca979e824c155776d343af0a7aafe7152955d0e01f3d",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Pick the bottle capped with textured white lid and set it on the pad",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "c1defac8b131c95254af8e26788de167222917f6024129753bf6404fcd055bb7",
+      "python_rng_sha256": "a674bf6adb1b4303ef317cb607aca4eff40617b5317b481c274242ab13e144d1"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the left arm to move the orange capped bottle onto the pad",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "4a4f132a342cecd51bdaa2dcfc43c21a28a29ba446c8ee004e661e9f5710423d",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Use the right arm to move the hand-sized bottle with screw cap onto the pad",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "8ebd777470a20c425924c0d33d2989c9bd4f27684e70d5530d669093bf865f8b",
+      "python_rng_sha256": "04846142893e40699881dce60f6e7df37387a94733ff99a4cb2a067e69902c26"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Pick the hand-sized orange capped bottle and set it on the pad",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "015c2f980b1dc13701ad91ff49e4d8f09d272a9dd77f3c5d72ee1546227d3f7a",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Use the left arm to move the bottle capped with textured white lid onto the pad",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "606553d0dcda72f7581689b500a84da489f7f8495a8861ea5cdcbe9265ed8af8",
+      "python_rng_sha256": "724e23b9bb3abbcb04c84fffc2fd61d9085acdbe5f14dfa28e3020e0aff82a7f"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Grab the rounded white bottle with teal base and set it on the pad",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "e286a6b8f73ac035d69bd7ce6fb8f8d389055e2547c5494545e5ae1cf2bc2795",
+      "python_rng_sha256": "db10d14bf9a2cb7593e20ebcdf8218e9afaa67d63707cb87faad7c63d1146dcc"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Pick the bottle capped with textured white lid and put it onto the pad",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "6a4607adc6f1ab1b05b43316063c9e3fbe49e3f6516d0083f7e95020fa802a43",
+      "python_rng_sha256": "a35ecbdaed95f567705bb60d3ede726298a9d525634ce11d0b666d7916d0d0f9"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Use the right arm to move the orange capped bottle onto the pad",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "264c9cb45d8fd95bb816eef1d30ab3b89597633c26c5dd0d8f40f157053b7dbe",
+      "python_rng_sha256": "0c0621e78ccd9e98c32555300d03d499411db4a702af99c9180d397261a72245"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Use the right arm to grab the bottle capped with textured white lid and place it",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "e44a50e146049f43fda9af2d0453c88ba9abde072c6e9b43d078da2bfa4f5431",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Pick the cylindrical bottle with ribbed cap and set it on the pad",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "ef70d2387f6278c4ce76bc4b9e9d9364eeac3dccf90cc4ea59b3b53a79dc3f33",
+      "python_rng_sha256": "349d323490c26cb6ae486a4aa02ad72b1fe89035b833b30edde6943ebb6a0152"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Pick the white bottle for storing items and set it on the pad",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "b9c26383d423228b485c22e2583d0337572b3c758b91e0286b024167816fa23a",
+      "python_rng_sha256": "bb841fadf570e43b5df01db18a7444e65b3e485ebc2ae398554fc612de434d30"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Use the left arm to move the plastic orange bottle with white lid onto the pad",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "220abbed9c82b07c11f3e42818be3d8f53fc6707f2aa01898c8af559dc01db7e",
+      "python_rng_sha256": "9b8d153a97efa535cb6bbaa2f4030c69aebabaf68d643fbdda91c169ea1e5db4"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Use the left arm to grab the orange bottle and place it",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "cd1afcf3fdd18a618fc6ffaaa30dc8ff300f724c700742750ce410268df64f4a",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Pick the medium-sized bottle and set it onto the pad.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "b2400e8add94f0f901ae3accba887767d32ede112028cf7a797df84c1ec7e3e9",
+      "python_rng_sha256": "b5471297d36b46a46994c60a2acb11ba6218f4b5a1c4ac6cdde1b43e665e47c4"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the plastic orange bottle with white lid and set it on the pad",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "d7a089ceba82891bf4d24c94115fa68e2fcd43ddf490231f50b283b8bbf9d611",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Pick the medium-sized bottle and set it on the pad",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "ad02190fec8dae1a5e92475e69431d69665ddd5ec6b59b4fa48d57d66f9556fa",
+      "python_rng_sha256": "2928df65d57aa92f3244b8dec0863be4919c853e35dd68dd1373e5dc3c236c51"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Pick the bottle with smooth brown texture and set it on the pad",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "f17b7943919ffa3d0ec59561c62399bbb712a9fb431cdfcd68d000bb94549847",
+      "python_rng_sha256": "fd4194b01a614d717da65e14cad337a1e5afc78e85c980b51dac05541a08183c"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Pick the white bottle for storing items and set it onto the pad.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "43a1ba89d3dfd01c17248ec57b61fdb2ec5e9f700b7c2ee9ce25a45b1d632330",
+      "python_rng_sha256": "a1a2ca200ee45e6d96fb723dc01f8e5867fd108e6fef0780d20f8c81516b3f39"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Pick the bottle with smooth brown texture and set it on the pad",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "47ec0b231bdd43c52e03aa1449f06012ca2a83e1237de929dbbec0eda5385549",
+      "python_rng_sha256": "fc635adb1232fe7c812549423af66b7243c5cc948a6c08f9c52791e86adecdc0"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Use the right arm to move the bottle capped with textured white lid onto the pad",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "1ee822238029d2679914bbb79b268dd13be10def0f4efdbafe3117acd7de788e",
+      "python_rng_sha256": "955481ce98b894cc9e1ed06377a0b80702d48d30b0665f414fc2fcf933daeb62"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Pick the bottle with smooth brown texture and set it on the pad",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "062d8b9c7831e821e7d20bc46458acf6dace1e8858a9badef577d7b91a14b258",
+      "python_rng_sha256": "e50c6ef0fc3ccb05b4d751b554500efe7d6f14751cd76f175493eea22b30879a"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Use the left arm to grab the bottle capped with textured white lid and place it",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "fe51ceae8932dea41863963ee6c33d4f5d87ef565650c705dbeca023bc2eda46",
+      "python_rng_sha256": "dcfcbdf19bfec5133ca493f0342911e7e88776dc47204e1425415b12edc9c203"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Use the right arm to grab the hand-sized orange capped bottle and place it",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "a51ffcf079d47d27678dae0481cc13422f956e3922c76352c7b67ea2facdf74e",
+      "python_rng_sha256": "fea2fdb6fc1090cfcd1e2daa6fafc962ea2a2d3a0d8a8bfe8537ec45cfb6c005"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Grab the hand-sized orange capped bottle and set it on the pad",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "4d5b0d206bcba1aa0a9c452c4c988d2fcb600664ec1328ae2d28a20e1c74dff7",
+      "python_rng_sha256": "cc036e81c0e70eb601d611208c095d51064c7a5d9fc0f2ab31a886d843f10683"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Pick the white bottle for storing items and set it on the pad",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "5b34f35f0337165614ab2ce5d96d24a7a24d7a5d09ac595d6960405b4d5f1d3e",
+      "python_rng_sha256": "08d82a2cc23d9fadd5339138c07962d239da8e56857e5778b87c8bc680f1b5f9"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Pick the bottle with printed white label and set it on the pad",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "bd69413200412e6c628dee262c4a129ea11e73a3b22f04a774d00c7b5d3f4da1",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Pick the white bottle with teal ends and set it on the pad",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "9ac69adbf5307ec877a33612f668c0f7f9797bdaadc0aec1c6689f060780beec",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Pick the cylindrical bottle with ribbed cap and set it on the pad",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "30985a6ca9a371b6d046e3fe690b08453596e14f44b2201874e3166fb9b043fd",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Pick the bottle capped with textured white lid and set it on the pad",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "25c02be643e11010c885be90189a693039f2a150fbd5ed77e799bd193411d28e",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Use the left arm to grab the bottle with smooth brown texture and place it",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "caeca97e43523aa37306118f8600095233d9467e7ac9f57ddf87b2ac77364203",
+      "python_rng_sha256": "3ce3cf4ca18ddfbb8e2c83009d23f99e1a47c8bd801dff728476de8f9d826108"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Pick the orange capped bottle and set it on the pad",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "537a1b6164ffd3d738b00fdd0fa0c4ddc93538efccb9b6b3a8e6f08c285130c2",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Pick the hand-sized orange capped bottle and put it onto the pad",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "8ca12c6d99c6f289a3de021e63f84bb234b58a324a7fc2e724f8836c516d44a5",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Use the right arm to pick the bottle with white screw-on cap and place it.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "f6f5c90faf1b87dd7354dd05a176ea05b4f31d4af5853a7e6d5f38a53df28397",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Pick the bottle with white screw-on cap and set it on the pad",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "b094ae2195be82ae20e0b44164ab3d9b56390c7e77924a7545269288a0ef1610",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Use the right arm to grab the hand-sized bottle with screw cap and place it",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "e6bd975709120ecb00dd972033493a27e3b0fa945e2a2fd1d66a06ff863ec5f7",
+      "python_rng_sha256": "20e50b2baef9731c256e857d47e74b054a5718b08f1bb00bf80be6745bdb9fd1"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Use the right arm to grab the white cylindrical bottle and place it",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "b487abbe5c78dcefc0198a7f4b583902450c6b84597df6beb1679124d3a1a5b7",
+      "python_rng_sha256": "cadb020f85292a86d948a156d6fc172da0b49f2890a9bf4f459f4a0d23fc8600"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Use the left arm to grab the orange bottle and place it",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "29c074dfd89161fcf83d3a679e51460f302f9ffde184fff214ae6f2d9d6d9d5b",
+      "python_rng_sha256": "bdda8952cd6f1cc1d33e8cecc6ea9980439e66c8d894a5d2092e8fafae094894"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Pick the bottle with smooth brown texture and put it onto the pad",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "c704bfaa47f57b62e5694d915fc5d7792c6fb24ef44a201525e743e28d03de52",
+      "python_rng_sha256": "8e6c04b8bac5acc1f6f5656bff721649854e64480b8d8a0acb8f82d2293addb1"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pick the hand-sized orange capped bottle and set it on the pad",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "53d4a049024209f3229b9c41edcb6469813f275359913390093833963098ee56",
+      "python_rng_sha256": "4ecf99768d1e921206f4386b31d79228d48f5c997737c48320cb39bc12deaece"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Use the left arm to grab the white bottle for storing items and place it",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "13b2edc2364e930d8211bf41d518f14f704adad5b858ae82ebcfb060ff01b008",
+      "python_rng_sha256": "9f4472316f3e3887c203a65b18c966b23928452441047b30132caf552c20ca89"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Grab the cylindrical bottle with ribbed cap and set it on the pad",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "6c3842d0197c6b54983506fb46a69310f57c7618706726c1a8c5538ffd25deb2",
+      "python_rng_sha256": "8e1f05e52a40760cb14f555ce4afa6915e1b5550f56419fc94d527eca34b27aa"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Use the right arm to pick the bottle with smooth brown texture and place it.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "ab5ab8d4d8399b4c8745e7803678eb965114a388c8a6f1abddc048a8a3907eae",
+      "python_rng_sha256": "6818715f0cf6d22ace281170e0aadf68286acd86b124f9671d8cc87035114c06"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Use the left arm to move the cylindrical bottle with ribbed cap onto the pad",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "94bb3cca05dbef54e748fbd5fec499d197403dcf88b63611a7dbc6f4f01278f9",
+      "python_rng_sha256": "051df9d9ba7276526269499efd5f5bf7f896c89cecc60ac127d78fe1cb5eaae4"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Grab the cylindrical bottle with ribbed cap and set it on the pad",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "da9500fd5c9518fcab38ee00853218c6949b5901257fe7f412a149c94b6d6a80",
+      "python_rng_sha256": "a628c7686232afc4b46963af196be2b69e016e642214ff5f24e756234f7423ae"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Pick the white bottle with teal ends and set it onto the pad.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "0fc7830112b3004b088d59e836757436572419d1df0f29c08c3059b228bfaaad",
+      "python_rng_sha256": "bc97c4510e2b7940216364cc335dc99f25e015149054759ebee321d5d0732908"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Grab the orange bottle and set it on the pad",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "446dece59633eca9a842d9ff7cd84e3fb3d8feffb5f86f59e3260d3f41dbcc2a",
+      "python_rng_sha256": "eabf3594b6c74dae5fe6c64d35660ea8c4f1d6c1e8799c0fa5e5f2a12c7d00d4"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Use the right arm to pick the cylindrical bottle with ribbed cap and place it.",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "c897f78b847e975b642e740ab03f59453f3c41d8bc5a7cae4172b07435c5cc24",
+      "python_rng_sha256": "6c0985b5117dc5c589cf63a4d5e161c7aa525646533a5a3a3c3db8b4389d4a5a"
+    },
+    {
+      "scene_seed": 4300130,
+      "instruction": "Pick the cylindrical bottle with ribbed cap and set it on the pad",
+      "torch_rng_sha256": "91e247ff71f38bc0f47f611d76d4659854c617d95b6f739df7d9b29c53370e70",
+      "cuda_rng_sha256": "a740e1dd66bc5c0020263d6dbc0c6ee383673e0be3c7a6e26412ad0b1e1957cf",
+      "numpy_rng_sha256": "91f1eb8fa71c77216c9323bc655f1e729799e350d7c96b8ec341f686d10e4400",
+      "python_rng_sha256": "9942c8d3b838ca533bb64cedb2d8e0f7e3341d266831ac673116bbb77c531615"
+    },
+    {
+      "scene_seed": 4300131,
+      "instruction": "Pick the bottle with white screw-on cap and put it onto the pad",
+      "torch_rng_sha256": "df92080a3d8695dfec59cbd9a68a7d71d656a908efb7be440ae988928628ba2a",
+      "cuda_rng_sha256": "4cdb1ce46839ffab521d482aa9140ce7ec8299ce1ca6c6d3b1c4cf2eeea40800",
+      "numpy_rng_sha256": "0d5129e9a2ed42c2a50842dd7f3efc795db6169a16c8ad8acd57d6c337b601f5",
+      "python_rng_sha256": "65d339751d37344f806d0fa5e3b2b49e3d24a7f4fb9786a01b207ecfc84f55ba"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Pick the white cylindrical bottle and set it on the pad",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "601f4e2b18e1167f3a623bb1e9ee7d6bb39fafe7277898f46e55fc1ff76b383d",
+      "python_rng_sha256": "beee05e21f841265e389b9fd271847ebb2abc87dcb3058ca7eb67c606894c3e3"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Pick the white bottle with teal ends and put it onto the pad",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "5a5104573f3218396769b812d4e758d13ee76b53ea83624ddb3f49ddc69f00be",
+      "python_rng_sha256": "d2ab8b3465d077be94af272ecf91eac711b806320c2ce416402b5e6cc5a64fa8"
+    },
+    {
+      "scene_seed": 4300137,
+      "instruction": "Pick the white bottle for storing items and set it onto the pad.",
+      "torch_rng_sha256": "b8796f9d16ba9ee8262d0d84cd7bb81c489fe9a8ff67de77a0e1917fa802d6da",
+      "cuda_rng_sha256": "af3f7063802308f05fe5d3f8e482ef50c55a915c23258b3999786ae7c33badef",
+      "numpy_rng_sha256": "e2c95d7cdfcce2b42a40e6220887aa44c6a1f5252a9db9cf3657fefa46c579bc",
+      "python_rng_sha256": "552f6c499d8820e9b566eb0857fcf020b6d91cf17a147181ddc7a6717ab804ac"
+    },
+    {
+      "scene_seed": 4300140,
+      "instruction": "Grab the hand-sized bottle with screw cap and set it on the pad",
+      "torch_rng_sha256": "08e62c895a5228ed6235c0a0e513b95ba40315f236812abf0ddcab53ab64a0a9",
+      "cuda_rng_sha256": "dc983b701a18e6024849f363be7c2362fdf477daa2bc5dcaca5e6c5a7ec94176",
+      "numpy_rng_sha256": "d695a33bbc2096eddf0f7b66af875a8a238a0ea2bbf2f9c5e761645e5d0aaa71",
+      "python_rng_sha256": "ad4f6fd6cd34eac20db1c00dadaf5144a12284519cff42d7ee3e7e09421c0eab"
+    },
+    {
+      "scene_seed": 4300142,
+      "instruction": "Pick the rounded white bottle with teal base and put it onto the pad",
+      "torch_rng_sha256": "a3871e9431e5dc3cf8a5b53aa3d66e4040a9c3e0a801d9b0e3d5fb888e4b13dc",
+      "cuda_rng_sha256": "70d8315a7d4eaa2da4328d4fcc5663cf16498ec0c12d529547655e87332d23a3",
+      "numpy_rng_sha256": "f8e0fbd0228d0c92bd77666637dc9720c552056fd9cf67928ef4d69eee79a273",
+      "python_rng_sha256": "e2628712010ef260d5248d6035b1f40471f146da85285c12d26b130cb2792c63"
+    },
+    {
+      "scene_seed": 4300143,
+      "instruction": "Use the right arm to move the bottle with smooth brown texture onto the pad",
+      "torch_rng_sha256": "5ec9621e19047af235d34a976eec492288b1bff77a4de78df29813dd94234dc5",
+      "cuda_rng_sha256": "42b78f37d506b508c2d2c8deaa5e085bed012e6dc151168cc3786157d4a6da4c",
+      "numpy_rng_sha256": "afcb239cd7a4ec6fd7b786b06591e69c6b4e64c67c4ed2cff32dae0a3fc0cf23",
+      "python_rng_sha256": "17ad351a6be1ee83d137d71b5fd17fbcd22f1d15f2bdbd20f9f0abe8333f34e3"
+    },
+    {
+      "scene_seed": 4300144,
+      "instruction": "Pick the bottle with printed white label and set it on the pad",
+      "torch_rng_sha256": "9a2a33255d1b66c67beea6513b027f47f46705cc24903915815cbb23626ef8e4",
+      "cuda_rng_sha256": "07df066dbad49eb1d1c5d87caf26b5e596bb85f508998a5090374ba977a45847",
+      "numpy_rng_sha256": "f12cf9049dc2195f1315540f8142362f11ac3fd7c195a978c22d4b5d8e7cae8e",
+      "python_rng_sha256": "9cbac6f0298d537cc81cf8ad8e3375db1e7ef79e1d52c30ce6f0bd0831d71a27"
+    },
+    {
+      "scene_seed": 4300147,
+      "instruction": "Pick the bottle with smooth brown texture and set it onto the pad.",
+      "torch_rng_sha256": "504e12686e64e81f42e947b8978ab99c9bfb01f6e13c486fcc9b0daa74612c50",
+      "cuda_rng_sha256": "0ca42f2b4b85b5ea23700b6c154156e3288cb8719d2d86b383d5887dd4dfd700",
+      "numpy_rng_sha256": "c664a6ea412388c70749e3a18f817469bab7784fb49f1b519ec7f02c913f3e28",
+      "python_rng_sha256": "5899b144335f59ff5579254662a66e7ba668d5c41ef7977c5def49a2f8a03c39"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Use the right arm to pick the bottle capped with textured white lid and place it.",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "59d7ab9a290739635634a35142abd0f4696516cf342e56b6d89dfdcc64c0245f",
+      "python_rng_sha256": "681a9d67b24747000f8259efd83f90a840b05d6543e701c4e2bdb19348858763"
+    }
+  ]
+}

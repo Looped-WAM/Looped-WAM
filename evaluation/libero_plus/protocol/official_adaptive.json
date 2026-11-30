@@ -1,0 +1,33 @@
+{
+  "model": "LoopWAM-Gate",
+  "loops": 4,
+  "max_loops": 4,
+  "checkpoint_step": 21370,
+  "checkpoint": "libero_plus_epoch010_step0021370.pt",
+  "gate_checkpoint": "libero_plus_gate_step100000.pt",
+  "gate_step": 100000,
+  "gate_threshold": 0.5,
+  "total_expected": 4458,
+  "policy_seed": 42,
+  "environment_seed": 10000,
+  "settle_steps": 10,
+  "nfe": 10,
+  "replan_steps": 10,
+  "action_horizon": 32,
+  "max_env_steps": {
+    "libero_spatial": 220,
+    "libero_object": 280,
+    "libero_goal": 300,
+    "libero_10": 520
+  },
+  "workers": 8,
+  "replicas_per_gpu": 2,
+  "flops_mode": "calib",
+  "reference_video_reuse": false,
+  "precision": "bf16",
+  "run_name": "gate_plus_officialsteps_20261116_a",
+  "evaluator_revision": "4976dc30028e805ff8094b55501d532c48fec182",
+  "protocol_note": "Official LIBERO horizons 220/280/300/520 and 10 settling steps; gated adaptive loop policy (video prefilled at 4 loops, gate exits per denoising step). Per-forward backbone FLOPs + latency + per-denoise-step loop depths recorded.",
+  "index_start": 0,
+  "index_end": 4458
+}

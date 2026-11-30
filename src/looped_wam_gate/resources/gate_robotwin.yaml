@@ -1,0 +1,36 @@
+# Oracle-guided Double-Head Adaptive Loop Gate
+# Default backbone: RoboTwin Looped-WAM 5+5x4+5 (T=32, D=1024, N=4)
+
+max_loops: 4
+tau_A: 0.5
+# null = pick 0.3 * median beta_critical from train Oracle losses
+beta: null
+# null = median of strictly positive |advantage| on the train split
+margin_delta: null
+
+gate:
+  action_tokens: 32
+  hidden_dim: 1024
+
+training:
+  optimizer: adamw
+  lr: 1.0e-4
+  weight_decay: 0.01
+  batch_size: 128
+  grad_clip: 1.0
+  max_steps: 100000
+  val_interval: 1000
+  seed: 20261112
+
+collect:
+  shard_size: 256
+  holdout_frac: 0.1
+  seed: 20261112
+
+inference:
+  nfe: 20
+  save_compute: true
+  # kvcache: video plan() once, action early-exit (default after path comparison)
+  # joint: AdaptiveLoopController wrapping _joint_denoise_core
+  path: kvcache
+  video_loops: 4

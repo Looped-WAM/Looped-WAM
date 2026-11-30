@@ -1,0 +1,805 @@
+{
+  "task": "shake_bottle",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Pick up the bottle with yellow sticker label and shake it.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "349a54a45701c6896f1346f7d4dae95f125758abb0bb31559c4b9101f7060380",
+      "python_rng_sha256": "999f23b7cef4677adaaa80780c1607b4f05f4b513a0e10870d678c35d4ad26a9"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Pick and shake the the bottle with yellow sticker label with the right arm.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "48f1170220eca9fd1fdffb8f9688906b55a43c877575a56b703db9e474c9d99d",
+      "python_rng_sha256": "b6a94a2915ba58c9cf1d3cdfaea4f84b8128f182541659d5b40bfecfa84fb998"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Pick up the bottle with rounded edges with the right arm and shake.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "edc46090d12c12a75c03821fdc45520249752f479bb7f1d272d6ed9dbd383dd7",
+      "python_rng_sha256": "009bf2e96af1cf6263e5377fe5b84269eaed2131c80863ea09ac953deb0ffd40"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Grab the curvy orange bottle with white section, shake it properly, then set it down.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "c85acd0d6c4884ed0413fd46fed133748012cb17eac419801b2b68d4e5c15e27",
+      "python_rng_sha256": "9def8c3d5d7d5fd338a196b9d3497b8c12db30415640252183506a279ce920e5"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Grab the bottle with yellow Chinese characters and shake it.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "4042eb67644560cb3c634c25fc71969643ba641916c188c7e72dd8d09ae5f3eb",
+      "python_rng_sha256": "042fa365fc3c2854b96231c9e0bf602c34d2b6a84fe35b44b58d50d06bf286bc"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Use the right arm to pick the white capped orange plastic bottle.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "79e1b9a253963bee3c8acd81b09de18053acb467d752b2530ce4faf00a473b8e",
+      "python_rng_sha256": "02742745a696ff571a3bc4524d1bf1626a900d1e7861c6722b26a7509e2adfbd"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Grab the bottle with ridged neck, shake it properly, then set it down.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "971e424cf66d4092cc94160933538bd476632ec06178fc559a98cbc7a71e2248",
+      "python_rng_sha256": "341a918b610f37dc8e3e2dd864f9975fcf6495a1c2918de3e0b60db4ce508f76"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Pick up the bottle with ridges near base and shake it.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "0dc1ae4148a69049c71d246a12d198dbc19d2fb430a52bcb1f6348533a353a1a",
+      "python_rng_sha256": "06326809572b6ecbd5b2d242cc14208dd28c388fcea2d58e75bb227474d0ec92"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Use the left arm to grab the white capped orange plastic bottle and shake.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "52d75a983d42bc9dfc00360e7ab651c3fa004c13543ac40f35ec266c9a823567",
+      "python_rng_sha256": "82d550040559ee118e057cc55420521ae2ba06e85c5af143c7d362c2886c6759"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Grab the shiny red bottle and give it a shake.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "18a9ada51af221b9afc733fccddd453eb97363e0b327993dd8580c797155589c",
+      "python_rng_sha256": "a3da85e297274377ef2124b53108d05fb5257b29b362fe6c26bc8b20838b64d7"
+    },
+    {
+      "scene_seed": 4300014,
+      "instruction": "Pick up the bottle with green label and white lid and shake it.",
+      "torch_rng_sha256": "aca46f7104c17d10a621c1ee8ff76ae34a7947ba1c6fbcac3df7caa4d7c30ff3",
+      "cuda_rng_sha256": "bd643c0160be29db7e3f0be974a4898accdb65f41cf5d4052ebbaa75cd008518",
+      "numpy_rng_sha256": "98336c39f2a9d1f60532652ba49460645ae8f06b7a05708a2e24ca228afd85cc",
+      "python_rng_sha256": "1fb863b84837cf6f3ca2d885f352d223027103fa6b63d12e1e36e95c4efd7d6b"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Grab the gray bottle for holding drinks, shake it properly, then set it down.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "6c14637e90d67b88c6b8d6bb43b0c4b674e31c5d2a0231ffb5706d892b681c9a",
+      "python_rng_sha256": "b8abbae0a3437c465e0007fa06e59b92846ca90eece806a6e1c7f78459054ce7"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Pick up the label-covered orange bottle and shake it.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "cf65c18fd24e3d19301d6a34aa713dd190806e2f524c414ef7344d555015466a",
+      "python_rng_sha256": "cb785bdcef8bcf3f40c6fda73de30f53ac851d3957b924f57d45d74f71094195"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Grab the bottle with ridges near base and shake it.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "caff3184880a4159501a826e91e084a05be16533730e5bdbaecce133587e5a1b",
+      "python_rng_sha256": "c81523f92455f1d68f6ca01cf3657d9c77ec67d2231375ebc44f4f7c08e59988"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Shake the bottle with printed label after picking it with the right arm.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "93da45e3dd6d5d6d275939d0b3306d80a452c4b437f82971874a1d0b9597f4ce",
+      "python_rng_sha256": "5467cb510b582db0b102b9e05b7c7770cec1b4bf28441dbbbc2fe869a62ee988"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Pick up the green bottle with white label with the right arm and shake.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "e0e73a992fb0a71662b01d392b0bfbff2c2c39a1bada860c0ffbbd0f4c7a9e40",
+      "python_rng_sha256": "7cb420c9c254707cba6c818f2ce92684fa35480b6098a41c2cb7fa3653f21c45"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Shake the hand-sized yellow plastic bottle after picking it with the left arm.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "83e8e1ca0a0f7e84d4899425782d191cbda0360340acaaae0b14904352d3dc53",
+      "python_rng_sha256": "e9ad73a479e44f8fa16ce2a1c7485fe826dcd4b6bc0ed415c1256322b2f50462"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Shake the bottle with ridged neck after picking it with the right arm.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "b4709df5d352d356550eb4dc97a6135fe3aa0df83ffeacc92fc69ba2b9d79b96",
+      "python_rng_sha256": "c489cabba90fe8595847221c79c63a4350a410342d3c98fea5028b6bf9e030f3"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Shake the plastic bottle with blue label after picking it with the left arm.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "8d1898d3dec51d936e5aa7ede7564507eedff02a0b2a5b1773aee2affea6e713",
+      "python_rng_sha256": "60a1c0710809deac1df687851fddc2802826e5c3ede607021b029ca90d1dd6f3"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Use the left arm to pick the bottle with ridged orange grip.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "70462e8b6563d3d5e102debcdb5b8fb02e023dc31879ebe5e2254adb6b5276a5",
+      "python_rng_sha256": "a65396d104b96d5cdcfcb46e6e26d5010f57931a1bbff93fb1ee6bf444670f11"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Grab the yellow bottle with white cap and shake it.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "570c3db81506504882696b1bc52d6a4c96edad2173eb29cb9cc332dbd728bb97",
+      "python_rng_sha256": "2077a5f419594ba9e628b3e241fda11d2199822abe31fc56d392ed85c0d0f298"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Shake the yellow bottle for liquid storage after picking it with the right arm.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "6ddbd611b94002df6b3d2612ea5967237b55f4741c432dd901e27249df2b470a",
+      "python_rng_sha256": "3d76ae42bf048e4f6cc7435986d2686912761e306693f54603f291d75543fa85"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Pick up the yellow-capped bottle with smooth surface and shake it.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "407ba50a8f5a4e0d67b8842a4b42642243e5ac450b47a5128d03376804d24769",
+      "python_rng_sha256": "208721c4de62d25f592b903cf28ca23fe4a684f224acb23c3205ba5fc8dde6eb"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Pick and shake the the smooth blue water bottle with the left arm.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "70fbc3d904892a655afdd266e752f03e000264c0ab098de77f00d1305d4bd6c1",
+      "python_rng_sha256": "2042cec225d80c9528243a9f490bbe7c61ac5c55cb160567522db49541bfc527"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Use the right arm to pick the hand-sized yellow plastic bottle.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "2b280c6f0e9fca8af4005683df8db80ea5a0b6168241ae54e770d8917ba48fc2",
+      "python_rng_sha256": "90dda8cc0e8aea4ac737c5ddc129bddb0ca78a29e8eeae8f9d2824275c255042"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Use the right arm to grab the bottle with rounded edges and shake.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "b1ea590d23857a3fe46625ac7d4a1479cd7f3367aa175395f04634aaf9246fde",
+      "python_rng_sha256": "96d3101eca09e3ebc383fcb83c813887a58b2ad01e51aa56ced20f8753bdff32"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Grab the yellow rectangular bottle, shake it properly, then set it down.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "454b8586ea9692fe439c8d9486972c948e5d3aa848940154aef26556c1a61f27",
+      "python_rng_sha256": "d84c2ec97b393995e045f99521ee7975fd256ee1e602c42c41ae20a22d1884bc"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Grab the bottle with yellow sticker label, shake it properly, then set it down.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "90315e0f1c527888c74a8a764b0ac1674fbeb01d9973d06f0d5fbbb3432a983f",
+      "python_rng_sha256": "b14e60fe20d15e45714b3eb48b227ce64abfc3fc216aae6f7622fd03a9201d7b"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Use the right arm to grab the bottle with yellow sticker label and shake.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "649f4f784b4a4139448673d8b71f0e4cc53993f584a6327bcd45d3ba25e3c326",
+      "python_rng_sha256": "57de703fb52de6c6beb5141af3fbb8fec213830a1118aded498f31ba46523d3e"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Pick up the bottle with curved body with the left arm and shake.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "7738fea14f8f59d7dbf48afc7aa7d24cbff9a30d1fedb5150d6e486d8186f63c",
+      "python_rng_sha256": "7d6f8aa08f189d6c35802bd80579ce7e4ddd4a47d3d28cda739fad4338278b5b"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Grab the smooth bottle with blue text, shake it properly, then set it down.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "c1cbb13314c234d0c4346a0f9ad675e82eae753bd9e87b37b6794babf03462ab",
+      "python_rng_sha256": "47f4ebbabb2796497935689185930e79d827fd6bb8dee25323303cb0c4d19366"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Pick up the bottle with rounded cap top and shake it.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "bb53bcae67b9769853e737b47f22f2c8a0814d86c2cfecff6d3b7c40ac000844",
+      "python_rng_sha256": "2a0756a006f07d2a807f3da9f5cd0344ed1d13be581d6e8f1f644ab25a265772"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Pick up the bottle with yellow sticker label and shake it.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "1182d29e4a5c48b6797214727921764d7722d48e1b26cb6059075018a289e34f",
+      "python_rng_sha256": "642b03888bf9041d88d88476ea34835d0f17bee1d3b9a884ff1e24629c90fbf1"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Shake the medium-sized plastic bottle with capped top after picking it with the right arm.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "5848b0c98587a4296d97f903c445b3c610cbef785539d18e3d08d402fb6959fb",
+      "python_rng_sha256": "289ad65a167a861457512030021a104a47fb40afa421f68b728fcf96af489307"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Pick up the yellow bottle for liquid storage with the right arm and shake.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "c287fd472c6acf66e29f4ff4800c5cdeeef6332afdd293bd14c4a93d238d1f2f",
+      "python_rng_sha256": "cd931366d67eaf1fc8438870fc50b96148361ab40286be15c5d6cf9de183abc5"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Grab the green plastic bottle with ridged bottom and shake it.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "d3dd208885e3b6d53c025fdd38c05447d63cb3ff61851566be84652eaaa5b736",
+      "python_rng_sha256": "a57cdd06403731f98c089540ac1acfd010dccee99c4fc13d558d58bbe4c7b6f7"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Use the left arm to grab the curvy yellow plastic bottle and shake.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "925adf067dde61cdb0e2e627abe460d936422bd165acb57d254d9d14acf5de31",
+      "python_rng_sha256": "cf865c9a6be34f37dc8b0c86d64b2517c0781f2011d61a82bd4d63506e6fe888"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Grab the brown bottle and give it a shake.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "c7d0dcaee378ee744c0b6d4b69da89962b98973436b4d8d95e2ee07d6b07c711",
+      "python_rng_sha256": "93453c31bdced51d85ddc8f38f8cb4cb68d7740fae11a6f68a4ccdd94f3dfad1"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Grab the gray bottle for holding drinks and shake it.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "b1e6fb7fdb6f1bc42e6c470bf370725e88ba499dabd9fc873cbc99e047a02903",
+      "python_rng_sha256": "a679b8853cbd9e4200818d1cba31cda1b0fd6eacf4812691839e9aea884d83b6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Shake the brown cylindrical bottle with label after picking it with the left arm.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "99fe80f32a361c1a2b6f6005bee564f63f151baf92395a82de8b06bf7f196a5f",
+      "python_rng_sha256": "75c98f1b3a3226c41e4826d712162d36197a70942c16ed85764a5420cdb4043a"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Grab the gray bottle for holding drinks and give it a shake.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "a40c4ba0eb4d05ba52ac96052839e1db3427da6e893da3200f964d45bd94b330",
+      "python_rng_sha256": "94b7649768b192b8aebc245dc23ea36de3832cec6d7f37c65a9647aebbac1852"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Use the right arm to pick the bottle with white and yellow label.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "9d639049287835ddf94ff56ab5138560755bf0032826f0e1654611615e483cea",
+      "python_rng_sha256": "a1ee9ac1be90e146c14a95d77e0e782e8c4edb367b68797c87ef42c17d34d246"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Pick up the curvy orange bottle with white section with the left arm and shake.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "ab88d18dfa966a2d176a3be9663397ccd52f71805866ff3022f3f6f18a708093",
+      "python_rng_sha256": "7bab5dfade0567a148e33e057fc4290f7711f71d303667adfa16b1c2cbbb639e"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Use the left arm to grab the green bottle and shake.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "1605d6f8a6cd8b8aaf1797a8b899e9387e3f976494c3e7408c0d4f02bc19551d",
+      "python_rng_sha256": "67e54e645b8864d69275d4c01cf431c2a5e377b5a120b1cc1616b322ec41e112"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Use the left arm to pick the lightweight plastic brown bottle.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "bb6a03ae2a4cff6aacebc1a53009ff0a3fd75dc0637c720d80044c552afcb417",
+      "python_rng_sha256": "3a28f70fab12f9a22f6c5cb06a886b6d81905bb86a27e0e21ef6d85a02928747"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Grab the gray bottle for holding drinks and shake it.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "aa644387a81556d17c2cebe509c788a70702ef26723a04d613bee39db7dca5a1",
+      "python_rng_sha256": "cb7deac58de4e5fa0120c8d091af713cd50b63949bf1163c901b0d16ab6d6ab3"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Use the right arm to grab the medium-sized drink bottle and shake.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "6d4d7bd8ee635705dc78fa3a7e9976373bfdf0a51fee2b10ddf6026384356820",
+      "python_rng_sha256": "6331fc0a7ff94fc5b6d6f839c5d015bff1a722f8c65adb89fc65d3b7bca900a7"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Grab the brown bottle and shake it.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "ed1ca625cc7a138fedf49cc20df1aab327869bf0af8792d5049950d805c7aca8",
+      "python_rng_sha256": "108f41f31adfeb7cb635040dd0188419303a3fd8fd76ad0b3ba3884b678232be"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Use the left arm to pick the smooth bottle with blue text.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "5ee0a0374e04102bf54008484d2bc913f7e49b8ac472bcbadbdd827e61064e03",
+      "python_rng_sha256": "d5c8525d6eefb250313acc7f8354bc36e4896091d8c9a6062c9944c5a07b17ea"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Grab the bottle with white and yellow label and shake it.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "de01c63315305446dd6d5119ef8f601ed7a2012375d3345125da67c6a1953855",
+      "python_rng_sha256": "b3425340ba14b7efb3b0f349d6d4169f65b9d8a88d6d708d1cdd0026e66d5310"
+    },
+    {
+      "scene_seed": 4300079,
+      "instruction": "Grab the bottle with curved neck design, shake it properly, then set it down.",
+      "torch_rng_sha256": "2c1586a0ff10cbd780acd23b824a247aee40907de2fe7da264a3939eb00ff5a7",
+      "cuda_rng_sha256": "bedd4cb08b8930bd942920b5f932223023e77dc6f983a0be74506dc796b9158c",
+      "numpy_rng_sha256": "9088ee9405ea88870e2a73f522742570fc9581864e1d7688b8ddb188611ff908",
+      "python_rng_sha256": "6820101801304c8f60d54e7174861b8924144143b722e022e65ecbcc4eec4277"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Use the left arm to pick the orange bottle with smooth texture.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "85997d60916e806011184d7ad541ba82714354efd6e3c7499e5860feb6600c9c",
+      "python_rng_sha256": "c0f3d1fd12ec1417cf428434ed4f83aa31aeced2ae75e9d446811d736719b55c"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Pick up the lightweight plastic brown bottle with the right arm and shake.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "ddb433b94014ef92e044ff4b6f508b3751aa02160998b4ebab86d766e1e220e3",
+      "python_rng_sha256": "e50c6ef0fc3ccb05b4d751b554500efe7d6f14751cd76f175493eea22b30879a"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Shake the hand-sized yellow plastic bottle after picking it with the left arm.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "f533e9811090fa8373f9bd312b5914e91dac99102a458be8f1817eefd57fd1ce",
+      "python_rng_sha256": "dcfcbdf19bfec5133ca493f0342911e7e88776dc47204e1425415b12edc9c203"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Use the left arm to grab the brown bottle and shake.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "14abb212594b69276b3365f2b164c104ca1b03efe68c51e5868ba7201e70b0fd",
+      "python_rng_sha256": "06643c829fbf67d57a07b751ae2b069eec0a93542199602b2a6cc231a201195a"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Pick up the plastic soda bottle with the left arm and shake.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "959de124e8b03c36ab3845b2fd563de4a01be88b9edbda5b6c15fc2e73106e6b",
+      "python_rng_sha256": "0969eb0462a4db4696400169126ba9ccec2db553099f5a96d2879fb30bbce2c1"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Grab the yellow bottle for liquid storage and give it a shake.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "5634c8a8e1c406616ac5e776343b5e44378d7dbd85e3b5ac5486792812574d38",
+      "python_rng_sha256": "9fe4780a05460d097401931df9625b43ca53cd3382b74b0fee0d7fcbc9ed48f4"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Grab the brown bottle and shake it.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "0a0950ac841c666c3e378e7b3fb66eb06715b636c70b595dfef04343bec19ac7",
+      "python_rng_sha256": "2fe1084ac7f44945c1b9939603cc5b6177e91ef0618ca1b8788fab071d329e01"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Pick and shake the the bottle with white cap with the right arm.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "20e5ada329aad62cf3a55f722116a3e998f8b87bcefc07e70148496c8af84fdd",
+      "python_rng_sha256": "080cc717ca46460356e69e72c642ab377e077fd5d43f66bf8ca9b0ae17b5dd75"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Pick and shake the the plastic orange bottle with rounded base with the left arm.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "8fb1a7cba2703ba1211c516700d25f8f04c07139ea9951efee8521a11e8f9dfb",
+      "python_rng_sha256": "28ea06676f1b80c0a967c9222d5a860f17033f302261f4e5bf7b7c8fda03a807"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Pick up the green bottle and shake it.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "34511f424c9969efd1997fa63717177d9152b6e149fc2c22487ebd3e8373be28",
+      "python_rng_sha256": "65c9f14b678f56edcec613c410b5db712c37b376ebbe993dbcc173e174b11a26"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Use the left arm to grab the white capped orange plastic bottle and shake.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "86bf67051e7eb2b8bffc1298f93b0ee724fb3a8355bd8ef9cb3bf371f705533a",
+      "python_rng_sha256": "b63099d71ee2f369d06bfaf273ec0a0ca05e8acd78b0129a2b170e2143edce59"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Grab the brown bottle, shake it properly, then set it down.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "a12f6aa2ec42660ba1531280f42d69eed6a55cb428482fc90fc38e3c257054aa",
+      "python_rng_sha256": "4153113f848e63377ff177fcf3256ff44371dcf94c9c6982b8c107c003f8b971"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Shake the brown bottle after picking it with the right arm.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "3a3146f91a6bdd4f0078d29b2e8b8cf0be99304cb3c8d0361d8ceae88cfbf122",
+      "python_rng_sha256": "46073296ec480945416a31b0ccea4515c08af1b531ef9348a86ebe22515f14d5"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Pick up the shiny red bottle and shake it.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "09ecbcafc348e7f443b8c83c2622578eba42588d4e1230393cdd2e8d93acef7d",
+      "python_rng_sha256": "20e50b2baef9731c256e857d47e74b054a5718b08f1bb00bf80be6745bdb9fd1"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Pick up the yellow bottle for liquid storage and shake it.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "1e74e76fd3e1c927570503d5b195c36f64a61aea3fb4b68f30d599c6d7d68767",
+      "python_rng_sha256": "cadb020f85292a86d948a156d6fc172da0b49f2890a9bf4f459f4a0d23fc8600"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Grab the brown bottle, shake it properly, then set it down.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "13aacc92de25d0cc655fc47dd0ce94a6affac0001fb93c21bf9e165a56c44480",
+      "python_rng_sha256": "19f38d265968959ddcfd99c54aa998a2215151fef0272d8bf569a05a959f9d9a"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Pick and shake the the brown bottle with the right arm.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "aad5a4495461da4f63e766e1caeb3abec5f3021504ef04d98f31f7805a5f935e",
+      "python_rng_sha256": "057f8bbe35d49c2357fce7b635cf713fcc5899af4a80875f63bc99a50e04fa5f"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Grab the lightweight plastic brown bottle, shake it properly, then set it down.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "294c05c14a1cb45d36bf9aa6c0fec9ccf17ac67e8d30dcb36feb3dfd9882b676",
+      "python_rng_sha256": "4ba466d3a560b01f43e896209cf2676fed57ea49c64e47af9ef753734c18b564"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Use the right arm to grab the yellow rectangular bottle and shake.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "0e794b2ee07f8dbfda0432847ca7e2d5d1ae4b85ee5121ceb529312a5ff058bf",
+      "python_rng_sha256": "8e6c04b8bac5acc1f6f5656bff721649854e64480b8d8a0acb8f82d2293addb1"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Pick up the bottle with rounded cap top and shake it.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "428d62601da3319e95834f7250461ef347e297950c3055c06e9dbd22ba085453",
+      "python_rng_sha256": "4ecf99768d1e921206f4386b31d79228d48f5c997737c48320cb39bc12deaece"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Use the left arm to grab the brown bottle with glossy swirls and shake.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "f6acb00e68c899626421016f0880be6a0ecfab1873c82e6157b42468a8d696d1",
+      "python_rng_sha256": "58e7a0980858547604d84d223831d29363cf449a58f651ab17b9f99507587542"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Grab the gray bottle for holding drinks and give it a shake.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "9f48607dfdca2f1d564802c8a3f05498919f17861f6330cc1541867ef62348a8",
+      "python_rng_sha256": "a628c7686232afc4b46963af196be2b69e016e642214ff5f24e756234f7423ae"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Grab the green bottle, shake it properly, then set it down.",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "d4ebe47356f55cc7448b4a355ec380a12ac2cab313f2bdbba8a176445dcf7d01",
+      "python_rng_sha256": "6c0985b5117dc5c589cf63a4d5e161c7aa525646533a5a3a3c3db8b4389d4a5a"
+    },
+    {
+      "scene_seed": 4300131,
+      "instruction": "Pick up the bottle with Starbucks logo on label and shake it.",
+      "torch_rng_sha256": "df92080a3d8695dfec59cbd9a68a7d71d656a908efb7be440ae988928628ba2a",
+      "cuda_rng_sha256": "4cdb1ce46839ffab521d482aa9140ce7ec8299ce1ca6c6d3b1c4cf2eeea40800",
+      "numpy_rng_sha256": "beb20491bc94c6b14c778abbc9f89dca9c6c939dc1fac1000f34575c158c2513",
+      "python_rng_sha256": "65d339751d37344f806d0fa5e3b2b49e3d24a7f4fb9786a01b207ecfc84f55ba"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Pick up the blue-capped plastic bottle and shake it.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "cfaa194580853b970b80f6ea436f3fa47c79de8f53d12a9100f9a077f4b1289a",
+      "python_rng_sha256": "03fd1b6ad7119402e70961f711a1833a6c7aa36c1f8b30cdc846c2adc8bdcc55"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Grab the cylindrical plastic bottle for carrying water and give it a shake.",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "329341059e3a229edb892dfb20d5f751dab7c93dd89c01b927377bdacb1cc212",
+      "python_rng_sha256": "beee05e21f841265e389b9fd271847ebb2abc87dcb3058ca7eb67c606894c3e3"
+    },
+    {
+      "scene_seed": 4300134,
+      "instruction": "Pick up the liquid container dark brown plastic and shake it.",
+      "torch_rng_sha256": "0a1640b8b264ee784978f74a08622fe0d9f7abd775544fa6dd79e679c5e195bd",
+      "cuda_rng_sha256": "48563a0acfc18ba4b13af0e14625b77b568e3a9a630f43c32eb225b2ad14afa0",
+      "numpy_rng_sha256": "f0867eaedf4297ea310d96bc8ad85ae3c5bdeea30afbd02c0615d62ccaa9bba0",
+      "python_rng_sha256": "69ebec19d5d38b2fae7b6baec2729e5f059cda8bbee328e6587e294df125e63b"
+    },
+    {
+      "scene_seed": 4300135,
+      "instruction": "Use the right arm to pick the bottle with ridged neck.",
+      "torch_rng_sha256": "032825baeec5834c504f2050f36ad2b9ad4ad3331f469e8424468facb624f4b2",
+      "cuda_rng_sha256": "8e68f5e914bba9ba18e4f51aa98c2a411781904f255b7ec8eced4ddc0ac5c298",
+      "numpy_rng_sha256": "3c195270f4b3475303189e4c6d481bb889370f4c04d033e6a9ff99d13ac543d3",
+      "python_rng_sha256": "d2ab8b3465d077be94af272ecf91eac711b806320c2ce416402b5e6cc5a64fa8"
+    },
+    {
+      "scene_seed": 4300139,
+      "instruction": "Pick up the yellow rectangular bottle with the right arm and shake.",
+      "torch_rng_sha256": "df0b5396c800c138371fa86ed71f2ae12e6101b36b3aaf652e8725a199d493ff",
+      "cuda_rng_sha256": "4333c3587abc2e391d0ed8687a8e58d75e65055f241d7cd8e29161689b49e1f6",
+      "numpy_rng_sha256": "0e40772b724035dae454eb1ceaea06eda45739252339ebf757aefefea0038e96",
+      "python_rng_sha256": "2a14caf6b2a252d1d59b3cb32b1294b8134f6380a8fea0602d2fdf6d9399361e"
+    },
+    {
+      "scene_seed": 4300140,
+      "instruction": "Use the left arm to grab the bottle with white and yellow label and shake.",
+      "torch_rng_sha256": "08e62c895a5228ed6235c0a0e513b95ba40315f236812abf0ddcab53ab64a0a9",
+      "cuda_rng_sha256": "dc983b701a18e6024849f363be7c2362fdf477daa2bc5dcaca5e6c5a7ec94176",
+      "numpy_rng_sha256": "3ad53ce2a73cea4f1877e12fefe09ba4ace503147fb5faa08724ecf0cd6a675f",
+      "python_rng_sha256": "ad4f6fd6cd34eac20db1c00dadaf5144a12284519cff42d7ee3e7e09421c0eab"
+    },
+    {
+      "scene_seed": 4300141,
+      "instruction": "Shake the green bottle with white label after picking it with the right arm.",
+      "torch_rng_sha256": "de6c111d4383ead291ccd3bf880c03e7c258055e86f5700cb9a05f7974d9af67",
+      "cuda_rng_sha256": "1547d353ffea7f23a824c16e16c22f69b3b387648f705259aaf8268c63707ba9",
+      "numpy_rng_sha256": "c232b371c44445f0b82b992ae82dfc1a4099035a0b4230f3c55f2ce6f78d8e8f",
+      "python_rng_sha256": "28f7e6e9cfd9aa02ac8d896b79b246a59b0544323570dbcca589aea4b8f4389f"
+    },
+    {
+      "scene_seed": 4300144,
+      "instruction": "Grab the bottle with yellow sticker label and give it a shake.",
+      "torch_rng_sha256": "9a2a33255d1b66c67beea6513b027f47f46705cc24903915815cbb23626ef8e4",
+      "cuda_rng_sha256": "07df066dbad49eb1d1c5d87caf26b5e596bb85f508998a5090374ba977a45847",
+      "numpy_rng_sha256": "0d3764f52f50c278eedcf8d0bfe91af33a3b356459dcf54f7a5291a97778993f",
+      "python_rng_sha256": "9cbac6f0298d537cc81cf8ad8e3375db1e7ef79e1d52c30ce6f0bd0831d71a27"
+    },
+    {
+      "scene_seed": 4300146,
+      "instruction": "Use the left arm to grab the bottle with ridges near base and shake.",
+      "torch_rng_sha256": "9029b573f59fdb7bb0eff3637836e57d82ab7671961ada6c575e51fa25e5343b",
+      "cuda_rng_sha256": "5e74c832057e7098935f77d59092c9bd50ac28e13615f0e0b81a08c4b650b6de",
+      "numpy_rng_sha256": "22dff4105b72884daac98f709dff8de5bdcd13154ff2544b7c3929af73ccfdf2",
+      "python_rng_sha256": "2d32a3c2d8b26e3f05e1c13adf2a55dfd2a5a857111a089fdde0c5f675bf569c"
+    },
+    {
+      "scene_seed": 4300147,
+      "instruction": "Use the left arm to pick the plastic soda bottle.",
+      "torch_rng_sha256": "504e12686e64e81f42e947b8978ab99c9bfb01f6e13c486fcc9b0daa74612c50",
+      "cuda_rng_sha256": "0ca42f2b4b85b5ea23700b6c154156e3288cb8719d2d86b383d5887dd4dfd700",
+      "numpy_rng_sha256": "cd8c7493994bf4c43cd06afb5e4a50775a213c632169d929b2d96675830a78a5",
+      "python_rng_sha256": "5899b144335f59ff5579254662a66e7ba668d5c41ef7977c5def49a2f8a03c39"
+    },
+    {
+      "scene_seed": 4300148,
+      "instruction": "Grab the light gray bottle and shake it.",
+      "torch_rng_sha256": "c6e2e370b9e81d9e1f1c9955a89f3317d772bb80033c16e178f3d2ac6d48e007",
+      "cuda_rng_sha256": "744b180f6074ae53be1515a9762514a7924985233a04f65e095d8f5c1a28ee3d",
+      "numpy_rng_sha256": "715fe4cca09fe3b3289e7697f66d02c945796df8f9767596857137d91af77a98",
+      "python_rng_sha256": "0ddaa7e017c42999ff4bf1e391ee7548a09e0929797454ca2485c6b255912205"
+    },
+    {
+      "scene_seed": 4300149,
+      "instruction": "Grab the bottle with coffee-colored body and give it a shake.",
+      "torch_rng_sha256": "f69a90bce448baa96817b6e704a247b0c5c7adb43436d9dc9f3dabfae1d80c79",
+      "cuda_rng_sha256": "a053dcc8ef9c19f70bd36a5ac7de96df5385e0dc857b1d284a2c64d45252ef43",
+      "numpy_rng_sha256": "393ee57f7437762d5d338aad8f7236e553a6555415c2cbb555752adec40bb819",
+      "python_rng_sha256": "681a9d67b24747000f8259efd83f90a840b05d6543e701c4e2bdb19348858763"
+    },
+    {
+      "scene_seed": 4300151,
+      "instruction": "Grab the bottle with rounded cap top and give it a shake.",
+      "torch_rng_sha256": "2e540270b4c2b393809c21f6383a154d376359ef0a01341852254a443d017ba4",
+      "cuda_rng_sha256": "5b35e0e29af8aa942e30509300f7c3d6833860d6c185e5f64c5aae857a4840f7",
+      "numpy_rng_sha256": "d82fae7ea9a9ed78afe8672f10dbce8fe0ae12b41d12cb41992b24d2ee226889",
+      "python_rng_sha256": "a59cbac4aca805c9623e79d54fb6b4ed682b305781a3593f4f7be87970ac43b8"
+    },
+    {
+      "scene_seed": 4300153,
+      "instruction": "Grab the bottle with red screw cap and give it a shake.",
+      "torch_rng_sha256": "c2df1984d9897f1b21bd2d7144ff9df7afaed0f2793a98294bd2c9b2ec72ad72",
+      "cuda_rng_sha256": "17d8c56a4fbad5344bffd52962adb54f80546c642a1d280ea63e716b24667d81",
+      "numpy_rng_sha256": "7e11383ed1cc4eae6cc2a4b57345f6eddf86d3f696100d528462c70fecd26000",
+      "python_rng_sha256": "1e4d19e46fcc742f95fa4a87a905e23422a44185790539f35ce9da020fc841bd"
+    },
+    {
+      "scene_seed": 4300154,
+      "instruction": "Grab the bottle with glossy surface and shake it.",
+      "torch_rng_sha256": "80037ca12ed9b7d866016ada5a8af9f15e7d6fbe48a1ce63fdb8a8ecf1810318",
+      "cuda_rng_sha256": "9435b921fd44a9e63f23beb4cdcb9ffd43521bdc49138f7aef17facb02f9a334",
+      "numpy_rng_sha256": "8a1e080b4a15d4b4c23b73eab6a868560aff58fd7ce2b306422c39b61f685ba2",
+      "python_rng_sha256": "80dbd4aaf30e3073786a3f99469989afd18bb35e36a096ed0b9d6b7ad60aac32"
+    },
+    {
+      "scene_seed": 4300155,
+      "instruction": "Shake the bottle with yellow sticker label after picking it with the left arm.",
+      "torch_rng_sha256": "9b9465f4f93b24f368d9bf3b5d92bffa1b1513ee72450ecfa5eba0a301f1b807",
+      "cuda_rng_sha256": "fdc8cfa3fae7379e21217997b236989c61239b9b411461597bf94ef9b8a3afb0",
+      "numpy_rng_sha256": "dc09d3e88a0daf47a0911e731495d64813fd17d1e0ddbf169188f7abd5513590",
+      "python_rng_sha256": "fbd5611c649b4e72f065d845f6a80befbe326a459e540b160ced6c64636ef90f"
+    },
+    {
+      "scene_seed": 4300157,
+      "instruction": "Pick up the green bottle with white label with the left arm and shake.",
+      "torch_rng_sha256": "56f4d05a99060955f891b3db3cbae774c64f9d9f399b60e863ea1c5f56c9fd29",
+      "cuda_rng_sha256": "346a34a0e11d40c3862a23ccd96529ec10c0faf1b88bbf96ed858b2891af3d9f",
+      "numpy_rng_sha256": "3efe8e619f625842f98181ef5833ddc8e5009c9eb11c77337b83b707505996cf",
+      "python_rng_sha256": "0aabeca92597ce5a9e3e556223ed0961b6a877b568a884c0715108699383b80c"
+    },
+    {
+      "scene_seed": 4300159,
+      "instruction": "Grab the plastic bottle with blue label and give it a shake.",
+      "torch_rng_sha256": "e0c16a6b23bbde6f600cd08107daa61d57e71006455c07990eef9366c15d9a10",
+      "cuda_rng_sha256": "15512dc467457b8741074e2f010dd5c5f6737de8e807f53ddaf4b7d4092fa19b",
+      "numpy_rng_sha256": "c8574b2ce08d01d20362430a01993928a3cddef71a108d42cb90a51248cdb3d4",
+      "python_rng_sha256": "67cc7cc507ccabf8295c8efd045c7a22315bc128635ef404198158fb088cbc38"
+    },
+    {
+      "scene_seed": 4300161,
+      "instruction": "Pick up the medium plastic bottle with the right arm and shake.",
+      "torch_rng_sha256": "451d3bde33fe8922892f39895d6f9e6d4fdb1325f69975315fdc1511e750bbde",
+      "cuda_rng_sha256": "3e1bb84a7583a121305784551b7366ef11da5fed4546e07218a8fa94332bc85c",
+      "numpy_rng_sha256": "ccbb4964aadf8ecb38abbb35db684f99d0aa34f6d0b49d2a9171f49e66a802dc",
+      "python_rng_sha256": "e16c3ef25df6a40350b0acfd6b2f9cda9a848cf2b4edc9a38cfc839f06e96ea6"
+    },
+    {
+      "scene_seed": 4300163,
+      "instruction": "Grab the bottle with ridges near base, shake it properly, then set it down.",
+      "torch_rng_sha256": "88581f8208e973468a22a4312f10958c3de591b5e662b53cabeaa7cf4c15eaf5",
+      "cuda_rng_sha256": "34737737137a6a891641881b189f41ae53d56005dea700ca70b5ea60ba2ba010",
+      "numpy_rng_sha256": "02772cd1d84ec5dea89d6cd7cefe99f5acfa68dbe52e94b537d7d5a790194e74",
+      "python_rng_sha256": "940fd104425c387727ef9366f40f37184b517658d379347692ee56ac966a8aac"
+    },
+    {
+      "scene_seed": 4300164,
+      "instruction": "Grab the yellow bottle for liquid storage and shake it.",
+      "torch_rng_sha256": "c8ced894b693e86a25e0b0bfe4787d6d590a7b88e6ca469503c4ed8b96592b1d",
+      "cuda_rng_sha256": "0ca53a1c0833fabb5332d8ce518378f8afc7f094b6e61cf7487061e75a2aebde",
+      "numpy_rng_sha256": "352305e55a9f49d82376a23515047d040c0ce5faa7119c1a6309fc2ce1ba863b",
+      "python_rng_sha256": "24ed28c4c2f12e7b12220a988492f6dca4fead8c72e0e087ab1efb30e1e77381"
+    },
+    {
+      "scene_seed": 4300165,
+      "instruction": "Grab the hand-sized yellow plastic bottle and give it a shake.",
+      "torch_rng_sha256": "d70a065e1875316ae78be4c60c91488115f0aa91b49bc2fabfe79bcffa75d44e",
+      "cuda_rng_sha256": "c2d607bd8f9471e78c57d3af2f137d653ae7f61082e0cbc1c36cb10f8c9484e5",
+      "numpy_rng_sha256": "64613ddc2110c44da841c95c2ee0d8a913aae6b3b0854c4c140b5710c88dfcaa",
+      "python_rng_sha256": "e2e90523f922e6ff5090779e044d4bc5e04e3a0e233fc0d19122c0b9d7d0a701"
+    },
+    {
+      "scene_seed": 4300166,
+      "instruction": "Grab the shiny red bottle and give it a shake.",
+      "torch_rng_sha256": "491ba7e7aac131a014a6cb78b742d654911e08aca3b0e77fefff2e697eb1029f",
+      "cuda_rng_sha256": "6284f23f1590edc39c83b1bdee63b0c773701408cce426b85b2e3b604614f8c4",
+      "numpy_rng_sha256": "79418bfb089b5a5a76d5baf267d6878fc66f6301b8d6bb769f4ede9912e60c49",
+      "python_rng_sha256": "f21043ea7431071b3c011d26cc2fa0591b197af42a21868f2ab0fde8d48a2be1"
+    },
+    {
+      "scene_seed": 4300167,
+      "instruction": "Pick up the bottle with rounded cap top with the left arm and shake.",
+      "torch_rng_sha256": "6720ba098edc0abd09b1bae1fdca7ae99ab71b8eec0591e9ef0cd38a296b0b98",
+      "cuda_rng_sha256": "349a9db7712b4bbcbc70fa35b9e6f24df830611fa21f9064e602b73fd90ba611",
+      "numpy_rng_sha256": "5367618c98c9a22bb1f52b187fb50ffff58e677252b762ef7a87fbf550e54add",
+      "python_rng_sha256": "cb9b3a90b1f06f4e8ac9f312cb85fbeee5920da29f7dd682788338f82df8a819"
+    },
+    {
+      "scene_seed": 4300169,
+      "instruction": "Use the right arm to grab the bottle with printed label and shake.",
+      "torch_rng_sha256": "6fc5a4e2c756b8e35db3279a9a0686c8581dc401ad9f3b01965370cd1bb913e5",
+      "cuda_rng_sha256": "3a4f84dd72860c265212e27a83191897e5dcab017af5ebc948874ffb1a48b78d",
+      "numpy_rng_sha256": "858203aef42152bdf95f05571673962200bee99bd7b85e082ff115774f5168a9",
+      "python_rng_sha256": "a507b92d3467c726757e3b433d5428fa0dd0a701f0a3cf4638adbba1bf8f4405"
+    }
+  ]
+}

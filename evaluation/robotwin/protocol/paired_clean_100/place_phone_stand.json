@@ -1,0 +1,805 @@
+{
+  "task": "place_phone_stand",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Set the rectangular silver phone with rounded edges on the angled brown phonestand.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "587408cb5af53d25e35d80027cae5764b94e633d11be1a9ded6f0baad1b33cc7",
+      "python_rng_sha256": "c124ad04749f0b4b7e076bf066be967703eaaa55c7665c4e4c766a2d92a839d6"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Set the handheld phone with silver frame on the silver arm phonestand.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "4c5909013ca1e5d42b63979ca85d6a5ca04acfa70ae8cdc8410db97fb8e7a4fe",
+      "python_rng_sha256": "4a47c3247151c22583d651e077f67348b7cbddfe561bdd47607c18250caa4aa4"
+    },
+    {
+      "scene_seed": 4300004,
+      "instruction": "Set the phone with rounded edges on the angled brown phonestand.",
+      "torch_rng_sha256": "32cef1733b65165dbd18f29c594abdc1cbb4c3772c6c26f228a222909f9959f3",
+      "cuda_rng_sha256": "ade77c95b244f596e680158356b051362a02ba3756cbfef7690a6cdb04282fac",
+      "numpy_rng_sha256": "9a3b0c2583c430cf3065916bd06bb76edd5a83e6cbf85a5f84ad90695e02a8e2",
+      "python_rng_sha256": "99d57ebc3b11fcabaa783c727e5c27728421d10f8972c19551695f8457ae8a66"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Set the phone with flat black screen on the angled brown phonestand.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "536861664616cb93c594b662e47b5149441d0869d78e8fcf61cbf3e319902285",
+      "python_rng_sha256": "05f124999fdefebdd5977cde2a68649c61c63dec6f54ba5fec47d65c4196fed5"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Set the phone with shiny black back on the adjustable phone holder.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "a22d8ebddafc9305316cb4fe2fc5537d480cba7d08c5285e9ae76bdb5dea4945",
+      "python_rng_sha256": "b38176cc85dfd6e7e2fbe4d6b889a64a77601f416097086855e4abc8a5ba861d"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Set the phone with flat black screen on the dark green phonestand.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "20467d5456521a1017d1160406176a4ad5e485eb71fc6ad807e932e8a5aefbd6",
+      "python_rng_sha256": "036a5a397f9d7c4a9828c62d8f8e83faa3628b4e79a39b306034fbdcf1977972"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Set the phone with rounded edges on the angled brown phonestand.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "6b41a52a7315a94aaa63004ec42a87bcdf8f0d7228b50d802bbe94ba4a2155dc",
+      "python_rng_sha256": "db2c575914633564a5a08a4a3b3bfbef62c05c47f428418a176e5ffbbff5d167"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Set the phone with rounded edges on the silver arm phonestand.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "1ca9089be366066bae13f14c42bd153b926e510c5db38cb1394c1e833b9f22a8",
+      "python_rng_sha256": "a0a35135bf536cc496ed3a0eec5142395cfc548bdbf739d9004f46c902ca7213"
+    },
+    {
+      "scene_seed": 4300011,
+      "instruction": "Set the rectangular phone with curved edges on the dark green phonestand.",
+      "torch_rng_sha256": "92cf794060e263db0b2fd4c6a3c69af4c1b3cbd7090186bb6330ca68258e9140",
+      "cuda_rng_sha256": "ac4b1b4feb2384d28aa2e0b9ffe96c69c2d1679cd9cd5057f2b72966ef2993e7",
+      "numpy_rng_sha256": "f2289d83863051447429eb71e981e2ebb29654db0440ab4a4623a9e034826b08",
+      "python_rng_sha256": "a3dd08c9a19cd0b82a31a9916b218c61c6eb4ff82a2d819602260e93fa4a515e"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Set the rectangular phone on the adjustable phone holder.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "db13a8b17517f136795851492105344a8ca3ce71ade9cb877b722bad3c470da3",
+      "python_rng_sha256": "fcefdb4e5d3131470623639cc35d6b1d90658777491511b9737b085f392d02ef"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Set the rectangular phone with curved edges on the adjustable phone holder.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "4f6b51c573f1f257642a1cc8b61b5f9f9c7f5c2513a5c7b52913c46b1e57b40b",
+      "python_rng_sha256": "870b8ca444bbe2c7b730ae25f3dcf54a6dfd96fc6b60185d8c8e0ea1b4852513"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Set the rectangular phone on the adjustable phone holder.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "09647046dc389e55c91ad968aff64ea3d66f00a710820f6e014c8393c204f009",
+      "python_rng_sha256": "ac2894a3603aca4beaf43fffffa56c6d755e318187717739354f82ba01a23408"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Set the rectangular phone on the angled brown phonestand.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "1287d9350ed54eb151eca20810e2e354836d8e302c6dea38a9cdc40ff89a9151",
+      "python_rng_sha256": "a020f15b5eaa252d9920ec49c3d49e4d5ed7c5264235e671599e3b68ec5ec435"
+    },
+    {
+      "scene_seed": 4300020,
+      "instruction": "Set the rectangular silver phone with rounded edges on the silver arm phonestand.",
+      "torch_rng_sha256": "8731d017765ab35297acae4e76e253b9627049f278b67ed87d99ecb877fc378b",
+      "cuda_rng_sha256": "907b0104db6961eae116cf26309eed4c906edc1100869813994f6e068bd04f56",
+      "numpy_rng_sha256": "9ca3e835a59e0d3b4d3fd3c1c9b445bf8d1e06dc051a5fa290cdf4f911608c23",
+      "python_rng_sha256": "0fbd0110f788678f24b19308646b132c54cee9ed9cfa36950954ac949e2b501a"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Set the smartphone with black display on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "f062617715b4c19b7ea719dedc4d468b890c4030e267763744bf45784d3505de",
+      "python_rng_sha256": "7c1c0269c72ed0f4a6e1e25bcc55b4bbdca677471732ef9bead4af6b59b569e3"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Set the handheld phone with silver frame on the dark green phonestand.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "fe249e6ffbca8a096f6db8866e6030c0c9e58ffedd2bac615f54a9752ca08288",
+      "python_rng_sha256": "16faf9500359985d241f365ab67cd5ed0658af00e6d7b78b7ab7a814ed591c7b"
+    },
+    {
+      "scene_seed": 4300023,
+      "instruction": "Set the phone with shiny black back on the dark green phonestand.",
+      "torch_rng_sha256": "61b5801510f1ae7669b66c32c2f5b5743510a5b7d92b3bc8a153cdf5a8b76f27",
+      "cuda_rng_sha256": "2652b3d67d86c17702f0d00874e986157b7738eb5dbc9b5f357442c98a14aa1b",
+      "numpy_rng_sha256": "da42026583a7e220ac1a97310b3d19421c24e8e1fa20215a5c2357e2ef4296f7",
+      "python_rng_sha256": "cddb92d49e04b9f1040b4a512943bf99d2e5ba9a896a3ba908edb013a92c335b"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Set the smartphone with black display on the adjustable phone holder.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "d659161b629c05189560cf1f7cf8d25da1f4a70ac0eb1c4112f22fe32f5405f0",
+      "python_rng_sha256": "58004423bddb071846abc9f008565f74be961129720f52af881e3e8027985c26"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Set the rectangular phone with curved edges on the adjustable phone holder.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "166c13ac4dd05fb70c8059ede82900eee3f086233350d5724bdaaf4827ee75db",
+      "python_rng_sha256": "cca9c0b92f2c60a11f27ad5c3f15f82c36678057fbcaf65256e89c97e061e5c7"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Set the rectangular phone with curved edges on the silver arm phonestand.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "6a04a50bcd538d20b97dd9eeede5668985952e01d6f8f8726fddf38e67073569",
+      "python_rng_sha256": "2ee62dc3cdc71be0526fed5c0a22fe7598128ec512b192452c2feeea0bb834d0"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Set the palm-sized phone with glossy finish on the silver arm phonestand.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "1186715a6eb27570df59009055f7ec122c17284a8a79a8a24a7c2d7b6be3402f",
+      "python_rng_sha256": "f4a2e6d37c2833de3caf011b55792d4f8ffde2e43a42884e0a58fba51c357cdd"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Set the modern phone on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "3a2dd9c2d822d31662c05e2a767916add208d37d7a1290f2640ffdfd917c9394",
+      "python_rng_sha256": "88dbd2894ad7101eec1d7ce8b7670225564b6b1a30a8b5f8f8936b9a4a257208"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Set the phone with shiny black back on the silver arm phonestand.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "305e7349f3b464fc85fc00b5053ada59dd3c01aaacb254a1c5c38be63e84ed55",
+      "python_rng_sha256": "50963c25dba7a0474a86aea5fb5c184f22ef99bea5b373255172d7168dabae34"
+    },
+    {
+      "scene_seed": 4300030,
+      "instruction": "Set the phone with rounded edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "714695d653e672844863051876eee84ec404e21b7ca0c31844df9a9d4f38565f",
+      "cuda_rng_sha256": "67857c8919093657909c3964628c6f6ed1f9373e39105518592956c5c5791ddf",
+      "numpy_rng_sha256": "9e33e815cf74e23b7ba4b95ed613abd5f1752088f973582a69494b92c6f26b17",
+      "python_rng_sha256": "3444810fcc58b33fc05491198a680ba2ba346c17775e39a67c84416ff42dd54a"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Set the rectangular phone on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "f104377cfbb091e31f1a9c7e0634e26a936b945b59a80873d7d8474681d0f280",
+      "python_rng_sha256": "0559cdb20c386d163071c8e5d14d10c6f7c44e96ca068d7defacef48a20ff18e"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Set the rectangular phone with curved edges on the angled brown phonestand.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "a28a7dc6b6e0c95ce1f21bf3af31519a05925faf30d710c6942b820aa89da6a8",
+      "python_rng_sha256": "464c9a06203f85625375657e4d6713121ea133c42cc0f526e6c13d15a85a3ffc"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Set the phone with rounded edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "cc01b196dd5903642809cc5aa353b24aa9633680220af4246c52f705125c6b1e",
+      "python_rng_sha256": "f251b7761c88a165e310b04b1d667d772698919496d6b191b6488ec1699d0453"
+    },
+    {
+      "scene_seed": 4300034,
+      "instruction": "Set the phone with rounded edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "60bb283445fd4f038431eb4c6be30019536d31eed73b00b2e7d4da748016bc10",
+      "cuda_rng_sha256": "5e62b91720da7bc8fac9056af7d6b3bda4c8e385ff23670c190cc8d60ec92be8",
+      "numpy_rng_sha256": "f10657113b32d9b2c4a9ae13d87bf3fcfe8e59ac5253250ec2459552cc43572d",
+      "python_rng_sha256": "99551290a8b6d6d49a9d88c1c1544bc5a04d37adae6ad27b844b241cf98aa301"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Set the palm-sized phone with glossy finish on the silver arm phonestand.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "7ac78b52d5423824b038990e2aeda18b34521916910bec28b3089eed64a4d9dd",
+      "python_rng_sha256": "ec230c394320396e66c1102134377181359864c4e59f0dfe8fe6ed0f79d0163f"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Set the rectangular phone on the dark green phonestand.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "728674cdb00b2d25a5b8fa1f96e73a14905698a09c142db49d7e089272a01a35",
+      "python_rng_sha256": "e652509d6a88af05e8bf7d9eb203d16c3cedd25f4a162f8a982ddecd2afa52a5"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Set the rectangular phone on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "dd5f98c873fdcd0aa96683b52a94d276706046f9a99398d5a26e9431d4ac0f89",
+      "python_rng_sha256": "b4f61b48e559cafa1fd4cc3167389747229dace84809d67acd683f586de06f29"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Set the smartphone with black display on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "4aa6f66057282273fba0ee2c3562eebef56eeae3d0399cc72b7158a496ba0c4e",
+      "python_rng_sha256": "5dc029e656bfd288c0ce5b31f052b80ee1026cdb044effa80c6d94cd4a08ceba"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Set the phone with rounded edges on the silver arm phonestand.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "26587ae59c22a55fc3c1c1f967dc871ac19c503ad45b99e4f8971274092cb0e5",
+      "python_rng_sha256": "929db190f500a157fe20119007f56dd3a896ce15e6ec2a46bfbc69a1698f3a4e"
+    },
+    {
+      "scene_seed": 4300041,
+      "instruction": "Set the rectangular phone with curved edges on the dark green phonestand.",
+      "torch_rng_sha256": "a6045167959b5db2460bbaefac5a30785058f231d9103d14bc4b8344a41811dc",
+      "cuda_rng_sha256": "99b438d3c6bfdca72ff5e2113d9e45094e31eaab6eee00b7d79d51b2ec97406d",
+      "numpy_rng_sha256": "8834f5cdc87920aac7886f86e41c2a5bed856adfd9f03d782fdf0ea9c492616e",
+      "python_rng_sha256": "10ea1d8cb650ca04f188e06d5869798599c4faa8b279a54539b4ff0f767e437b"
+    },
+    {
+      "scene_seed": 4300042,
+      "instruction": "Set the smartphone with black display on the silver arm phonestand.",
+      "torch_rng_sha256": "2ce9cdc0f3497e43e67de396cc1015792e0d2a92f34b319ec76aabcf98830c57",
+      "cuda_rng_sha256": "56bb183fcdbf80d44f56a71d5ac81f7212fe58f51a4f08bcaf158d704d531291",
+      "numpy_rng_sha256": "65551f1bec01560720223e6c56c669a4ffab2eec6746eacee2a3eef2bdbba5ee",
+      "python_rng_sha256": "7ca55f3380a5387c8a23b78a38654905b5997042e604bcc1d5725c3092adbeb2"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Set the rectangular phone with curved edges on the dark green phonestand.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "351fd48942665eca68d8beda5f5635c54abaaf8f23eb48be342decdf466e7637",
+      "python_rng_sha256": "7da2b12151c3245ae8f4efe2eff67a661249e9f5a5f1b0f69642930088d80d28"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Set the rectangular phone with curved edges on the angled brown phonestand.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "e740ea04850f58ed8462580d92f1097a6c5d5ac521fa9bf3ef6a392483cc5c81",
+      "python_rng_sha256": "38252680044a0476870b6d2bdbf8b84b5c83d1fa61a0c6f99e6de44fc32c8997"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Set the rectangular silver phone with rounded edges on the adjustable phone holder.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "7719614a830ecdc01c8bd1e5aa93396e6531436dde0c43b6e7ea4fb130463b16",
+      "python_rng_sha256": "ea6efbdceb4deb52a39cfef0b20a8dee19f3260db77e56ff6625a399300e147d"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Set the phone with rounded edges on the silver arm phonestand.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "9d445f15db27cebe9239be50c95b81328a4940125a61fc7cba95cacd1e518425",
+      "python_rng_sha256": "39f0981afc6d15b1b2bf261f27dd119da6264b0d82c9495f8ec68bbd641ed0ff"
+    },
+    {
+      "scene_seed": 4300051,
+      "instruction": "Set the rectangular phone with curved edges on the adjustable phone holder.",
+      "torch_rng_sha256": "5e9a6dde8b9768e1113665003fb1710a532b05190f60a6bce193fbc4fc6b6d84",
+      "cuda_rng_sha256": "d3c76abc308da6a15cd5200faefded22af6d7a2111519e79ab92c65c11c9f045",
+      "numpy_rng_sha256": "1e64dc62c4494dc8ff6777a87a8e03b8c95c5a78bc7be60cf0de34577ce440c8",
+      "python_rng_sha256": "de81a55a6db4885488ea4851f5cc252df044c2e8f234c51892e0727064f7d44d"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Set the phone with shiny black back on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "9ed2b86ab24068ad813289d9654128bfd3c3b4e629f07d78eee5a68f8e919529",
+      "python_rng_sha256": "7e62f8b30bdbd60a2b459613d03af00aea13e8dd286cae90a8b9ed402adb0120"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Set the phone with shiny black back on the angled brown phonestand.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "becf0b7fe08ccd429a4d2c2bbcc001282ca7ca4a9e854c2757cab16d56364fef",
+      "python_rng_sha256": "4a6ab5bd8a20b7b0e710a39ef51a1116edb40510178956261771a326fdb765e2"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Set the phone with flat black screen on the angled brown phonestand.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "818d43e6e834dab3169df5f1280e0203e98bbfa7daf30614a38d7bce196813ca",
+      "python_rng_sha256": "6529aa8c452838742681acfe2e6e5c2233451a31b8f644e950397f6552c5f0e6"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Set the phone with shiny black back on the adjustable phone holder.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "095f599e2020d5ca3854268638abd0b01d05174525384a234c2a68ad00f8ee74",
+      "python_rng_sha256": "cdefa12addd530e37ecd6ae6dfc87ef3e3d90b8cf3237a8d84eeca3b534d1e33"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Set the smartphone with black display on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "c1592b46566ec6b645e49f3bef192e2a8ba02cb2f2f5348fd2714f51350e0fa6",
+      "python_rng_sha256": "090f3ea5a31014e06fd1e08b93b9f49a262c6d94404ec670c73baaab35a6ea0a"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Set the white-sided phone on the adjustable phone holder.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "e4eee28cfccf29dbae352f8e9094c886e781952cd373488c3a1393cd2d5a43c0",
+      "python_rng_sha256": "659c1a4bab7ba4a2396753fd7d87992bfdadee12cfe68137d9eccc25d4826d5b"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Set the palm-sized phone with glossy finish on the adjustable phone holder.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "9288c11dbcd1b9d4c979027ac3ac723766adc3b63ad819e6c27686e8598e8987",
+      "python_rng_sha256": "b4cde88413d4dba9a5027ee36d92912362673e6b325b6e228ecf530071bfbf81"
+    },
+    {
+      "scene_seed": 4300061,
+      "instruction": "Set the handheld phone with silver frame on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "591409143699423248b15ecd07a08a0ef984b924d4efd9949421398f909e49ec",
+      "cuda_rng_sha256": "799f1b8452906b0e392bdc44ec6a46edb99a973713048238e1bd49842fbb42d1",
+      "numpy_rng_sha256": "ec4311c94b68acd9fc98e68115b3ff4d46a3eb0c36259924d20a40bae27c4910",
+      "python_rng_sha256": "c5f33a6223182b264225310b4dde6b42b0b583a3019cb2b7f126a3b7b3eab62c"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Set the phone with rounded edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "2d70d245e663f52722846ab40150f384503bf836e2d54f65a9e42dd507a16360",
+      "python_rng_sha256": "056152dbc589018aa5102bc68574fbb0e6a356af3fe96b73fd2aaae2af1f78a4"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Set the palm-sized phone with glossy finish on the adjustable phone holder.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "34b4f2c2f7d10096bd056eafe92aa1b56b50b10c3ef360dc313ef026bb844ae6",
+      "python_rng_sha256": "87845970bc3f024ad5446a3d641b8881b8085f92eb75d217bc0a5294173ef5a4"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Set the phone with shiny black back on the adjustable phone holder.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "c539bd91f6563c6dda1c9bfbc7bb1a130a0b43925dc658837cd49ded8c5e6df9",
+      "python_rng_sha256": "cf0180eebcbc271d3662194871f1fa0e058e471bc6fb5fcada6f9ebf8ddaeb40"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Set the rectangular phone on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "c73fd0b9a189765c1b4446e738c4ee93977e11336e16754ad69257279c3b9d18",
+      "python_rng_sha256": "170d8d8bc2f95e1c69bdcc72dfaea09c38c12607f840fdacc1d574ee92fae737"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Set the handheld phone with silver frame on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "56654d9f87411d0696e460c5d53d9ad13fe028e15ef98da5636ebc9b358848ac",
+      "python_rng_sha256": "61f6abe382ccd04d69500eee162ab3d8019cc453f0c84581ce6e3719b9da1757"
+    },
+    {
+      "scene_seed": 4300071,
+      "instruction": "Set the modern phone on the silver arm phonestand.",
+      "torch_rng_sha256": "74f441af6ed14ecbe80945834fa98658e4e3568e617d8940d15a60c670088a50",
+      "cuda_rng_sha256": "383d8c96127b06f07f2d69ec6558433a7e5f094c830ad66dc7545a24ea0cf4a6",
+      "numpy_rng_sha256": "dded998a0b03fffc7e5e28c506912ad8332560da10f2f6c25cc9839302c7de55",
+      "python_rng_sha256": "092da151f33f19584c9fd754ad5bdf9315e7b9d2f8e649d03c365c295e1b27af"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Set the rectangular phone on the adjustable phone holder.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "f114922a7ec4f485f44192274ec5bbfd0ade3b3b30173d48c0bb4ecd3dd7b2be",
+      "python_rng_sha256": "721289676fbc02a4eb2af6f9b3081ac14ab67fc0a94daf4592b8744094836eef"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Set the handheld phone with silver frame on the silver arm phonestand.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "34d971736dee1e3064a091d7cb52a14a1c36f98afff2571a6dc94cb92586aa18",
+      "python_rng_sha256": "fd29a455604194f7e9257c2da35f4ef695a581d87012fdd522f357e73af5121b"
+    },
+    {
+      "scene_seed": 4300074,
+      "instruction": "Set the rectangular phone with curved edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "c5e5c0e19414a74a43095e054f5e5a9bed9ab7c78aa01f5eb4bbd9f99d1657cd",
+      "cuda_rng_sha256": "2c5de1cc3595ee00926c6022e65f1ca143a41bda46b25af7b5eafb356eb0b9f6",
+      "numpy_rng_sha256": "c66607665bac50d62413e57e738b3cb38f704383f8e1c3c9ad0f154870456bd2",
+      "python_rng_sha256": "43df9eb613a230767a1331bbbeb0627906bc18ca487c802d9d222506d45164ee"
+    },
+    {
+      "scene_seed": 4300075,
+      "instruction": "Set the rectangular silver phone with rounded edges on the adjustable phone holder.",
+      "torch_rng_sha256": "3e95e05aab76682ab31b7ee3b7588c49823aa096cf61ac367e01cd43c8679e26",
+      "cuda_rng_sha256": "d970ac91ca5c99605dfbde07df7bb8405a4f7bdc1da2bf9e9eaba7a5344fd2e3",
+      "numpy_rng_sha256": "471b65e03bb26704693d92f181e6d6d798df1ce7911b2fd36d56857ec3093973",
+      "python_rng_sha256": "3d9c38f1aff747278405b79fef9583ed894f117e9a59e1bee8661540cd741f4b"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Set the rectangular phone with curved edges on the silver arm phonestand.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "066b312ebf02164ec7f7d15751ddee7a8ad8795f61810ab9689d3899011ee75e",
+      "python_rng_sha256": "c2d91c9b252ea519e122d6d21dffe3f1a81b4307a6aaf3e3e05a471f5b19631a"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Set the phone with rounded edges on the adjustable phone holder.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "5d01b278dfeda973248bf4807f08d803f7d36e27e1a83fd7604080aed3e610b5",
+      "python_rng_sha256": "1558d58b40e930e439f674ecd62b38b4e7005d78f66b68dcd02f2166af70a4dd"
+    },
+    {
+      "scene_seed": 4300081,
+      "instruction": "Set the phone with rounded edges on the dark green phonestand.",
+      "torch_rng_sha256": "0e51dd905759c563dbc2f955494d32f3444b6988a7093f2ab6ba5a74071c8327",
+      "cuda_rng_sha256": "a4426660bca57b016cfec43655bffb7ebe44d3095cd60d358c625ac5b9276cdf",
+      "numpy_rng_sha256": "bf0801e63000633f314b73e6ac36870f88512ae081b24cb3f02461ac770ea7a4",
+      "python_rng_sha256": "fb7fa3e0b45a8776e3ca81de2947a87d506090d1423c4d3351cdb7faa076a91f"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Set the smartphone with black display on the angled brown phonestand.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "16e5a02d53f313359efd5809e32c3eb32b7b86e39489b26380ca39dc7b805733",
+      "python_rng_sha256": "1f73ee670700e4e839e1b52debfb87a79474671f7df59056f2b4e845d10d38fb"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Set the modern phone on the angled brown phonestand.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "efe78ce69005cf6513416fb46595c8d7888704dd98c3808d7cbbecdfc73e5cb6",
+      "python_rng_sha256": "457f85ee7028dd1692da6bbddc6f7d4e85fc783f5ccb33695d53aea60c3def8b"
+    },
+    {
+      "scene_seed": 4300084,
+      "instruction": "Set the rectangular silver phone with rounded edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "8558f1b3a0e2d08c85fdd49d1820095b4d08020ce80ff590858f4f129bc5e644",
+      "cuda_rng_sha256": "4aa0d93fb3338fe7fd724231d8e687ce75fc50ad20810803dc231b075182d175",
+      "numpy_rng_sha256": "2874d9e54ae40335e8ddad448bce0879f24c856fd2587810649600738c37cdcb",
+      "python_rng_sha256": "798771e3492d650a64e379e4b77ac11884aa6b9b38c055055ba760ce8f2f2d4a"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Set the rectangular phone with curved edges on the silver arm phonestand.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "623087eb00ebcb2d04ce07206488e51579a2c6e5c7055e2079996df580b45120",
+      "python_rng_sha256": "48614f4e041f709afc4f66c8776dfeb5346d044aaed3c0b661ca0832c0a780f0"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Set the phone with rounded edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "58f7ee0a13ba4ab59976e83d1516fbf6e55eead21f34395d470501cbe1230660",
+      "python_rng_sha256": "6a0911508eb410d2c9ed73d7c6998c87d2832090612baeafe27e226e423d2c04"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Set the phone with shiny black back on the angled brown phonestand.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "1972a6da6b04822638154a96a588a0f6ee7f399bc6ce4bb4c358109845b2639e",
+      "python_rng_sha256": "957e8e30dd3ee0a30c79f78d8e008a5a13ccd8072a5b435f5a263036ac0c67da"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Set the white-sided phone on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "3fbc8f9193dda0ba6f1ca28595a27f1e2bf64677803a2dafe392b59ee8f8b065",
+      "python_rng_sha256": "d41515ff27b333277b52199b2d154281ad242c381657152d0ecf47755e025398"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Set the white-sided phone on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "d6716a9dd3019b004ac65ec8be136cd586130212571d13ac218d9ce9232a1f31",
+      "python_rng_sha256": "0aa9498e0ed03eb91021a43b08a64e8352e806d394bd021fe6fac93aec1bde5b"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Set the palm-sized phone with glossy finish on the silver arm phonestand.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "e7c661f4831e4fb9ceb196f0dbf44de895128f588d8ee9bb1f9cdfbc43cf6747",
+      "python_rng_sha256": "dfb77a15740dc92f61378aced3c4b538d9b9bd08146f534126098408124d2e44"
+    },
+    {
+      "scene_seed": 4300093,
+      "instruction": "Set the modern phone on the angled brown phonestand.",
+      "torch_rng_sha256": "5c4cc1ca319adc5f0a4ae6da448bc5ae16669e384383edf2e94825a0282e7140",
+      "cuda_rng_sha256": "9d5a1b3d42fc3a28591630a0181c8007361d29cbda4decef432547d7ca28ffd1",
+      "numpy_rng_sha256": "65cb5c96b6b928eba84cffda5bcccd9c8311dbfa3fcdb7b2266373e6852048ac",
+      "python_rng_sha256": "92ccc8bcf2d2416a41006d49e799d497e1ac85eec39c7496ba2453f165a23463"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Set the rectangular silver phone with rounded edges on the angled brown phonestand.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "5855b58bd3df3c2deddadf7f3e8e7542418dbf5fa98cf0921cbe2ed43af0cde6",
+      "python_rng_sha256": "bd61125515a0f51b30ca02b500ef94913193e1e49958900263c900a31946de67"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Set the smartphone with black display on the silver arm phonestand.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "742dfed3e4a319676026fe20e35f9fbc866160fc335091722a0998015521708a",
+      "python_rng_sha256": "6d291e75aec7f664900c9a4379d50a7536cae2026688c798554346c6e1011c73"
+    },
+    {
+      "scene_seed": 4300096,
+      "instruction": "Set the phone with rounded edges on the dark green phonestand.",
+      "torch_rng_sha256": "277656382bf23824f02bf78a855e1fb4bac0309422bedc5188aac02877026bcc",
+      "cuda_rng_sha256": "f97af807a7d6499a3fd97ec83c94c7f73e07949a6cef827ba1cbdb8183ecab73",
+      "numpy_rng_sha256": "186986f5a644bb875f4a2420b385d4e27db5cdd184bdbc269bfd98bca5225b4e",
+      "python_rng_sha256": "89d66882dcd363311951e984e967429ac8d02f88abfd33eb7d6a8c31a77b4cdd"
+    },
+    {
+      "scene_seed": 4300098,
+      "instruction": "Set the modern phone on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "fddfbbec192a0d601039ca3977f911d2a645061fa06b99a1fc8e2071c93f9bd4",
+      "cuda_rng_sha256": "5c4a9a509af378e54f5dfbcf18a37caae5c7326c8dc9a3609648d8b6622ed9d1",
+      "numpy_rng_sha256": "b8a5178438e70a025a22fb0ca29dd33fbd6fcf782731127291d7dbb7444f0a50",
+      "python_rng_sha256": "d698adb7e6917c09a6ad593063d434b916770718b4966345450ab6f016b9d066"
+    },
+    {
+      "scene_seed": 4300101,
+      "instruction": "Set the rectangular phone with curved edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "982bd81df5ac4c37793f8bf8ba1a7699cf47c613fb4b0cccf196bf2a908a7757",
+      "cuda_rng_sha256": "21cdd677bd9cc82bfd84b6bba978cce3fd793cff49ccd9ae6fd8ffb698cb54d1",
+      "numpy_rng_sha256": "329cd6597a369401bbce0f7e5f31b5acce78997710f5967991a4bc2ec4eb5b85",
+      "python_rng_sha256": "a41c4978a9bd0d2ed72d7e79c588b546473cbd6b4f8f92ee9eef3f74d0322b7a"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Set the handheld phone with silver frame on the adjustable phone holder.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "d0652c6ea42252f3261da3ff5bd2d7e0d159814a878a74cd2335e0ca0d4c9938",
+      "python_rng_sha256": "9111edb5e72ee497b4a4d4c646ad3aea18f9c329844953e30a4d0c0298ae4ba2"
+    },
+    {
+      "scene_seed": 4300104,
+      "instruction": "Set the handheld phone with silver frame on the angled brown phonestand.",
+      "torch_rng_sha256": "d92b95da6e03c530bf685fce618f2f6e8c9ff0529ea56cc0a703da7cbd96636f",
+      "cuda_rng_sha256": "3ee77afd9d54085675fc899a034bf337c176377f0c39969e209a40a0b8f1dde2",
+      "numpy_rng_sha256": "468f92a6e154e9f72eeac72793faa21e4d528934af9a4c0911177bcf4437fc36",
+      "python_rng_sha256": "d5aa63c1f6e5e725c4187e9a5b1a6fb3cfd5ac5d8c21840062d078febefcc201"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Set the modern phone on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "a58f8e2e8227811b56b0f9607d107728eeb07dfe8d8ed052f9255d8f09331298",
+      "python_rng_sha256": "28c846a55cc34e6673c1776cd01a3903232525a2d672e9daaa6f2761671e6923"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Set the rectangular phone with curved edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "acbf3db5f652472c862582bdd91f0f85f8a46c188b6ee5efe16ed6b4f754d73a",
+      "python_rng_sha256": "98cc4eb8cde9af00f8f22df57eae9bf34d3ec397ea7c9c8bb4e356fad8cb464f"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Set the phone with rounded edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "76431bbfa7e097a5a24377d4f613dba49a901503b997c28412e6495835eb8968",
+      "python_rng_sha256": "ede1c024d3ea3bfb204d6778a90260ef26bfa86ccdd9149732186436b00074ec"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Set the rectangular phone with curved edges on the adjustable phone holder.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "3a3b54a6244708f56fa0614e5f86fd1faadcaaf1edcbdec96b13b9988e76c7b5",
+      "python_rng_sha256": "6ff5a74c9e3307286dcd6859c4b575b5f8e66205bb675b911a22d6d99152baa9"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Set the phone with shiny black back on the dark green phonestand.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "0764034fa30da44c79a4bfd713489437c9fe3a9b2da4ad9514781f1c445cb5a2",
+      "python_rng_sha256": "96a34e3a3d91b26368e6f9887d9d73548ddc8058b7b8d3a81d6d58a6cb4de2c6"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Set the rectangular phone on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "d0096e6bb53d2894d590d397511342922a5a771d351719ab7d6f665cbbdff8ef",
+      "python_rng_sha256": "2410a50a745bef2fb97d61882323b877f2a2081d5f4e36be6ceb7aa3152817f8"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Set the rectangular phone with curved edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "f165b256ef0cc190a5f78bc3b983fcc42d38ca4967808085f7ca856e723f7eec",
+      "python_rng_sha256": "4bb289d42e8a72aa8de1c71463e449b2dabb46615cf420ed22ebcf22b0826c72"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Set the phone with flat black screen on the angled brown phonestand.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "5968fb8b506275d9b941b985d2d93ef3370762f6dcecd45c50ebfa051aa8280e",
+      "python_rng_sha256": "d176e8c764094d8c2a2eab9b2417de27c51c7de91ce42c3f7d782313777ce2bf"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Set the phone with rounded edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "5e0a6b9f07b459478c4196a4fe438baa4119c13949ca257424216fd0e5758d35",
+      "python_rng_sha256": "449d8a568e0aabb0ae6e2bb1e4091a77b30278b2a4508a855b996c76e0098862"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Set the palm-sized phone with glossy finish on the angled brown phonestand.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "026ffe7f8058084baed7701ccd6e4526b516206d235177e3b8d92ed285af6b0f",
+      "python_rng_sha256": "511604f9ceae41a9b742588224906fed701c9b2f9c29b4a57511e48842552cd2"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Set the rectangular silver phone with rounded edges on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "3478c597f490c712e33a1182a7969d7950291e7e161e188e5d0754a165540346",
+      "python_rng_sha256": "44e4c8245e7750c13ad1e457374aeca1eb102de2f7f53b18b73b6a5ebeb0bd9d"
+    },
+    {
+      "scene_seed": 4300119,
+      "instruction": "Set the rectangular silver phone with rounded edges on the angled brown phonestand.",
+      "torch_rng_sha256": "3fa9b7611a595078b17d4fbba4dedc1cc11e6b6815240f7363c81fd5fa934544",
+      "cuda_rng_sha256": "6433364bef2c64f4519ef374f3ba5cf23b391273a0b91f5e6d462d25bf7ba378",
+      "numpy_rng_sha256": "6785b1a795d3a58502749f6625777ee2a07008661d18c11e844790591ff4b327",
+      "python_rng_sha256": "f507831f03c4e58c031c2b7f4111198d03f7aeb80778206677c0c5e3627a2b43"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Set the rectangular phone on the silver arm phonestand.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "311e84fb6b5a8fd8d672b8f766a6853cbdc48e07bf6ad135ee08f506d8f84ca9",
+      "python_rng_sha256": "000b2a030aa5fcf9f406748e1ea7a69e5d8487c9072312f6097a897178a95741"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Set the phone with shiny black back on the adjustable phone holder.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "637a43ba6bdbe29050e3efc29199477e463d0aaf7854cb9317a6a569e29bb97e",
+      "python_rng_sha256": "9cd2c7a27d981580f44530bc3719e5369b1212730f985400c2d3a54cb056aa08"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Set the phone with rounded edges on the angled brown phonestand.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "1096cf91a6530d2974dd3d9f859edd6701122cc56f6d624afc3192a48488303a",
+      "python_rng_sha256": "92d7b433c6ab22a590a54e403829a94788982d1f09b245c9967e9f8039db9940"
+    },
+    {
+      "scene_seed": 4300125,
+      "instruction": "Set the rectangular phone with curved edges on the brown angled plastic phonestand.",
+      "torch_rng_sha256": "89ef06afda14fcdf65a32f522367354fd0dc3642c278a3a954343e5009b1ca6d",
+      "cuda_rng_sha256": "e01768a90642518bf3e36caa1a0c3abdfb477075f9caf56364e45738a737be19",
+      "numpy_rng_sha256": "348bd9906fe1552e2b9161a88eb8fb525e86db1b4b64ce0d9b7de9ecd17036e7",
+      "python_rng_sha256": "140c4eb36366564566d954b60f59c6cf9d120e4cdcff0dc15b9b9ee4903d1d06"
+    },
+    {
+      "scene_seed": 4300126,
+      "instruction": "Set the rectangular phone with curved edges on the angled brown phonestand.",
+      "torch_rng_sha256": "613fb52c08c9aaa51f1168a59f0ff577e1d18ba2fae2887b334351f6a7066c4d",
+      "cuda_rng_sha256": "13658c6f148305d7d2a6ee2f5984a8c7b98c536ddbc6c023306f10b9b140e531",
+      "numpy_rng_sha256": "e4f46745b786660556b69a00e1c9ea288e316a6c75fcd506a7660e61adab7e69",
+      "python_rng_sha256": "1476495010350632353e95025274cc14626f9b466c8e87596b7b02ec1d4057cb"
+    },
+    {
+      "scene_seed": 4300127,
+      "instruction": "Set the rectangular phone on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "8fdbb207f05b83ddc661171a5a1a8386bae641fe7653c68a5c0b31d28d936776",
+      "cuda_rng_sha256": "d3c6225ac2f11ca45f2407670f3564bbafc7e72073f981cb5ba91f06c98ec3f9",
+      "numpy_rng_sha256": "dea01bf95cbe49be9dadef298128cc75d5381729dc22cea7acd945716f1cded8",
+      "python_rng_sha256": "f75855b4f435766cd544056cc78a21632c46f3e84412edb65c5c4fab3e82188d"
+    },
+    {
+      "scene_seed": 4300128,
+      "instruction": "Set the phone with rounded edges on the silver arm phonestand.",
+      "torch_rng_sha256": "e54c1ebbda77d8e65a5f22a043d5e25df9a15099bbc272025b600da0cc86e5e3",
+      "cuda_rng_sha256": "c9e9eb261449af08b181ed93106fccacb24c27ee6d2aa08aff62ca41522b0835",
+      "numpy_rng_sha256": "94a40805ad1372cd90c9311d791f98d72b8ef47b000c53160762b13b747d7d8c",
+      "python_rng_sha256": "3ad705d21b8ff9765f2845b269667cf533a8fa91aa3ea9301b171ba513f255c5"
+    },
+    {
+      "scene_seed": 4300129,
+      "instruction": "Set the modern phone on the adjustable phone holder.",
+      "torch_rng_sha256": "89c4840f773a0f178aef6552d84d4e6713b3f1af1e88407c33e980ec6b0d1f4e",
+      "cuda_rng_sha256": "fe54441e9e1b548f70c97157bac23f34e13423b8fd7c61c282cc9fa0b8fbb2a8",
+      "numpy_rng_sha256": "b20d3009975f0d693a499189b77fd95918641f757b5e0d7d2db80ff95228d907",
+      "python_rng_sha256": "bf0fdcb8b710e05bd5451bf42537088c5e4752ac4a436274de8c36a3f65e7fd7"
+    },
+    {
+      "scene_seed": 4300132,
+      "instruction": "Set the phone with shiny black back on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "4e1ed9b9f074677ba0a8fb4f6cd7d2f7f7f16314ad96d4352f15b411b14c85b7",
+      "cuda_rng_sha256": "82d68a8dea07d024f16bf14ac5373995fd8515f922343aab137f0012b31be941",
+      "numpy_rng_sha256": "0ab8471856ad19803d5a4a89d8a1526c3c979bd660db02a03da21e12d77467ac",
+      "python_rng_sha256": "83dcf736f6d84ae7ad45aff73fb19819fe843fbb4cad6f59734cdcf8425265c4"
+    },
+    {
+      "scene_seed": 4300133,
+      "instruction": "Set the palm-sized phone with glossy finish on the L-shaped smooth brown phonestand.",
+      "torch_rng_sha256": "8b3de93806342e0cb760ef4a4b2037eecdf4845fa0511297f2ca0ac7d4ed7eaf",
+      "cuda_rng_sha256": "eeee7097ba4c2b20aa4d754ffc51a2f66ca743339c624f202a7816e2ffe25d77",
+      "numpy_rng_sha256": "7e81b309f9007363f830d7fb5506727afdd426c04caef6911b26b1e2dd9ea8d1",
+      "python_rng_sha256": "c55f08e6dab960fd16159b7c6430a80b958cc81e5a5c5112d463f5098967515e"
+    }
+  ]
+}

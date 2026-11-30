@@ -1,0 +1,805 @@
+{
+  "task": "stack_blocks_three",
+  "episodes": [
+    {
+      "scene_seed": 4300000,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "fb109764cef9dc269ad382efe77d1c6995e4a95882bdca05685c3368206da206",
+      "cuda_rng_sha256": "763431b406a04e91ee271bc98b421d0ed68139f2d873e45c899af8efcb37c4bd",
+      "numpy_rng_sha256": "9947a2f0111dc824225bafb895de54fc038039e7d93d58f9995429e3548c5efc",
+      "python_rng_sha256": "ddb6e2e2a417e892939f169a57438f99cf1883203c8b1eef970c92b075259d99"
+    },
+    {
+      "scene_seed": 4300001,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "6bc63183e169f3aa6b8e26080e89a4d2ef4980cff0f5d31c7bb1f1a93f7d2854",
+      "cuda_rng_sha256": "79675b5abd6bcf13b0ae69fac7b40047b38fee527cdfbdc9577594621de0a6fc",
+      "numpy_rng_sha256": "4ed36ef57bf6bf8544822c81acd602cc5037eee16bb0f50b2f43e4f11f4c436c",
+      "python_rng_sha256": "ee377a2828e2efa949ee8c080f329c42d89aefdbcb7b19a6e9141124674bd112"
+    },
+    {
+      "scene_seed": 4300002,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "a50fea660dacba594d00bc02a47b46a910a882145d70ca7f65e2f98e14ad7681",
+      "cuda_rng_sha256": "c164aaada0d4812e12066731842d61bb7ad70e02b7bc82fbb68b03b2db3013a5",
+      "numpy_rng_sha256": "a7496c1c2540f8535ed4eb981219ba8a36155da8b12819e965b131a2c356b4ee",
+      "python_rng_sha256": "3c0bde1545ec387d2cd17a4523cf94f84dc34ca7c595360464607caccd9616aa"
+    },
+    {
+      "scene_seed": 4300003,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "280825551d864796771704d1c7da47be069da6c311464b8625bf80f8563c5f3e",
+      "cuda_rng_sha256": "91ee6d471d4105124efd80168ac5b852478b6eb4604717af693b3e91a15af8e7",
+      "numpy_rng_sha256": "c52420e63520a3da01aa01a497c92b2606858427ae2288fdd28d285f7554709b",
+      "python_rng_sha256": "7bc24f4d1709834ad5933bb4a856eb773a2e4f92d96cb9e9172a42d4a746aeec"
+    },
+    {
+      "scene_seed": 4300005,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "d7a998f4834f69161d9708bb564e537ba26797c8c9f9908cb23dc285abdb0731",
+      "cuda_rng_sha256": "955b1f54a734bc41d5a5c747cb7e181b0bdb2ae471b34811d15abb232963632d",
+      "numpy_rng_sha256": "642c454c1c55f53497d2c795c073741a4c93d217eff1b5a797fe765ede97b7b6",
+      "python_rng_sha256": "a481c644a182cddc744196e341c47f0657ee6c775fe384627241a2ac90f78365"
+    },
+    {
+      "scene_seed": 4300006,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "01591ff7aba2ad68dbe91124991b4b2053d335204f7e3c38651dae1d5db76904",
+      "cuda_rng_sha256": "f766ca2fec0fa090543a3d70438506a758139b7039300f2af3276db1bc6abf69",
+      "numpy_rng_sha256": "41ed152225caae0995909833b1c233126325f63a606978bc01e635f7bae9e79d",
+      "python_rng_sha256": "0d83ba22945e028658431164145a41298f8664d7e643372c5c06ed3f46a0cfe8"
+    },
+    {
+      "scene_seed": 4300007,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "31181fb81cafb2eba59c1b70ed8eaa93350c25a2675bb62aa063cf21d1d9e6cf",
+      "cuda_rng_sha256": "6791131e978c8bdd5c1047a86e891ec847f645786781a986b2d2fb3295c6a8ff",
+      "numpy_rng_sha256": "bf888d092461dc21786491f6f20386504bf1510b9b9aba6d98ffc95e768aea91",
+      "python_rng_sha256": "67651546289c743fd526c8e9bb452a017e16f064ee2ba030ff9dcf611e6b7245"
+    },
+    {
+      "scene_seed": 4300008,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "5ed6f6ae20f115db1e15d0d8e6269bc382c23da3ec31efac797a41de6131db4b",
+      "cuda_rng_sha256": "881c33a32343009081c78ef09bdfdb96966e385a50be32f22f7798442b134e71",
+      "numpy_rng_sha256": "dacb455caaaee9fbb952a45a76eff919232d7c82ef4aded596f5f0e0aacdb6d5",
+      "python_rng_sha256": "d95d8ea543011a5a7feebea3a7821ec8762d33a43a52aac08e488e80357b574b"
+    },
+    {
+      "scene_seed": 4300009,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "d30f503c1d1f6aac9b3c190bd34de625ceb0ad802635197c8d0e19a971d53cc6",
+      "cuda_rng_sha256": "4fb93bb7aee38692bdc9f1ee3638b024f3315fb91ea7a35dcbe2dcb4d49f0da1",
+      "numpy_rng_sha256": "083c6b52c15b83a29735b7b81b6a3d68ebb0b6dbfb548e085c9938b695ca0beb",
+      "python_rng_sha256": "0bf8add3f8957a10a840c4975f81ff4bdb8a3d9a71784b5a0f058704fa35366e"
+    },
+    {
+      "scene_seed": 4300010,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "7dac45affbd8de6b91d9788535ae88a963cd004c3588082984d352e777663207",
+      "cuda_rng_sha256": "081aa5d4a39491e9d2460ce1230ab6f7c81d9c9360fbfa05c7b22d84b98025fd",
+      "numpy_rng_sha256": "e5068edf387b987447d876a95e0b2b1d7d594f29220740d1d57c1fb5f8f27e54",
+      "python_rng_sha256": "64779faf28ea515f40c8a265e485ac9874040089046cd50f76b485b1062ba578"
+    },
+    {
+      "scene_seed": 4300012,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "2ec2f10543aad10650bd371b5f782a4e98c17dfec5a9f680365cdbe950fed910",
+      "cuda_rng_sha256": "905e40b6283f7f244dfe76ed47fe0efcb1c80bb56e48f085f93b7d5b4ddadfe3",
+      "numpy_rng_sha256": "983459c2bb0d840834c635b8e939a0c20f836496fe379b9076dce593a05d6834",
+      "python_rng_sha256": "8e80629b95490a609547f4fd91d2a9617bca3577af879c04185e85c972e6fd19"
+    },
+    {
+      "scene_seed": 4300013,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "ecff7cee594bc3cdb7e3f256d7a9e6ae6cbdc38c8b3be2f4462ced47ec1f6873",
+      "cuda_rng_sha256": "03a94be08123ae47879221e85aab9d775d05affc4bf3fc9231f8d70d4776266e",
+      "numpy_rng_sha256": "72887b872921bf63ca9bbb46e966c97ed2762daf288e0a4b0743948f0c2e0bcc",
+      "python_rng_sha256": "ee4d15d3f114e2413dda7c50eaadf56fa29790c7266562704277a79aa55414ab"
+    },
+    {
+      "scene_seed": 4300016,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "d04eb053d4222c23dd01f57c0e9d2d4458ae673b37403be5dd699f692ad29ee1",
+      "cuda_rng_sha256": "a3898f8ab62d1a8e1e577b91de549488f59fe8a79ba119712903f998447b07a6",
+      "numpy_rng_sha256": "90cbe2668dcef0602bccca8077a8f457e0dd63447b3d944d72797a70987448c7",
+      "python_rng_sha256": "bf1947e06e74040d3ae1babb0559fa330579b2252835cae3bc2d931b401406e0"
+    },
+    {
+      "scene_seed": 4300017,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "0e10d6dc342c1eb0a68ba0f1e994a2e831ac5ac0287503ce2237a8a94716dd45",
+      "cuda_rng_sha256": "e395640d503bd80f620400e6e32dd9d3cd9271bc170e0fd6afce7ed1ffe8595c",
+      "numpy_rng_sha256": "e4efe6cd02b67574e16563df1b0f0bc8e79f01cf6e7a27b0e675eb3f970b408e",
+      "python_rng_sha256": "02d82c7d65210bf96abb2041a85dff04cd3d881d378e8058296f4e70523ffca2"
+    },
+    {
+      "scene_seed": 4300018,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "b10bec9ccd51decf06b27b576102270e392f3f8e7748b495c7bd66dec8188cc5",
+      "cuda_rng_sha256": "979f841232e984117270dabf5a6809ae04a77f283b9bda5172e276dfc4c4959d",
+      "numpy_rng_sha256": "cc6b0fb52c48e1ac48e64e405a804bb97d916753f940b680dda881cc964edff9",
+      "python_rng_sha256": "2457bfc26e1badfffdb3d6640e70a78d0ed9c31123448bbcdbd3e0bd3b1c5339"
+    },
+    {
+      "scene_seed": 4300019,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "e2d87df7140f68422f9ffb400b50588cba03aa69c49fa39b16c1ac851d25fcf7",
+      "cuda_rng_sha256": "21f4c68475eeb6fc855bddedf0557ec90c3615ceb31578308563a94eca19b51b",
+      "numpy_rng_sha256": "86c9d26b5347e463e4a24c8b331868b56cfe27b808bc912ffc4f5803807cf43d",
+      "python_rng_sha256": "c6befa6abda2b758eea65985bd135dba396678c111abdde7936abe68c8b3797d"
+    },
+    {
+      "scene_seed": 4300021,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "8be1610a166b35fe03a46f954d03e093f3ed61aa76b59b4c1234b5721e6dba8b",
+      "cuda_rng_sha256": "45fe256aac3b22ecdb2c5d870cfe3f553fb84ba378da3e7d3599997c63281dd0",
+      "numpy_rng_sha256": "6a081919a7a0000de1ff88748173d32f75288d4544d36f5c53fa098ced3c2b4d",
+      "python_rng_sha256": "0084d79406b2cb76f107136a423053972fd6b170cfbb42b22d51632cc4f6362e"
+    },
+    {
+      "scene_seed": 4300022,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "818682e799bba91663f09888b2873c2cb84bc6b3929137d958d38be53c2c4d7a",
+      "cuda_rng_sha256": "619d40f808b5d309780f6d7ba2ddb4d834bbd97f4dc9a7b9b389aed804335a74",
+      "numpy_rng_sha256": "0f8091da54644f8e21890000679c999ced47fe1f926ce9263ce60f58c7a52ae4",
+      "python_rng_sha256": "af055d0ef86a95ac06b2f3c7a8b41d156825ba77bc8d550dbc4eccc8348f54d2"
+    },
+    {
+      "scene_seed": 4300024,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "bca21ca7312a684aa55c908a96b79586af6f303fc0dce7b16988a8de073b8770",
+      "cuda_rng_sha256": "330a11b699919379b3d589cfe176983523c0f42c272163fc2a0bdf214efb7c42",
+      "numpy_rng_sha256": "bc3ee05a5e4e45ebdaca9ea63a92be12485e6c64c7c62c5c07b6020bd66329d4",
+      "python_rng_sha256": "3f80836af811ed459bf7be7f92e75fc39764ee3555a1f970092f0f0b09333827"
+    },
+    {
+      "scene_seed": 4300025,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "bd3ba01c161bcca938ae08a8f472e99ef642704c7223b2c7117865bb59c3e829",
+      "cuda_rng_sha256": "a5174da0011e1b9692b5b67ab8b8bab5eade88a2b4f0cfa2f65760b3a1036035",
+      "numpy_rng_sha256": "fec880abb00813e8c2980f83f29121a325e23668dbd01fdab4af4e6f7913578b",
+      "python_rng_sha256": "badda1aec88d64e337792279d47b74a05f114f978a1d9cc8518bd2f81d726b24"
+    },
+    {
+      "scene_seed": 4300026,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "4ca9722f7a0db4a5b6215b69e4b8290efbeac914db117f226ca85af1350a8d69",
+      "cuda_rng_sha256": "3393ba3ffc987131465f62e457cc7374e838dd10a2c0a71bd60ba275ee870e05",
+      "numpy_rng_sha256": "cfa5d7080b04c2aab05401b57262b57f9ee711e20a00c32b756d06c446509467",
+      "python_rng_sha256": "e35fdba50037dba623f0f642ea0ff1fba42731e9753ddd8d020cd518755b6d94"
+    },
+    {
+      "scene_seed": 4300027,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "f4a4cbcec2e8775f031d9fe346d3cc2b3761896675c110692e4129049127fb74",
+      "cuda_rng_sha256": "d21ad61495e861838942f08aa2db195fc56cbdc0fcfea95a3964b9798783338b",
+      "numpy_rng_sha256": "ffabc856faa6ed0bca0d5764e185511193232913bd115026047a26d95d4faa65",
+      "python_rng_sha256": "429707ad2989c3ce9e6efc9c894bd7c84541002af2e004c23c9d56641131f9b4"
+    },
+    {
+      "scene_seed": 4300028,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "4d7a719defa311646c9a1e2bce6c571e4fab88d7acd8a69f023a555eb688adbc",
+      "cuda_rng_sha256": "63e844cf433b3de712e82d0101b6e41d926a86ec0d806fa8b07d85d09a1ce3cd",
+      "numpy_rng_sha256": "0bc1daf6bbd7ab835758266454f2c0c5476651448bf4932a145748c545a1453f",
+      "python_rng_sha256": "396f200a3df1f675b8da1f3fb16e8da92131a76de67008d110007d3e119ad815"
+    },
+    {
+      "scene_seed": 4300029,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "03b0828d3261a1cd5910476836b830a9bde213941ed0a9a6b250f652c7f53e30",
+      "cuda_rng_sha256": "6241a29d354462f313f67981c600724c749f9b7348d1f390fe4d43a98a6050f1",
+      "numpy_rng_sha256": "e95eca306ff1616c0b1b601aa8e88e8c44184278b8bc012babcd8f54a4a5c0f0",
+      "python_rng_sha256": "e330f325c3173537e2c31c662a3fcf0d0c5199b3e180203c2d2581c6a4af2294"
+    },
+    {
+      "scene_seed": 4300031,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "9027913672aadb59cadf915143c4134943042bb3771252b55383a48b9d3efbf6",
+      "cuda_rng_sha256": "2cb46dcf5172ccb3809664a966c11eb86a7a1197ceb65b2d738dfe5f7a2002bd",
+      "numpy_rng_sha256": "6053aadd81eae406245f986ca4c10e4ec34acc9dcb80cbaee58b8ae48c33f1ac",
+      "python_rng_sha256": "1df3fe14df9eaf8b65c9c62f22b7eb6f540e44dc05686b2e5bb4c4d193efb5a7"
+    },
+    {
+      "scene_seed": 4300032,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "fcc455fde645c24990ab3bd6685f33c9a5f4c1ec7b6d93a3b3039128b01b62de",
+      "cuda_rng_sha256": "50ea8245c267733768881dbefc5931a84d1012722654d4c81f5cbe5558c5e475",
+      "numpy_rng_sha256": "d91a770a47571bca4d0bc8db35be253096b383f6beec2cd2db9f32a3ce859339",
+      "python_rng_sha256": "0eed4a3a5be48aba38f5a315035497a14c5fcf0eb686af845afa8f535c82fb19"
+    },
+    {
+      "scene_seed": 4300033,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "269170d9eab69c27ad9a5fce4f9b07b564d524d337e81b223450e2bf8059d405",
+      "cuda_rng_sha256": "4e85d623a14235187fd55d5b6706678dba93c98b3477e383eb839b2b5ce0e16a",
+      "numpy_rng_sha256": "89a4e1cd60f6de785da6735b7dc846ba455b1236f0aaeaa01224c8a437dcde00",
+      "python_rng_sha256": "df0ec897fec7c1ea51e10c7fcfff9ecb93992bf39181a50efff044944ff4c590"
+    },
+    {
+      "scene_seed": 4300035,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "59fc73aa89c38a85a6f89de0847f3b01b17b27a524004942478f2684d28f23be",
+      "cuda_rng_sha256": "db1aef862b84bf853398d0e881080175a7e24b84a4e605174628c993ae49e43d",
+      "numpy_rng_sha256": "5efbf4f90ee2c5e38ec8d2d347fca1977e63ffb11de591a816e10364236c5996",
+      "python_rng_sha256": "c7bd179573611a93ab7fd375e83038a6404e6203674ef570383f915a0a576904"
+    },
+    {
+      "scene_seed": 4300036,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "8b38d9663ae7d73dec1e76bdcef2b3c232e64923ae0d0b71dcb2a2fd9a66f404",
+      "cuda_rng_sha256": "8aa9949e7699ba983b990ff30efc2fe697b63e82e2953f2fd5e4ee4bfaba59cb",
+      "numpy_rng_sha256": "33f4df60cd6ecdc110a24224248eeeda650986a06c7155a586a66ed995f4e671",
+      "python_rng_sha256": "f4ae299ada76016626c9ef72afc8bc48e142b917f98aced00d57b5196bfabfb4"
+    },
+    {
+      "scene_seed": 4300037,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "af10d447d62635cda9b5b8a15ac1eaa1c8f7512843f3e76e671e81b1e19c69cc",
+      "cuda_rng_sha256": "7a034b8b6f2ac87264af257235c125cf94d58495b285be1eba190ef7643a1f3e",
+      "numpy_rng_sha256": "52987c71447d7122859b66d2e17f1a4fb139c566e5ed80b9510b23d62b567c14",
+      "python_rng_sha256": "9b1366e2e6748bfb845230cd7f1a4aaa6b11251545eda49c7d25b1177087db41"
+    },
+    {
+      "scene_seed": 4300038,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "932f95225950c0e3659903eaa067e27a689df4da1231426ae4cd823db29f75ed",
+      "cuda_rng_sha256": "d398f564a5b5abacf2248bea863ae74985a5cb5aedab9c5a5b06825dbb84a4b0",
+      "numpy_rng_sha256": "f4594244da5653a75a5f38e1c1a8d5762c5dc1d1775a1031f2a3e6d4577105e4",
+      "python_rng_sha256": "f0b086df6f227873874a7e6ad12b2a6b6944095b51b9bae84ed32aac48320033"
+    },
+    {
+      "scene_seed": 4300039,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "1cf8c0cd70d065c7cc01ba303b0b23872ec9f857088078384920913eee763850",
+      "cuda_rng_sha256": "4feb7a30681792d211a6028870fbd56d85caf1342a6aa7931b6ca0e298021845",
+      "numpy_rng_sha256": "4cc855772c20e62f23038424af335f970c763f4d807ab9f92eb6a78b566c98f8",
+      "python_rng_sha256": "a8d3fd5546aee8847e4cf6a8916ffbbaecc6b603b17beb239e3fcf2f3ff69b88"
+    },
+    {
+      "scene_seed": 4300040,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "9c174d6c1942abba1056236c43ceebaef1e0eee9588332a09e0598b30a341d7c",
+      "cuda_rng_sha256": "a78ccb28cb50edd46988a869ff0094e76ba8f224ab5ae55f14b0a6b3dce3ea25",
+      "numpy_rng_sha256": "a9abf1bd8d896ce8ad797028889b0543d769aa881cf05ff4b526229b6ce0a6e0",
+      "python_rng_sha256": "6ad3aa8f49e85e46e519cdc45dc3e3e7cdc27a24b41824de7fea5e487f959c57"
+    },
+    {
+      "scene_seed": 4300043,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "050d64ec1fa5cccbc7e4c3bdd489f5af324ce8a91a7a7a0f3012c3fa1c69230e",
+      "cuda_rng_sha256": "51e23831b5621aedc5faa511dbcec58836639769f0b8faf3042b041924492360",
+      "numpy_rng_sha256": "ed0e99f17ca816279a01b18f53a239b394eb6aec39689f7d092328cf878c7209",
+      "python_rng_sha256": "6c77361fc7c50cd63b5f8d7ff16c9ac814c192da152e767b14035b20564155ac"
+    },
+    {
+      "scene_seed": 4300044,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "f5fc311af10cc4cdbfd1d5f14370dad86521855a5ff06f59e635bfc124d2c1b0",
+      "cuda_rng_sha256": "614a0301793edbf1656582fbfa1b7103a71f13625f77cb6c280a2e1af90a02a7",
+      "numpy_rng_sha256": "0a23a620ab0ae5e206b476186dd32179e5726c2f8b9a491424bf23af9681f782",
+      "python_rng_sha256": "c0432f266b66483e449304f29f264c6e9a45ae180c3dfa84d2c32f9f532d9867"
+    },
+    {
+      "scene_seed": 4300045,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "8661a55523e72da84835c98bcf627b1d094fc400c5f0a9f88c4118ff23363ca8",
+      "cuda_rng_sha256": "83ea7ae795e1287672ca4fd97059f8e4967ad9c72ac7709b0110a23d3a7d4d6e",
+      "numpy_rng_sha256": "8bc7fb22560dd63ad3dfdcdf1f911568b681bb8eacc03933b112f984e9552f0e",
+      "python_rng_sha256": "2aa0ed9ffe92cc9a46b0c28047ff9166080fedff7e6d467e19bf4bb9c35dd3c0"
+    },
+    {
+      "scene_seed": 4300046,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "19f3f8f3ed642027efe117c31ea19479e716aed31582823b6465c7e187696937",
+      "cuda_rng_sha256": "85f56517f8b412b488eb0076e3482c29b7359334286603a5687d4d33a376eb3a",
+      "numpy_rng_sha256": "7cc7660381a7a75ed4103b3c7414ad345a5a8c0c3be115fcfd832e733d540dbd",
+      "python_rng_sha256": "864518201bf424f44633a77444190247e8a2f0656d374872213ff5e34343dc68"
+    },
+    {
+      "scene_seed": 4300048,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "759180d389db0110ef42f2a8dcbfb6747b6e7f47a73061407bc62ce2c25a04fa",
+      "cuda_rng_sha256": "79b7f8952aecd1f0346b7901928daf2b633bb43e8203413fe60526e9eedf9cd2",
+      "numpy_rng_sha256": "7c658c461e363ff4f01c97714e61036051d2d6448f01fe5852e26f5a0ec26796",
+      "python_rng_sha256": "84735278a3d99682dc86ee0df5ef29af475ed434abae75e97ab855a841b16893"
+    },
+    {
+      "scene_seed": 4300049,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "07efed13d66650afa3b00b73d9c971619949893106bd25abb494a1c5ed32abe4",
+      "cuda_rng_sha256": "62dee1ecc5177b6e6689773cd35e41642857dcf49e723036b56a12622568d269",
+      "numpy_rng_sha256": "cdba197d27b2ad317adefe32868443f4013250d51589e5a60794bf22c319ed1b",
+      "python_rng_sha256": "9c0b50f0016e1cc74147f41e3c1eb9e27747f4d2b72e824231c2c78327fb9c1b"
+    },
+    {
+      "scene_seed": 4300050,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "4dc1e0f3a2f58917c85c14544625d9be0eb25f0f605480df306a79abcd57501e",
+      "cuda_rng_sha256": "dc3253b37e7added3786fa4833129234111afa8ecc2c473e375507874db4d807",
+      "numpy_rng_sha256": "e9c3c89c7e21f5cb0ca6d6316e39d12699ee5675916e37973b30caab19efd506",
+      "python_rng_sha256": "9fb54221eba0aaf315bcda2e7f9b49770a613b4869d2789d0fea75f08077177e"
+    },
+    {
+      "scene_seed": 4300052,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "e859615bf3b07f435cae9bb15336be218f53eb773af2b1fc962f8c83d479eb29",
+      "cuda_rng_sha256": "1fd1edebdef7111ef71d0df97bd5aeb42ebd7e0adf4be3d6f8f5967feb0aa2f2",
+      "numpy_rng_sha256": "82ea53a11e5c2121caeeb0b6d11bf31759b6f0d637eecedcc2eb08a00a02333e",
+      "python_rng_sha256": "302a7fb083f7510028feb38a2cae7928e92bec14c0984a2198c9600a77d3d35b"
+    },
+    {
+      "scene_seed": 4300053,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "a031885885092c5d18458c6483505a0962a5f10315b7cc5c0a356267f9df4e5e",
+      "cuda_rng_sha256": "516875bf635b97b27fee70055364d515a2bf35ecbee7624863322a84508ce013",
+      "numpy_rng_sha256": "0f8331dcf6abf6b9910810b3d850ee84f2c360b51f1f6c8bfd1aafb93848f8de",
+      "python_rng_sha256": "cb0f99956fffae857f671b98172d87ce8cd677d4242398eb413e5bca88bfcc92"
+    },
+    {
+      "scene_seed": 4300054,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "dad40a8059b2dadd4a42c2a5d1c4d812034691681e6358d7fb2908f19ca79a98",
+      "cuda_rng_sha256": "3393ef1ad34499c592213374faab9e87e253a072cd1bc3109377a3699dd98972",
+      "numpy_rng_sha256": "6e5e7cb886bed0175a9ce1415f3425badaf5b6025715c6bfcb6bf622ad4c2405",
+      "python_rng_sha256": "4e47a064ea0b5594f3a13e7f616d0463e783025c598ecdc530516af590764fc3"
+    },
+    {
+      "scene_seed": 4300055,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "05fb7df267590612ba7f762d355fc3eccf094b05f444fa14bb3d789192c870c7",
+      "cuda_rng_sha256": "db6ea88c958e194d0577eb24c754a25f193482cf22ecd2403dd03e1496e7af74",
+      "numpy_rng_sha256": "1633690fcfd4b89694ff641d8cc6b622d77b9c764962658c2d03d54619392d8e",
+      "python_rng_sha256": "60790f4334f650b641c3cfba277f10a415f704118fd2bec23ba2660aa589e21f"
+    },
+    {
+      "scene_seed": 4300056,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "9c75994ba612597dacf65fecd88219b34466ceb057b6bf4ab7aa488bb0b1dcc7",
+      "cuda_rng_sha256": "f3348176d47ac4393a7ae0af14653e14ea2304ce7d326985bebad5d89db8a64a",
+      "numpy_rng_sha256": "f900e4106a186e218146b2f807385fe7b9bf1e5c602461f312f00c5470c2d4d4",
+      "python_rng_sha256": "c3c19de8bbe0280713406f26eed4db98f01f0118a63abb73200d72c677ef51aa"
+    },
+    {
+      "scene_seed": 4300057,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "4c6dfda51d1832d10682e248de962eb801e5a29de6e2f8ce3a6247b4d7fd8996",
+      "cuda_rng_sha256": "b2ad9c3948c4d5babd92fc28f8c55a3e9d0a4907caead040db49e23e6340e011",
+      "numpy_rng_sha256": "ed7ac4d23933dcccfd268bfd891a0af9c2001b683a90286217b810153496b5a4",
+      "python_rng_sha256": "973c06396aebbec3e51828a1f23625951ef0687f560c835552969c10e6e044eb"
+    },
+    {
+      "scene_seed": 4300058,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "6b7c715b59efab4a5418de491df2beeae3109f14497fd639e96d944fc8d96608",
+      "cuda_rng_sha256": "a4b78712851d40c9d37a2f77ab5440eeecc893f119e2d1ec62c6c8111c7e175b",
+      "numpy_rng_sha256": "70ca65ef600e91671c0d04e03bae598921f22e507f1246f278742ff9d64f7eb8",
+      "python_rng_sha256": "574e42b88f5b521568111f348494b7987c35ddeadd3f4a00a188f7d01891c76e"
+    },
+    {
+      "scene_seed": 4300059,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "307fb136a5996c1fc26cf7b6f4c9b0805544f1d841cf419443ab8a62082b841b",
+      "cuda_rng_sha256": "24c9e7540df2f4297dabaa9a258144b1105036160f8f3952e2787c70c69ff72f",
+      "numpy_rng_sha256": "af86ad3f59a398f802f892ed89354795bb0e3ae58aadb001764807d39067ba10",
+      "python_rng_sha256": "e9d5efbeae51633e7487bcbb8c9bf3c4563323fcf1e026a9896ca85bf0c42866"
+    },
+    {
+      "scene_seed": 4300060,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "e3eb5209209db6e66353cf683c989e884fa700c2ea67c420475b9412addd7b42",
+      "cuda_rng_sha256": "1a0427688043af7d51e1609602d9291f3ca2232c6beab73d141bc5e70f86c53e",
+      "numpy_rng_sha256": "c8e7293016c70fba33294925a159808bb32c932ac273fa486ae50dc8496e1eb2",
+      "python_rng_sha256": "c58530b94a0831db85da2c69c7a758e72ea91ebf9b6a9a870736bf418efbfb8d"
+    },
+    {
+      "scene_seed": 4300062,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "75d99410c264cf8736efccf8d989e3f637097f93da60ebca66fee26aefeb33ed",
+      "cuda_rng_sha256": "771077d0a10283faecc3f63c05432010ce19fb10228fd32b2b47fede9e13ab23",
+      "numpy_rng_sha256": "642ffc55e12036e62e40c56110484c15b8fc68f4b1d7d93f65724c7e49396ba8",
+      "python_rng_sha256": "0d0995dca30fb27ee5398098d177178f284a9ffd5f0146661209f725deaf565e"
+    },
+    {
+      "scene_seed": 4300063,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "ae0f6d75fa0618259f6a7115610e7973d9f708476ea3f72830d8b858cd71ea4d",
+      "cuda_rng_sha256": "0f7581dcbe2dede03bd390cce5acfe3b07b82550115d2a8c397e2bbab14102ca",
+      "numpy_rng_sha256": "431a84cfe2392573825351d24e131787c912528e511a46ac5863c2f154756b13",
+      "python_rng_sha256": "cd929de3b63e943caf2be6cbc4e1e52039d3b76080a97d3b9293f24f22a07bdd"
+    },
+    {
+      "scene_seed": 4300064,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "c4e493f9609ce847d4427faf76d30e60c85cd0d3f93c9f89b1be719685a03532",
+      "cuda_rng_sha256": "78ec1d89ddfcfce0f9bef7338b29a07544f32299f9ea9904e18165957a319745",
+      "numpy_rng_sha256": "461a3ae0b69e128e18775d45e29f3812ba5f2e5a0733d4fbbb0255ec2f22fde1",
+      "python_rng_sha256": "6c1ec47c0f5e30d69a90cae9b64064c7453ce7e5cd3f73656fad54c979917bbf"
+    },
+    {
+      "scene_seed": 4300065,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "c1ffd51b1136332efe7ec7b99666226429bcd60e85a945d74b103f2f04e29f74",
+      "cuda_rng_sha256": "27c5b8c990ef4dfa6073c031920f1304753d4917da7140cb2ba392e821b34e66",
+      "numpy_rng_sha256": "c9696fac2a5de0eab020d2e593e3cdb0e96b64bb330e0ab1f6c4a7a5a4d534f7",
+      "python_rng_sha256": "c801a76d949cb741087176ab457830278ec828489a6016303bd6f01ae507a29e"
+    },
+    {
+      "scene_seed": 4300066,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "158863f695cf348a3ac8f5c6f15d98e213c33cacb3de828492793fcd5ecddfff",
+      "cuda_rng_sha256": "2279edf1e4b09c849ffc6d06565b43b0e475702604c250298d0d262c9c53c781",
+      "numpy_rng_sha256": "0b4e8510a4e144922cc37eddedf5f1aea0eb692bff5bbaaa919a46036b3f8f76",
+      "python_rng_sha256": "48b9e4c8747b1aee24bb66ae61666935170c951a8afdf42d3007c18c36334f6e"
+    },
+    {
+      "scene_seed": 4300067,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "18f876eaf0b20fbc5faa4d9422e072b5c875b984f69217b23a776e24e3445b99",
+      "cuda_rng_sha256": "9b8f1e1634c26e11d6ebf43ee62e53b8bf237b9b1ff934503fe33f482deb9229",
+      "numpy_rng_sha256": "a88cb25865cf205e074923d484bd971a2849f9dfd03ad48f3b60147b65d49b2a",
+      "python_rng_sha256": "94b6ce91d0384177da7b3e785d5e4a9bf21d637375067a9d18ee14b62b9dcfcf"
+    },
+    {
+      "scene_seed": 4300068,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "bba5d9fa74098d2b304518baf476ba8cfa5c585df894be74d7d899ecf7bc56c2",
+      "cuda_rng_sha256": "b5eeb922c56b1339048b27ba82f26b698f17c23f8bdc7d81f74b355c8a059424",
+      "numpy_rng_sha256": "f10aa80bad508334dbff2a5c486f70d37fa51fac131b929e361cf5e5214f1848",
+      "python_rng_sha256": "a1077b7ce518e3a44bb103bfcee17e9f63bbad3545817a2f0f2c0dc188a8c9f6"
+    },
+    {
+      "scene_seed": 4300069,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "ccc740c1f71867720b1a76c92d7fc4b6d102c77aafbc6b45e338d370439f60b6",
+      "cuda_rng_sha256": "305351e6b40a9105dc81654079bd156db3790fe56ae76a65c2c362eca3754a5a",
+      "numpy_rng_sha256": "c4015ee18502d22aa3488a4de3e64461c74328ba8d060fa69c4898b98f65434c",
+      "python_rng_sha256": "5f9f12e18bf0f2bf12a8950fffcf35ba94146dc6edb1c4f0548b436ce88225e9"
+    },
+    {
+      "scene_seed": 4300070,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "55439d527acb2c8c9d3fcf1cb4c5453a879646783ad6e2c863ace127c8f24ef0",
+      "cuda_rng_sha256": "dcc2fc2f2e0da9ed3ae2531386e2bc1c7f83492e29eb9f207d9e39c331647d54",
+      "numpy_rng_sha256": "b786663b9d972e8666cdb6a6dd1d4c62328de072fc2506935f43fd9f1e08c4ca",
+      "python_rng_sha256": "eb48bdd5874d14bf1e9ca2fa4f553d3e51e4479354120957977259a82f662c3b"
+    },
+    {
+      "scene_seed": 4300072,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "7735beac637cbbd4906f13dcd0a9390caf861dc8ea9387a328d889a5e13a8611",
+      "cuda_rng_sha256": "e1c2fbf39a62b7049bca70f1790e58079a5f697f8662ad7a9ab79ad7fcaa10f5",
+      "numpy_rng_sha256": "c2e95d70b7539eacd3db9d60d86f5074080309b3fed6ce1ab5f2a3775e4dc48b",
+      "python_rng_sha256": "9ebbf8870dde12f588334ebc9fc6d73398d8d4f6a5543354f4129ac06966c22d"
+    },
+    {
+      "scene_seed": 4300073,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "28185d5146a4ddaec999f815e532960cf2060028987fd9daa1a303e4bf0fe66c",
+      "cuda_rng_sha256": "ca7b18e6a5cf002b11eff16c6db90aae06aa6dbfad61f7da1b06de3935ef8add",
+      "numpy_rng_sha256": "bbfa2d9862482a387bc8445935b2dc2101fd6b50a2b21fd73329b71bd761b9e1",
+      "python_rng_sha256": "4549b32f8b2e66760bce8ec347266845585b557fe226e212ef28085210874fce"
+    },
+    {
+      "scene_seed": 4300076,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "d89bfac397cbff4a59088b3d63c9bb49780cbc18804b890c244f9d2f067bdc59",
+      "cuda_rng_sha256": "df5570dce2bffeecf63289fcdb26db1ecdee553da793e20272fc0f5cafe68887",
+      "numpy_rng_sha256": "e7d9931ef7e05598af5fcee1f1cc8e7861c6ae37a2fcbf875004e5d83d3d0491",
+      "python_rng_sha256": "70df0e88fff1cd560f585fc71b0739dde326f9e1e7a1201d0fde9cea735eab9c"
+    },
+    {
+      "scene_seed": 4300077,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "02e77d398ad5598d98e24f7900a5c7b7721975ad9b1db1da477993c144358991",
+      "cuda_rng_sha256": "8949ed09170d1edb6605f43fda7cd9509b1dbe54b445ba5b2c73970a877ff627",
+      "numpy_rng_sha256": "7d5f7925522aacc00573682af5b7f1f43a5bc75d25b8fe7df3526fc5cc6382e7",
+      "python_rng_sha256": "b8851b94fa29237b75b52ca8238bd6bb18dcd43e2729253dfcaab98276d23942"
+    },
+    {
+      "scene_seed": 4300078,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "10c37a02b65f3287df31d91cfa69600eda00e3a5a517747b132e7e550712597d",
+      "cuda_rng_sha256": "d65d69b7da1abf5983e5ec2e11b857bffc9959d442b0043f25124996c70fe046",
+      "numpy_rng_sha256": "b630008b45e0c1671af970df5af878e1f1feeede7e6b58895950c80fd76c7433",
+      "python_rng_sha256": "b4bb73e6f21338dc0692139313e7d41c2a0257a27a718969f2a9f2ab6da7065c"
+    },
+    {
+      "scene_seed": 4300080,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "7778b0d6da7a14f35b6debd323a5c00a25dc3c421ee7b1bafd062b9f34cb55da",
+      "cuda_rng_sha256": "7b4b06ba456f8bd7f3438f355b56bb445816e59784d999782631b9ee3f1355fc",
+      "numpy_rng_sha256": "516f92c001a2594f19ff4f1057e35b2b01a3254afccf288be8e19f0161698e41",
+      "python_rng_sha256": "1dc4b0452c007234935932abe5783a4ef5a2539bbba379def42be4ff0d061d3b"
+    },
+    {
+      "scene_seed": 4300082,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "1ae7406ea5df77f3d636950999ec6434f2c55cf12ca5b40778634f0f09e324c3",
+      "cuda_rng_sha256": "a6a26249e4f690e7b5c5e1e0e33c77990e87598facfb9feb66fb4f970473a839",
+      "numpy_rng_sha256": "a81424dc4e6eb7763e91d3d0b76cec88ce3d5485d1914685c72b5db2797f5651",
+      "python_rng_sha256": "c6c96e01d25bb2087a7c3c482d1114b9af0200621c2ae06e9cafb7dc3898f0a2"
+    },
+    {
+      "scene_seed": 4300083,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "eeef406517e0bd235b9db1cda659aa53e8fd99e5b8de4a96e5110f8efe0ae9e4",
+      "cuda_rng_sha256": "6704ef6d1275724e2dada40e1d00654cc941f5a6046bebce0f05b67f45077262",
+      "numpy_rng_sha256": "25781c6132709f5dad08f3027c46ab7fbbcc97c62d2b60f46fb6fed282af0300",
+      "python_rng_sha256": "7ebaba60fda562a7435a4156998e55bee28586119255c7d8647161a0620b7141"
+    },
+    {
+      "scene_seed": 4300085,
+      "instruction": "Bring red block, green block, and blue block to the center, stacking blue block on green block and green block on red block.",
+      "torch_rng_sha256": "609dd8ecbc1dc719968fb08930111b6b49d09632b58a820b786178832b8d78ca",
+      "cuda_rng_sha256": "3c8ef3908c130f494030dfbe656f41662eeb4e0a25dc844e8b9c8fe9f88a3ba4",
+      "numpy_rng_sha256": "3b8e6bdaaefaed80169ed126819fbcdb9d8b51525e4ead60aba7b8a13d0cb091",
+      "python_rng_sha256": "49594f7fa02f1fab697df863bdf06b489909c26d615fd9c12864c67c9d3dbf7e"
+    },
+    {
+      "scene_seed": 4300086,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "4f9088f718e42cafc116d92545e427e65b311394bf6a2c07dc7e26936162a66c",
+      "cuda_rng_sha256": "8b3cd3561dc9154a374d857d15d507a7930d1e71e6d2ade8914ac25ccc4836ac",
+      "numpy_rng_sha256": "69b58c4489a6afec8a4fc29205271d69fa7f2162146af84a5c6a41773162e6cb",
+      "python_rng_sha256": "ac5b65643ee3f63b2c39e900aa47963252e13d2a4dcc5103f4a13f699804395e"
+    },
+    {
+      "scene_seed": 4300087,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "666abe4d597c864b9bf7b6d1e2a06ff9f56acdc6a1e745be6212f413eadffc72",
+      "cuda_rng_sha256": "bbb3273311172435f09abf6c99d40382a21c0dfc9ba77c159452650749f2749b",
+      "numpy_rng_sha256": "345dad68f47126f67ee34e345f265dde3fba60aca444dd4295baaa63b943d8df",
+      "python_rng_sha256": "efa579f40b1c1df5020d69228f15ab851cd8c760d6df686384b108edd119310b"
+    },
+    {
+      "scene_seed": 4300088,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "9fcb85c55a3e317d7df61517fe7f1d6d17ac38851c7a987652693ac210a985f9",
+      "cuda_rng_sha256": "cacd01b48e8cb23de8db3b7c56bbfe17a29ced7bbbfd3e9bf2c6556431112c2f",
+      "numpy_rng_sha256": "b604e6ac56b0617dad478ac2b757be4fe3c53f04d3531f7c33652048fed593b2",
+      "python_rng_sha256": "db73a4f08cf052406c122164c6307cf48160ebbc778b6972e75cb1593ba9157c"
+    },
+    {
+      "scene_seed": 4300089,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "e55ee3300a0ff35c3d45d2be81e505ec92faf60e005f09ef56553e7598a908dc",
+      "cuda_rng_sha256": "d5aaa8af6db052bdc170e1f1d69908311d514a0ba8614e3bcaad99f0818478cc",
+      "numpy_rng_sha256": "1a9d057d943697f717e130e2be371bf240b507246a687e03ebb8e858c818563c",
+      "python_rng_sha256": "ea5438fc583e486cd22c2cb5ab58db3ab05dfd3e74830a8a89e0c299003c780d"
+    },
+    {
+      "scene_seed": 4300090,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "d636a6debf0922e01c9e954168f272e0fa43d068e925a44813fad3e5f347f877",
+      "cuda_rng_sha256": "2ab54d742da7d5a7e728b164aa8de1c9963692368dfbfde646efdee9befdf52c",
+      "numpy_rng_sha256": "f8b5a66d66909e68b16fd5b157fc6561a94f88394075f2ce87423eea81d9aff5",
+      "python_rng_sha256": "43d4e283c3ab7b1ca1b8fccb1996a52cd587144e176df8d615ea2759d61576af"
+    },
+    {
+      "scene_seed": 4300091,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "59fc64e8d6191f9f835bca5a01e1cd30ba4086f3ac441f16927de62c2ae32310",
+      "cuda_rng_sha256": "05d78593bc7b57c4a096b74e15209ee847af856e16e336977a804a72f5971e66",
+      "numpy_rng_sha256": "06a870b94f74340bab0595fdd6ffbf243daf2c235147aaaef8b117744d5dbaae",
+      "python_rng_sha256": "faa187c40efcd19283e5a16479a79f31bcfbacdf1d801c3dd416a89bf5ba46cd"
+    },
+    {
+      "scene_seed": 4300092,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "281722a377428a9f658c3969153e5e7eae9c3b217ca2d614abc1670da8dce18c",
+      "cuda_rng_sha256": "328829abd9c20d32fbe8f4b3af913020fe831aa7deb029c0dd500958934ad9cd",
+      "numpy_rng_sha256": "e877966be2d93f4f3d5b4bb5b3fbf7ada0a92f519dcbf1740279954215d5be8b",
+      "python_rng_sha256": "63556e99f9021b276da44ba9afc0fc50bdc07856be7c85772114e57ce24b5c13"
+    },
+    {
+      "scene_seed": 4300094,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "dbf1cf3bb065a0ed220a8b9bf1825a10498bb01b0d11019e6321112a3bbcc7d9",
+      "cuda_rng_sha256": "d5c9d7bd8670cd57693662859a3ee67f840a99f14546adf730c02fff60497066",
+      "numpy_rng_sha256": "1195c492360ddec0aa70009934b468931256f6d3ae6088f323571ac95b836855",
+      "python_rng_sha256": "d16022babfa69c9cacf5cb5a3e2320d31225d9b43420b6c78ccffedc2fbfa29e"
+    },
+    {
+      "scene_seed": 4300095,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "764674a67cd83459679c460ecd2fed5d047db1ce995ae464782abb989ee78be7",
+      "cuda_rng_sha256": "041b8aecc9350c147a909a50fa545c29cdfa777550009b4e57e51d287bd0cf69",
+      "numpy_rng_sha256": "73c7e5d697bca95820e2b94b9ae367c3d262c9df1cfc704c30d7ff49451bb4c8",
+      "python_rng_sha256": "1b505e33aff7882519ed29e848f94ed090f67284274fcdda25d1417252c073da"
+    },
+    {
+      "scene_seed": 4300097,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "2a4f45fdeacaac4e57d028f2bc249b06836f1b77214ada416f7a63b36d64e7da",
+      "cuda_rng_sha256": "bbc1830766079b8c458326d1cf40e4622a55a57e9b1ff5117a5ba44338931577",
+      "numpy_rng_sha256": "078a18ae4e1451aae59bcd2cc30443547cc64df41fb2a4c8e74a9f9dd30cfd21",
+      "python_rng_sha256": "550be15624c3ee76015cbb08d25d7c0cbb3e2306670000f74a79ad36a35fc0d6"
+    },
+    {
+      "scene_seed": 4300099,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "0b994274f977efb9376d4ff5bb0f67d96079398f778e55f71ff0934a6c430453",
+      "cuda_rng_sha256": "90b1c0894d51df7029a2fc4b9a660d5e81fe444f2cd92bb3d8999f8e9d9600ad",
+      "numpy_rng_sha256": "5ee18741c48d3c9a175709964d4ef5c0e99254512a2e5e4312b622815df5897b",
+      "python_rng_sha256": "55de4dbb1c98da8801894bdb7078b058a12fd8d4785772cf2f645b98bac237f2"
+    },
+    {
+      "scene_seed": 4300100,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "3255f9f5d6282a07286e6100b0e9c3d82d7a68d2cdf82c5c3990d39c72f042ee",
+      "cuda_rng_sha256": "15640a460e021c49c310a9a349a9a947130e8f279fc7b2191afd808c4e4cfab1",
+      "numpy_rng_sha256": "6be2af51390efe0073ff81f79aef5410f2dc8956f292ffa96c8070bb493c137b",
+      "python_rng_sha256": "e41659a60699a2db91089d36f52c2262176dcf1ab7e42fcdc39eb5730f845e54"
+    },
+    {
+      "scene_seed": 4300102,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "7378c28a9c8409b4d5f55683d73bb82c5999e92664d0b68c911716ce698999f7",
+      "cuda_rng_sha256": "a6cc195f66cde0bb83c39b6d7c629dbe5a873c21e581defc3629c18484d8020d",
+      "numpy_rng_sha256": "f567e68fe2f3024439bc574420f01ee24f5373b1bdfafb9657497ab18e250e5f",
+      "python_rng_sha256": "9c5faeb4f923b39b423fd70ef1a1039619f7fc11e59873bbda17dddee47807a6"
+    },
+    {
+      "scene_seed": 4300103,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "e4bf02f615d5cc2434620361a272ab7dd7c804c825ebe84e5ea421c633486cf7",
+      "cuda_rng_sha256": "cdcc1b3e2e83e070230e0053c2e21b5349463636bd8c9d07c51368d308f54d95",
+      "numpy_rng_sha256": "0221e6c703a5edad6cdb3d7734d2323516ff4560c6a8647883ebdb227485ad2b",
+      "python_rng_sha256": "059c93edd4e319cf52e33d51487dffbbc2c8e62b00c9153c8059d0dd2d6f9c30"
+    },
+    {
+      "scene_seed": 4300105,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "0326db17f17f47d973d75b06f8972aaec88aa29749e0a06fe45cf26b3f600e31",
+      "cuda_rng_sha256": "ffc7851f552755dc72f14f5cbd2736a050a400b3e8b77ac38194037f0663d313",
+      "numpy_rng_sha256": "298f4710dcd0a0a08ce3220e098e1d469eea183d1fb37250edfd2fd3fece6ac2",
+      "python_rng_sha256": "c47ca7af75cac05bfedfd43bcdd22da0ad5e3fd03d07e7aa3e7c48e8b05c3013"
+    },
+    {
+      "scene_seed": 4300106,
+      "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+      "torch_rng_sha256": "b82728b258b4e0a522c2e71831eaa0b240bf9c5d19d51051740c4af7e3882413",
+      "cuda_rng_sha256": "ff272308adac1a8d2e813002d471b55119be68565b10baaaedd197ac910753d7",
+      "numpy_rng_sha256": "b5b3e2b259e71c6e0e66e9536ddc4d0e9131139fa7866c0291272d3f1f9b05e4",
+      "python_rng_sha256": "ca9042c57f50ac3bb1e84d88e53b1eadc6522539bfdcca9fdda172bb82588413"
+    },
+    {
+      "scene_seed": 4300107,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "d0950a288d9566c1109d1b640596c728ea60178af68fa4482457e5e1f2b7d50d",
+      "cuda_rng_sha256": "5ec5f3fcdacc5d1056d19c65b40fb6553c5c235f09e6868b376bdfe9da8e0a45",
+      "numpy_rng_sha256": "da39362c19edc367f7dd3215cbb61319234d0bcbd162a8c267f00e191cc48f0d",
+      "python_rng_sha256": "420d833e1eb66b18fa4744446559d517573d0d14c6263e145d55b9e5e6bdd92d"
+    },
+    {
+      "scene_seed": 4300108,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "679a2ed66e5f93f3a27ce1d0b4c9d1d370e953aa8d0afa1ef07781c0900f2a33",
+      "cuda_rng_sha256": "96ca600983b18cd623489bd22a3c30514053ec6eb53272e6c339111d07afe117",
+      "numpy_rng_sha256": "a15965c3d084702c98d0813d4866c915fdf301298088b8af03a3cc4bcb385939",
+      "python_rng_sha256": "e4e5299dd793d11abbbbe37de8bc4efd734c8758f1918ebbe7fe4903505dd775"
+    },
+    {
+      "scene_seed": 4300109,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "93ca74fb15deb1606c9738d936249d5ff9174ca06ecdec4b40e2a7e52cc413fa",
+      "cuda_rng_sha256": "40d86f876568fcd1c95707565d0c2e9545393b35672ff6db72b627cf1a9fafcb",
+      "numpy_rng_sha256": "07d0fa6fcf4237844728099d8b748bdf6919761d693d6c44472adbf058e8e22d",
+      "python_rng_sha256": "7f95974876b097c7683811215ff9ca0261be954e50824acc7fc2d0bfe62612fb"
+    },
+    {
+      "scene_seed": 4300110,
+      "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "6927fe7a1f6dc904d688c47a94f44bbf460b9011d04b93dde776a6bc6825b878",
+      "cuda_rng_sha256": "f2051492562df41223f87fdf393250f2f1e995a9fa53885654b414f874e3bddc",
+      "numpy_rng_sha256": "1d33c7ec7035c24196ce18ac1a91d0dd7229f77c612b4a930fb13aeee2c365cf",
+      "python_rng_sha256": "3f2d85bb315c60ac6deadd7553c82354fb03132496e804ba3b7f3fcded2f9cf5"
+    },
+    {
+      "scene_seed": 4300111,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "bdfadf68fb68ef409ba62874cd64e332804073a878c07d71476f3906d11bea25",
+      "cuda_rng_sha256": "133ce7b00ae02a010672e258bc86a1a3369041c99888fc084ecac25bb6f418d2",
+      "numpy_rng_sha256": "7fe18d4f0e88a1ca8a4957695f840b82389f5c722d838c9168a3617f019b67ec",
+      "python_rng_sha256": "1f2198de5aa7f1fcde55e6f9e343d4f902bad80e240b29f1c17918746a4f765d"
+    },
+    {
+      "scene_seed": 4300112,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "d185b79a81a951f803bf88d173aa237e573d44f7cc07611f9e633a0f5c666afc",
+      "cuda_rng_sha256": "11fa314770607172f5ebe939ac18eb33fd4812a49373a38eeab743380f293828",
+      "numpy_rng_sha256": "f47bd667a71ac63e703611d54441ec09288f1878a67f135960f0c871f233aca9",
+      "python_rng_sha256": "be076e58b6587d006c81a91d47bcaf45080707d3711b8d8cd2c47872c522a0d0"
+    },
+    {
+      "scene_seed": 4300113,
+      "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+      "torch_rng_sha256": "ca01b8df6d20161b88ba3d06c9a2d075562848d56dbe0bd1696959f71c750690",
+      "cuda_rng_sha256": "37cdf59474a79d82eebf9ae620c15b50b3a3626a761da74b3075f54a0bef35b5",
+      "numpy_rng_sha256": "ee10f3e5d9bf83c190b9fdb239ce786ee36c91c47a7d14ce00cf6883ab571b6f",
+      "python_rng_sha256": "df2567c9aaf61f2c76a8c404255f7b557aaef91fe328717d73c273a526e279f1"
+    },
+    {
+      "scene_seed": 4300114,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "de26e3e48e479dce184792200fb4d3e83824c57fc67e34ee2156324b17ffc7d5",
+      "cuda_rng_sha256": "f89b4f8ace5b611c96a45eb6203bfd05da6e63fda5937039d3b908056d25b53a",
+      "numpy_rng_sha256": "f61cd074a4dcc8c428dc5d748685d76526f27f138d479064859e23d708175623",
+      "python_rng_sha256": "d97049ed73628677a4d01fdefca6c99fa57814ceffc0322608773da3c69bcf8c"
+    },
+    {
+      "scene_seed": 4300115,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "a1aacf343ba176e75b087add45ce25043312f9947eece9937d26115a7fdabeb7",
+      "cuda_rng_sha256": "4d6286bb859ee41511134072d8db5f48128cc9bec052c8751f5f506e5d55f4f6",
+      "numpy_rng_sha256": "9bf95517281725bab776eadfb11f74d482352ac3d1accced1386d2762b2a2659",
+      "python_rng_sha256": "f57fa2eeda171925e44b703da148927781baca471eabadf5b1365c06f5de8829"
+    },
+    {
+      "scene_seed": 4300116,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "8366a699cbc34069be8e35f621bac4afd2dda93b3c0eca4135d1543e67440207",
+      "cuda_rng_sha256": "78d45504ae285ef077874cc479de496aeaa74185f94ea3119e1ae9dd7abde06b",
+      "numpy_rng_sha256": "08bf19bfe62b3b10fc88de6aebcc8603ebddd1fd8dda317257bfd008990f632a",
+      "python_rng_sha256": "bb46a03fd540555546c600512a80a8dbbeeae5c4bec9fe688fc1e340554095a9"
+    },
+    {
+      "scene_seed": 4300117,
+      "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+      "torch_rng_sha256": "f1122dfe48f2229b09c98016192c040f219ac577b4ae4529487df382c6ee6a00",
+      "cuda_rng_sha256": "a221969aa7a258d40104f3545af44db579f969b55e4ad1e3b82bcfd5433b2792",
+      "numpy_rng_sha256": "447caceba3a231d04685044acb141c403184404f00505e194594c27911529fb5",
+      "python_rng_sha256": "327b256e846830598e57f4d9be487e394656ff9b1e38f1fee654255e06d2e1c6"
+    },
+    {
+      "scene_seed": 4300118,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "20f770ebf967ee67526d1e6a4e716db770881f3f0d3f572271ce48b1e253f56d",
+      "cuda_rng_sha256": "969d60de53793138dc36157619a4e38793174dff8317780c45955306e8bd7c23",
+      "numpy_rng_sha256": "4aa6ba09c0aa11cfb4db466e1ab9ba39783a82850165795387f4cf8a322b7f97",
+      "python_rng_sha256": "27138585e038e18634fa99204f3d9760c44c2fb4a89bd49f79059ecbf86768f9"
+    },
+    {
+      "scene_seed": 4300120,
+      "instruction": "Move red block, green block, and blue block to the table's center and stack them.",
+      "torch_rng_sha256": "0790f775b82cbf756041f7e6a4bbcc3b33f1e7f2e2bf9d1a74bc3c3aa798884b",
+      "cuda_rng_sha256": "ba258d820284f5615df22a8e6c53cbae4b96eba8e584ce3f9958bfb22194aa4e",
+      "numpy_rng_sha256": "886d27cb53cd449c116619877d590a86566a9c17b6d759b4f4d8977464c1868f",
+      "python_rng_sha256": "93f4aa41eb0f1bfa0dd481e1be0efdb2778cc9ba2fb8413210887b452073cecf"
+    },
+    {
+      "scene_seed": 4300121,
+      "instruction": "Bring red block, green block, blue block to the table's center and stack them: blue block on green block, green block on red block.",
+      "torch_rng_sha256": "cb42d62c82c271490eb133d9e4a8b640bd5a20b97f88deeae539bf60d678e7c0",
+      "cuda_rng_sha256": "43811ce8b4df1e2f469eed606cd135ee792ab2632008a6dea9a50215e9334b07",
+      "numpy_rng_sha256": "d3f279244b5395b4a5eee2b6b13c17f01d8b9a5094d8e997a986b6f4faa5b0bf",
+      "python_rng_sha256": "4dbdf08c33340dd902ce05489fbb012dba3325dd85596f8243b20abe23dac8ad"
+    },
+    {
+      "scene_seed": 4300122,
+      "instruction": "Move red block, green block, and blue block to the center, then stack green block over red block and blue block over green block.",
+      "torch_rng_sha256": "7ec9c4ce9eed84bc3a45e1198cbf9f4c1244945eb6b26863f27987870e871626",
+      "cuda_rng_sha256": "3d5426131ab53fcccb47346fa624df4f4b349a61c85d2bac17de76bdd17c13cb",
+      "numpy_rng_sha256": "924d90015f23ad3c6900e660748f75e408f7cd40ebb44b8065612a7fe2f91e06",
+      "python_rng_sha256": "4e988dd92eb973fd6b78df5ec810ab30e465134da1758a970257100e2d0ef84d"
+    },
+    {
+      "scene_seed": 4300123,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "0332a531f5126b82a140317f70da243562558807b8547344503692b7aaaa8a0f",
+      "cuda_rng_sha256": "83debb7fcae351c922b507f13b1cf60b148c7295fe935afed86240a44eef51c0",
+      "numpy_rng_sha256": "ae62861732def4ca9e55669d495d7a94c6e5e786825a182dba9f2ccda2dcaa25",
+      "python_rng_sha256": "91963d531cbac6925fa36caf8f6bd19c72fa25c1a9f6a12e8f422805ce31f288"
+    },
+    {
+      "scene_seed": 4300124,
+      "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block, and green block on red block.",
+      "torch_rng_sha256": "bcc8630fe09a08a719302675713703e7a1b2d88e1af592bdf2bfe0f56acfdf47",
+      "cuda_rng_sha256": "91459f185c43b0faecd75b384073a3a54244fee0ded175158c2ce559fb94b698",
+      "numpy_rng_sha256": "85dde6ec4b0cbb9158b4178214f5dd5e812821239e27d163ade1794c11bb8bf8",
+      "python_rng_sha256": "7a7087ee730c2556032f78098cefefcee30d4b34bc7528138b2f98624bde4f40"
+    }
+  ]
+}

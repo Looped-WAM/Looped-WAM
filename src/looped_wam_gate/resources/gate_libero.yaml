@@ -1,0 +1,30 @@
+# LIBERO Gate. Do not use this as the shared RoboTwin config.
+max_loops: 4
+tau_A: 0.5
+beta: null
+margin_delta: null
+
+gate:
+  action_tokens: 32
+  hidden_dim: 1024
+
+training:
+  optimizer: adamw
+  lr: 1.0e-4
+  weight_decay: 0.01
+  batch_size: 128
+  grad_clip: 1.0
+  max_steps: 100000
+  val_interval: 1000
+  seed: 20261115
+
+collect:
+  shard_size: 256
+  holdout_frac: 0.1
+  seed: 20261115
+
+inference:
+  nfe: 10
+  save_compute: true
+  path: kvcache
+  video_loops: 4
