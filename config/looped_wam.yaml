@@ -34,6 +34,7 @@ libero:
     post_loop_layers: 5
     teacher: models/Wan2.2-TI2V-5B
     samples: data/libero/lerobot
+    text_cache: data/text_embeds_cache/libero
     wan_root: models/Wan2.2-TI2V-5B
     output_dir: runs/libero/stage1
     steps: 80000
@@ -44,8 +45,9 @@ libero:
     post_loop_layers: 5
     video_backbone: runs/libero/stage1/video-backbone-step00080000.pt
     samples: data/libero/lerobot
+    text_cache: data/text_embeds_cache/libero
     wan_root: models/Wan2.2-TI2V-5B
-    dataset_stats: assets/libero_inference_assets/source_metadata/libero_normalization_stats.npy
+    dataset_stats: data/libero/libero_uncond_2cam224_dataset_stats.json
     output_dir: runs/libero/stage2
     epochs: 5
   inference:

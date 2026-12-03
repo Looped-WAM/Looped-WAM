@@ -20,10 +20,10 @@ def main(argv=None):
 
     from looped_wam import ModelConfig, build_model
 
-    default_dim = 14 if args.variant == "robotwin" else 10
+    action_dim, proprio_dim = (14, 14) if args.variant == "robotwin" else (7, 8)
     config = ModelConfig(
-        action_dim=default_dim if args.action_dim is None else args.action_dim,
-        proprio_dim=default_dim if args.proprio_dim is None else args.proprio_dim,
+        action_dim=action_dim if args.action_dim is None else args.action_dim,
+        proprio_dim=proprio_dim if args.proprio_dim is None else args.proprio_dim,
         variant=args.variant, tiny=args.tiny, activation_checkpointing=args.activation_checkpointing,
         pre_loop_layers=args.pre_loop_layers, in_loop_layers=args.in_loop_layers,
         post_loop_layers=args.post_loop_layers)

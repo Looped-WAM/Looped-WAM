@@ -30,7 +30,8 @@ def add_training_arguments(parser):
     parser.add_argument("--encoder-device", help="Device for frozen VAE and UMT5 (default: training device)")
     parser.add_argument("--dataset-stats", type=Path, help="Normalization stats for native LeRobot joint training")
     parser.add_argument("--cameras", help="Comma-separated LeRobot feature keys in task camera order")
-    parser.add_argument("--sample-stride", type=int, default=8, help="Stride between LeRobot training windows")
+    parser.add_argument("--sample-stride", type=int, help="Stride between LeRobot windows (LIBERO: 1, RoboTwin: 8)")
+    parser.add_argument("--text-cache", type=Path, help="Fast-WAM text embedding cache for native LIBERO")
     parser.add_argument("--video-stride", type=int, default=4, help="Source frame spacing for LeRobot video targets")
     parser.add_argument("--video-frames", type=int, default=9, help="LeRobot video window length, 1 + 4k")
     parser.add_argument("--video-tolerance", type=float, help="Max video timestamp error in seconds")
@@ -66,9 +67,12 @@ def train(args, build, *, checkpoint_prefix, weight_decay, max_steps=None, epoch
         if args.wan_root is None:
             raise ValueError("Native LeRobot training requires --wan-root for online encoding")
         joint = checkpoint_prefix == "policy"
-        action_dim = 14 if args.variant == "robotwin" else 10
-        if joint and any(dim not in (None, action_dim) for dim in (args.action_dim, args.proprio_dim)):
-            raise ValueError(f"Native {args.variant} training requires {action_dim}-D model interfaces")
+        action_dim, proprio_dim = (14, 14) if args.variant == "robotwin" else (7, 8)
+        if joint and (args.action_dim not in (None, action_dim)
+                      or args.proprio_dim not in (None, proprio_dim)):
+            raise ValueError(f"Native {args.variant} requires {action_dim}-D actions and {proprio_dim}-D state")
+        if args.variant == "libero-plus" and (args.text_cache is None or not args.text_cache.is_dir()):
+            raise ValueError("Native LIBERO training requires a Fast-WAM --text-cache directory")
         dataset = LeRobotSamples(args.samples, variant=args.variant, joint=joint, stats_path=args.dataset_stats,
                                  cameras=args.cameras, sample_stride=args.sample_stride, video_stride=args.video_stride,
                                  video_frames=args.video_frames, video_tolerance=args.video_tolerance)
@@ -106,7 +110,8 @@ def train(args, build, *, checkpoint_prefix, weight_decay, max_steps=None, epoch
         from .data.encoding import FrozenSampleEncoder
 
         encoder = FrozenSampleEncoder(args.wan_root, args.tokenizer, device=args.encoder_device or device,
-                                      zero_padding_visible=args.variant == "robotwin")
+                                      zero_padding_visible=True,
+                                      text_cache=args.text_cache if args.variant == "libero-plus" else None)
     parameters = [parameter for parameter in model.parameters() if parameter.requires_grad]
     optimizer = torch.optim.AdamW(parameters, lr=args.lr, betas=(0.9, 0.95), weight_decay=weight_decay,
                                   fused=device.type == "cuda")

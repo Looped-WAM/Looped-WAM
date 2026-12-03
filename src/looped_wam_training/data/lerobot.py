@@ -21,7 +21,7 @@ CAMERAS = {
     "libero-plus": (("image", "agentview_image", "main_image"),
                     ("wrist_image", "image2", "robot0_eye_in_hand_image")),
 }
-ROBOTWIN_PROMPT = "A video recorded from a robot's point of view executing the following instruction: {}"
+TASK_PROMPT = "A video recorded from a robot's point of view executing the following instruction: {}"
 
 
 @dataclass(frozen=True)
@@ -78,24 +78,28 @@ class JointTargets:
     def __init__(self, root, stats_path, variant):
         self.variant = variant
         if variant == "libero-plus":
-            from looped_wam.backends.libero_plus.loopwam.libero_io import EEFNormalizer, read_eef_stats
+            from looped_wam.preprocessing.normalizer import LinearNormalizer, load_dataset_stats_from_json
 
             if stats_path is None:
-                raise ValueError("LIBERO joint training requires --dataset-stats with EEF10 statistics")
-            self.normalizer = EEFNormalizer(read_eef_stats(stats_path))
+                raise ValueError("LIBERO joint training requires Fast-WAM --dataset-stats JSON")
+            shape_meta = {"action": [{"key": "default"}], "state": [{"key": "default"}]}
+            self.normalizer = LinearNormalizer(
+                shape_meta, False, "min/max", None, load_dataset_stats_from_json(str(stats_path)))
         else:
             path = stats_path or root / "meta/stats.json"
             self.moments = robotwin_moments(path if path.is_file() or stats_path is not None
                                            else root / "meta/episodes_stats.jsonl")
 
-    def __call__(self, actions, state):
+    def __call__(self, actions, state, action_is_pad):
         if self.variant == "libero-plus":
-            from looped_wam.backends.libero_plus.loopwam.libero_io import native7_to_eef10, state8_to_state10
-
-            actions = native7_to_eef10(actions) if actions.shape[-1] == 7 else actions
-            state = state8_to_state10(state) if state.shape[-1] == 8 else state
-            return (torch.from_numpy(self.normalizer.normalize(actions)),
-                    torch.from_numpy(self.normalizer.normalize(state, state=True)))
+            if actions.shape[-1] != 7 or state.shape != (8,):
+                raise ValueError("LIBERO training requires native 7-D actions and 8-D state")
+            actions[action_is_pad, :6] = 0
+            normalized = self.normalizer.forward({
+                "action": {"default": torch.from_numpy(actions)},
+                "state": {"default": torch.from_numpy(state)},
+            })
+            return normalized["action"]["default"], normalized["state"]["default"]
         action = torch.as_tensor(actions, dtype=torch.float32)
         proprio = torch.as_tensor(state, dtype=torch.float32)
         if action.shape[-1:] != (14,) or proprio.shape != (14,):
@@ -127,8 +131,10 @@ def resolve_cameras(features, variant, override):
 
 
 class LeRobotSamples(Dataset):
-    def __init__(self, root, *, variant, joint, stats_path=None, cameras=None, sample_stride=8,
+    def __init__(self, root, *, variant, joint, stats_path=None, cameras=None, sample_stride=None,
                  video_stride=4, video_frames=9, video_tolerance=None):
+        if sample_stride is None:
+            sample_stride = 1 if variant == "libero-plus" else 8
         if sample_stride < 1 or video_stride < 1 or video_frames < 5 or (video_frames - 1) % 4:
             raise ValueError("Expected positive strides and video_frames = 1 + 4k, k >= 1")
         if video_tolerance is not None and (not math.isfinite(video_tolerance) or video_tolerance <= 0):
@@ -221,7 +227,7 @@ class LeRobotSamples(Dataset):
         task = self.tasks[int(table["task_index"][first + start].as_py())]
         if "@" in task:
             task = task.split("@")[1]
-        prompt = ROBOTWIN_PROMPT.format(task) if self.variant == "robotwin" else task
+        prompt = TASK_PROMPT.format(task)
         sample = dict(video=(canvas * 2 - 1).transpose(0, 1).contiguous(), prompt=prompt,
                       image_is_pad=torch.from_numpy(image_indices >= episode.length))
         if self.targets is not None:
@@ -229,7 +235,8 @@ class LeRobotSamples(Dataset):
             action_rows = first + np.minimum(action_indices, episode.length - 1)
             actions = np.asarray([table["action"][int(row)].as_py() for row in action_rows], dtype=np.float32)
             state = np.asarray(table["observation.state"][first + start].as_py(), dtype=np.float32)
-            action, proprio = self.targets(actions, state)
+            action_is_pad = action_indices >= episode.length
+            action, proprio = self.targets(actions, state, action_is_pad)
             sample.update(action=action, proprio=proprio,
-                          action_is_pad=torch.from_numpy(action_indices >= episode.length))
+                          action_is_pad=torch.from_numpy(action_is_pad))
         return sample
